@@ -108,6 +108,8 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 Esto es una Agent Skill: una carpeta de Markdown que lee tu agente. Sin clave API, sin servidor, sin dependencias. Elige tu plataforma:
 
+La vía más rápida: clona, luego `python3 install.py --check-only` para ver qué se detectó y `python3 install.py` para instalar (solo biblioteca estándar, sin red; `--uninstall` lo elimina). O instala manualmente:
+
 ### Claude Code
 
 Clónala en tu directorio personal de habilidades y reinicia Claude Code (o abre una sesión nueva):

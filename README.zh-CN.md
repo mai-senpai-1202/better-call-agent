@@ -108,6 +108,8 @@
 
 这是一个 Agent Skill：一文件夹 Markdown，供你的智能体读取。无需 API 密钥、无需服务器、零依赖。按你的平台选一种：
 
+最快的方法：克隆后先跑 `python3 install.py --check-only` 看检测到什么，再跑 `python3 install.py` 安装（只用标准库、不联网；`--uninstall` 可卸载）。也可以手动安装：
+
 ### Claude Code
 
 克隆到个人技能目录，然后重启 Claude Code（或新开一个会话）：

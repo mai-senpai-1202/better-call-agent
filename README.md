@@ -108,6 +108,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 This is an Agent Skill: a folder of Markdown your agent reads. No API key, no server, no dependencies. Pick your platform:
 
+Fastest path: clone, then `python3 install.py --check-only` to see what it detected, and `python3 install.py` to install (standard library only, no network; `--uninstall` removes it). Or install manually:
+
 ### Claude Code
 
 Clone it into your personal skills directory, then restart Claude Code (or start a new session):

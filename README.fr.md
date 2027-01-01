@@ -108,6 +108,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 C'est une Agent Skill : un dossier de Markdown que lit votre agent. Pas de clé API, pas de serveur, aucune dépendance. Choisissez votre plateforme :
 
+Le plus rapide : clonez, puis `python3 install.py --check-only` pour voir ce qui est détecté, et `python3 install.py` pour installer (bibliothèque standard uniquement, aucun réseau ; `--uninstall` pour retirer). Ou installez manuellement :
+
 ### Claude Code
 
 Clonez-la dans votre répertoire personnel de compétences, puis redémarrez Claude Code (ou ouvrez une nouvelle session) :

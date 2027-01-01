@@ -108,6 +108,8 @@
 
 これは Agent Skill である。エージェントが読む Markdown のフォルダだ。APIキー不要、サーバー不要、依存関係なし。プラットフォームに合わせて選ぶ：
 
+最速の方法：clone して `python3 install.py --check-only` で検出結果を確認し、`python3 install.py` でインストールする（標準ライブラリのみ、ネットワーク不要。`--uninstall` で削除）。手動でもよい：
+
 ### Claude Code
 
 個人スキルディレクトリにクローンし、Claude Code を再起動する（または新しいセッションを開始）：
