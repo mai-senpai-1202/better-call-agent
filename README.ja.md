@@ -59,7 +59,7 @@
 
 ## カバー範囲
 
-**国別ファイル10件＋EU/ECHR枠組みファイル（法域ファイル計11件。EUは独・仏と重なり11か国目ではない）、プレイブック20本（事項別18本＋常駐2本：抜け穴監査と引用ゲート）**——そのうち1冊が引用検証ゲート（`playbooks/citation-verification.md`）で、公式情報源が利用できる場合に提出前に引用条文・判例・期限を照合し、未確認のものは隔離して明記するよう設計されている。さらに変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
+**国別ファイル10件＋EU/ECHR枠組みファイル（法域ファイル計11件。EUは独・仏と重なり11か国目ではない）、プレイブック26本（事項別18本＋常駐2本：抜け穴監査と引用ゲート＋エンジン6本：法調査、攻勢戦略、立証責任、抵触法、文書セキュリティ、期限エンジン）**——そのうち1冊が引用検証ゲート（`playbooks/citation-verification.md`）で、公式情報源が利用できる場合に提出前に引用条文・判例・期限を照合し、未確認のものは隔離して明記するよう設計されている。さらに変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
 
 | ファイル | 範囲 |
 |---|---|
@@ -98,6 +98,12 @@
 | `playbooks/real-estate.md` | 不動産：購入紛争、権原、瑕疵、担保権実行への防御 |
 | `playbooks/corporate-equity.md` | 会社・株式：株主紛争、取締役の義務、退出 |
 | `playbooks/citation-verification.md` | 引用検証ゲート：条文・判例・期限を公式情報源が得られる範囲で照合し、未確認（unverified）は隔離して明記 |
+| `playbooks/legal-research.md` | 法調査エンジン：法源の序列、版、判例の効力 |
+| `playbooks/offensive-strategy.md` | 攻勢戦略：予備的請求、反訴、第三者、保全・規制救済 |
+| `playbooks/burden-of-proof.md` | 立証責任と証拠：要件マップ、証明基準、証拠保全 |
+| `playbooks/conflict-of-laws.md` | 抵触法：管轄、準拠法、判決の承認・執行 |
+| `playbooks/document-security.md` | 文書セキュリティ：信頼できない文書、プロンプト注入対策 |
+| `playbooks/deadline-engine.md` | 期限エンジン：構造化した期限記録と計算確認 |
 | `examples/cn-traffic-appeal.md` | 架空の例：中国の交通反則切符への不服申立て |
 | `examples/us-dui-first-offense.md` | 架空の例：米国での初犯飲酒運転 |
 | `examples/cn-loan-contract.md` | 架空の例：中国の個人間貸借契約紛争 |

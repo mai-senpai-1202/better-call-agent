@@ -194,6 +194,22 @@ def main(argv: list[str]) -> int:
                   f"{path.relative_to(root)} has no dated scoped Last verified line")
     rep.check((root / "evals" / "results-2027-01-01.md").is_file(),
               "evals/results-2027-01-01.md missing (recorded eval run)")
+    # 7d. V2: eight engines in SKILL.md; six engine playbooks with the
+    # required scope/inputs/workflow/outputs/failure sections.
+    for engine in ["Legal research", "Evidence analysis", "Offensive strategy",
+                   "Defensive strategy", "Adversarial simulation",
+                   "Negotiation & game theory", "Verification / anti-hallucination",
+                   "Strategy output"]:
+        rep.check(engine in skill, f"SKILL.md eight-engines table missing: {engine}")
+    for slug in ["legal-research", "offensive-strategy", "burden-of-proof",
+                 "conflict-of-laws", "document-security", "deadline-engine"]:
+        path = root / "playbooks" / f"{slug}.md"
+        rep.check(path.is_file(), f"missing engine playbook: playbooks/{slug}.md")
+        text = texts.get(path, "")
+        for section in ["## Scope", "## Inputs", "## Workflow",
+                        "## Outputs", "## Failure handling"]:
+            rep.check(section in text,
+                      f"playbooks/{slug}.md missing section: {section}")
 
     # 8. Banned leftovers and privacy/secret shapes in published text.
     scan = dict(texts)

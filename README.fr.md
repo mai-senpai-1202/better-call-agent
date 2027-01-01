@@ -59,7 +59,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 ## Couverture
 
-**10 fichiers pays dédiés plus le cadre UE/CEDH (11 fichiers de juridiction ; l'UE recoupe l'Allemagne/la France et n'est pas un 11e pays) et 20 playbooks (18 de matière + 2 permanents : audit des failles et porte de vérification)** — l'un des 20 est la porte de vérification des citations (`playbooks/citation-verification.md`), conçue pour contrôler les textes, décisions et délais cités par rapport aux sources officielles avant livraison lorsque ces sources sont disponibles, en isolant tout élément non vérifié — plus 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
+**10 fichiers pays dédiés plus le cadre UE/CEDH (11 fichiers de juridiction ; l'UE recoupe l'Allemagne/la France et n'est pas un 11e pays) et 26 playbooks (18 de matière + 2 permanents : audit des failles et porte de vérification + 6 moteurs : recherche juridique, stratégie offensive, charge de la preuve, conflit de lois, sécurité documentaire, moteur de délais)** — l'un des 20 est la porte de vérification des citations (`playbooks/citation-verification.md`), conçue pour contrôler les textes, décisions et délais cités par rapport aux sources officielles avant livraison lorsque ces sources sont disponibles, en isolant tout élément non vérifié — plus 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
 
 | Fichier | Portée |
 |---|---|
@@ -98,6 +98,12 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `playbooks/real-estate.md` | Immobilier : litiges d'achat, titre, défauts, défense contre la saisie |
 | `playbooks/corporate-equity.md` | Sociétés et participations : litiges entre associés, devoirs des dirigeants, sorties |
 | `playbooks/citation-verification.md` | Porte de vérification des citations : textes, décisions et délais contrôlés sur sources officielles lorsque disponibles ; le non-vérifié (unverified) est isolé et étiqueté |
+| `playbooks/legal-research.md` | Moteur de recherche juridique : hiérarchie des sources, versions, autorité des précédents |
+| `playbooks/offensive-strategy.md` | Stratégie offensive : demandes subsidiaires, reconvention, tiers, mesures provisoires/régulation |
+| `playbooks/burden-of-proof.md` | Charge de la preuve et preuves : carte des éléments, standards, conservation |
+| `playbooks/conflict-of-laws.md` | Conflit de lois : compétence, loi applicable, reconnaissance/exécution |
+| `playbooks/document-security.md` | Sécurité documentaire : documents non fiables, défense anti-injection |
+| `playbooks/deadline-engine.md` | Moteur de délais : enregistrements structurés et vérification des calculs |
 | `examples/cn-traffic-appeal.md` | Exemple fictif : recours contre une contravention en Chine |
 | `examples/us-dui-first-offense.md` | Exemple fictif : première conduite en état d'ivresse aux États-Unis |
 | `examples/cn-loan-contract.md` | Exemple fictif : litige de prêt privé en Chine |

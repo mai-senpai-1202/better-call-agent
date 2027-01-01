@@ -59,7 +59,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 ## Cobertura
 
-**10 archivos de país dedicados más el marco UE/CEDH (11 archivos de jurisdicción; la UE se solapa con Alemania/Francia y no es un undécimo país) y 20 playbooks (18 de materia + 2 permanentes: auditoría de resquicios y puerta de citas)** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+**10 archivos de país dedicados más el marco UE/CEDH (11 archivos de jurisdicción; la UE se solapa con Alemania/Francia y no es un undécimo país) y 26 playbooks (18 de materia + 2 permanentes: auditoría de resquicios y puerta de citas + 6 motores: investigación jurídica, estrategia ofensiva, carga de la prueba, conflicto de leyes, seguridad documental, motor de plazos)** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
 | Archivo | Alcance |
 |---|---|
@@ -98,6 +98,12 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/real-estate.md` | Bienes raíces: litigios de compra, título, defectos, defensa ante ejecución hipotecaria |
 | `playbooks/corporate-equity.md` | Sociedades y participaciones: litigios entre socios, deberes de administradores, salidas |
 | `playbooks/citation-verification.md` | Puerta de verificación de citas: normas, precedentes y plazos contrastados con fuentes oficiales cuando estén disponibles; lo no verificado (unverified) se aísla y etiqueta |
+| `playbooks/legal-research.md` | Motor de investigación jurídica: jerarquía de fuentes, versiones, peso del precedente |
+| `playbooks/offensive-strategy.md` | Estrategia ofensiva: pretensiones subsidiarias, reconvención, terceros, medidas cautelares/regulación |
+| `playbooks/burden-of-proof.md` | Carga de la prueba y evidencia: mapa de elementos, estándares, conservación |
+| `playbooks/conflict-of-laws.md` | Conflicto de leyes: jurisdicción, ley aplicable, reconocimiento/ejecución |
+| `playbooks/document-security.md` | Seguridad documental: documentos no confiables, defensa antiinyección |
+| `playbooks/deadline-engine.md` | Motor de plazos: registros estructurados y verificación de cómputos |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
 | `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |

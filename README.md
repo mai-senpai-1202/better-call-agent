@@ -59,7 +59,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
-**10 dedicated country files plus the EU/ECHR framework file (11 jurisdiction files; the EU file overlaps Germany/France and is not an 11th country), and 20 playbooks (18 matter playbooks + 2 always-loaded: loophole audit and citation gate)** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
+**10 dedicated country files plus the EU/ECHR framework file (11 jurisdiction files; the EU file overlaps Germany/France and is not an 11th country), and 26 playbooks (18 matter playbooks + 2 always-loaded: loophole audit and citation gate + 6 engine playbooks: legal research, offensive strategy, burden of proof, conflict of laws, document security, deadline engine)** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
 
 | File | Scope |
 |---|---|
@@ -98,6 +98,12 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `playbooks/citation-verification.md` | Citation verification gate: cited statutes, cases, and deadlines checked against official sources where available; anything unverified is isolated and labeled |
+| `playbooks/legal-research.md` | Legal research engine: source hierarchy, versions, precedent weight |
+| `playbooks/offensive-strategy.md` | Offensive strategy: alternative claims, counterclaim, third parties, interim/regulatory routes |
+| `playbooks/burden-of-proof.md` | Burden of proof & evidence: element map, standards, preservation |
+| `playbooks/conflict-of-laws.md` | Conflict of laws: jurisdiction, applicable law, recognition/enforcement |
+| `playbooks/document-security.md` | Document security: untrusted documents, prompt-injection defence |
+| `playbooks/deadline-engine.md` | Deadline engine: structured deadline records and counting checks |
 | `examples/cn-traffic-appeal.md` | Fictional example: China traffic-ticket appeal |
 | `examples/us-dui-first-offense.md` | Fictional example: US first-offense DUI |
 | `examples/cn-loan-contract.md` | Fictional example: China private-loan contract dispute |

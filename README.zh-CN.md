@@ -59,7 +59,7 @@
 
 ## 覆盖范围
 
-**开箱即用：10 个国家专属文件 + 欧盟/ECHR 框架文件（共 11 个法域文件；欧盟与德/法重叠，不算第 11 国）、20 本打法（18 本事项打法 + 2 本常驻：空子排查与引用核查门）**——其中一本是引用核查门（`playbooks/citation-verification.md`），旨在交付前在官方来源可得时逐条核对所引法条、判例与期限，未核实（unverified）隔离标注；另有 `evals/` 里 10 个虚构回归测试案，改动后跑一遍防退化。
+**开箱即用：10 个国家专属文件 + 欧盟/ECHR 框架文件（共 11 个法域文件；欧盟与德/法重叠，不算第 11 国）、26 本打法（18 本事项打法 + 2 本常驻：空子排查与引用核查门 + 6 本引擎打法：法律研究、主动进攻、举证责任、法律冲突、文档安全、期限引擎）**——其中一本是引用核查门（`playbooks/citation-verification.md`），旨在交付前在官方来源可得时逐条核对所引法条、判例与期限，未核实（unverified）隔离标注；另有 `evals/` 里 10 个虚构回归测试案，改动后跑一遍防退化。
 
 | 文件 | 范围 |
 |---|---|
@@ -98,6 +98,12 @@
 | `playbooks/real-estate.md` | 房地产：购房纠纷、产权、瑕疵、止赎抗辩 |
 | `playbooks/corporate-equity.md` | 公司与股权：股东纠纷、董事义务、退出 |
 | `playbooks/citation-verification.md` | 引用核查门：法条、判例、期限在官方来源可得时逐条核查，未核实（unverified）隔离标注 |
+| `playbooks/legal-research.md` | 法律研究引擎：法源层级、版本、判例效力 |
+| `playbooks/offensive-strategy.md` | 主动进攻：备位请求、反诉、第三方、保全与监管救济 |
+| `playbooks/burden-of-proof.md` | 举证责任与证据：要件映射、证明标准、证据保全 |
+| `playbooks/conflict-of-laws.md` | 法律冲突：管辖、准据法、判决承认执行 |
+| `playbooks/document-security.md` | 文档安全：不可信文档、提示词注入防护 |
+| `playbooks/deadline-engine.md` | 期限引擎：结构化期限记录与计算复核 |
 | `examples/cn-traffic-appeal.md` | 虚构示例：中国交通罚单申诉 |
 | `examples/us-dui-first-offense.md` | 虚构示例：美国首次酒驾 |
 | `examples/cn-loan-contract.md` | 虚构示例：中国民间借贷合同纠纷 |
