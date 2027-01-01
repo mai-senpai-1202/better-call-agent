@@ -6,7 +6,6 @@
 
 **ストリートの知恵と防御の思考を持つ弁護士エージェント・スキル——グローバル版。普通の弁護士より鋭く、より正確に、より上手く切り口を見つける。**
 
-> 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
 アルバカーキの架空の刑事弁護士の*スタイル*に着想を得ている——あの粘り、抜け穴探し、「必ず方法はある」というエネルギー。本プロジェクトは、いかなるテレビシリーズ、スタジオ、架空のキャラクターとも提携・推奨・関係を持たない。内容はすべてオリジナルである。
 
@@ -19,7 +18,7 @@
 - **最も役立つ点：** 疲れず、読み飛ばさず、最初の理論に惚れ込まないよう設計されている。すべての切り口に強度評価と、それを潰す一撃（キルショット）が付く——どの扉が本物らしく、どれほど強いか判断できる。
 
 1. **まず受任時の聞き取り**——結論の前に事実。誰が、何を、いつ、どんな書面が存在し、どんな期限が迫っているか。
-2. **法域の特定**——中国、米国、英国、EU、あるいは他の英米法系／大陸法系。法廷が変われば戦い方も変わる。
+2. **法域の特定**——中国、米国、英国、EU、あるいは他の英米法系／大陸法系／イスラム法系／混合法系で、州・省・地域まで確認する。法廷が変われば戦い方も変わる。
 3. **罪名／請求の格下げ**——まず法的性質決定を攻める。本当にその罪名、その請求、その金額なのか？
 4. **Goodman 抜け穴監査**——9方向の探索と6回の精密チェック（`playbooks/goodman-playbook.md`）をすべての事件で実行し、順位付けした抜け穴リストとして出力する。
 5. **手続と証拠の穴**——停止は適法だったか？証拠の収集・保管・開示は適正だったか？実際に誰が何を見たのか？
@@ -57,11 +56,11 @@
 - 🌍 イスラム法系（サウジアラビア、イラン、パキスタン、マレーシア、UAE、エジプト…適用範囲は国ごとに異なるため、国・地域・裁判所を確認）
 - 🌍 混合法系（南アフリカ、イスラエル、フィリピン、スリランカ、スコットランド、ルイジアナ、ケベック…）
 
-**自分の国を追加する：** `jurisdictions/_template.md` を `jurisdictions/<国コード>.md` にコピーし、公式情報源に基づいて全セクションを埋め（確認するか未確認と明記）、上記リストと `SKILL.md` の選択メニューにその国を追加する。プルリクエスト歓迎——1 PR につき1か国、公式情報源のみ。
+**自分の国を追加する：** `jurisdictions/_template.md` を `jurisdictions/<国コード>.md` にコピーし、公式情報源に基づいて全セクションを埋め（確認するか未確認と明記）、上記リストと `SKILL.md` の選択メニューにその国を追加する。プルリクエスト歓迎——1 PR につき1か国、公式情報源のみ。[CONTRIBUTING.md](CONTRIBUTING.md) を参照。
 
 ## カバー範囲
 
-**11の国・地域と20のプレイブックを標準搭載**。さらに、提出前にすべての条文・判例・期限を公式情報源と照合する引用検証ゲート（`playbooks/citation-verification.md`）と、変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
+**11の国・地域と20のプレイブックを標準搭載**——そのうち1冊が引用検証ゲート（`playbooks/citation-verification.md`）で、公式情報源が利用できる場合に提出前に引用条文・判例・期限を照合し、未確認のものは隔離して明記するよう設計されている。さらに変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
 
 | ファイル | 範囲 |
 |---|---|
@@ -70,14 +69,14 @@
 | `jurisdictions/uk.md` | イギリス（イングランド＆ウェールズ中心） |
 | `jurisdictions/eu.md` | 欧州連合／欧州人権条約の枠組み |
 | `jurisdictions/jp.md` | 日本 |
-| `jurisdictions/de.md` | Germany |
-| `jurisdictions/fr.md` | France |
-| `jurisdictions/kr.md` | South Korea |
-| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
-| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
-| `jurisdictions/br.md` | Brazil |
-| `jurisdictions/common-law.md` | 英米法系一般（カナダ、オーストラリア、ニュージーランド、シンガポール、香港…） |
-| `jurisdictions/civil-law.md` | 大陸法系一般（ドイツ、フランス、日本、韓国…） |
+| `jurisdictions/de.md` | ドイツ |
+| `jurisdictions/fr.md` | フランス |
+| `jurisdictions/kr.md` | 韓国 |
+| `jurisdictions/au.md` | オーストラリア（連邦＋州・準州ごとの注記） |
+| `jurisdictions/ca.md` | カナダ（連邦＋州ごとの注記。ケベック州の大陸法） |
+| `jurisdictions/br.md` | ブラジル |
+| `jurisdictions/common-law.md` | 英米法系一般（ニュージーランド、シンガポール、香港、アイルランド…） |
+| `jurisdictions/civil-law.md` | 大陸法系一般（スペイン、イタリア、オランダ、台湾…） |
 | `jurisdictions/islamic-law.md` | イスラム法系一般（サウジアラビア、イラン、パキスタン、マレーシア、UAE、エジプト…） |
 | `jurisdictions/mixed-law.md` | 混合法系一般（南アフリカ、イスラエル、フィリピン、スリランカ、スコットランド、ルイジアナ、ケベック…） |
 | `playbooks/goodman-playbook.md` | Goodman プレイブック——抜け穴監査：9方向の探索、創造的論証、相手方分析、感度トレーニング |
@@ -93,12 +92,12 @@
 | `playbooks/administrative-penalty.md` | 行政処分：聴聞、再審査、訴訟、手続攻撃 |
 | `playbooks/landlord-tenant.md` | 賃貸借：明渡し、敷金、賃料滞納、修繕 |
 | `playbooks/small-claims.md` | 少額訴訟：申立て、証拠、欠席判決、執行 |
-| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
-| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
-| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
-| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
-| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
-| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/intellectual-property.md` | 知的財産：商標、著作権、特許、営業秘密 |
+| `playbooks/tax.md` | 税務紛争：税務調査、加算税・罰則、再審査、国境を越える問題 |
+| `playbooks/immigration.md` | 移民・ビザ：拒否、退去強制、庇護、就労と家族 |
+| `playbooks/bankruptcy.md` | 破産・倒産：免責、差押禁止財産、否認・取戻し、債権者回収 |
+| `playbooks/real-estate.md` | 不動産：購入紛争、権原、瑕疵、担保権実行への防御 |
+| `playbooks/corporate-equity.md` | 会社・株式：株主紛争、取締役の義務、退出 |
 | `playbooks/citation-verification.md` | 引用検証ゲート：条文・判例・期限を公式情報源と照合し、未確認は隔離して明記 |
 | `examples/cn-traffic-appeal.md` | 架空の例：中国の交通反則切符への不服申立て |
 | `examples/us-dui-first-offense.md` | 架空の例：米国での初犯飲酒運転 |

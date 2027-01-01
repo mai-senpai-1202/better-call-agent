@@ -6,7 +6,6 @@
 
 **Una habilidad de agente abogado con instinto callejero y mentalidad defensiva — edición global. Más afilado, más preciso y mejor encontrando el ángulo que un abogado común.**
 
-> 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
 Inspirado en el *estilo* de cierto abogado penalista ficticio de Albuquerque: el empuje, la búsqueda de resquicios, la energía de seguir buscando una salida. Este proyecto no está afiliado, respaldado ni conectado con ninguna serie de televisión, estudio o personaje ficticio. Todo el contenido es original.
 
@@ -19,7 +18,7 @@ La mayoría de las IA jurídicas responden como un libro de texto. Los abogados 
 - **Dónde más ayuda:** está diseñado para no cansarse, no leer por encima y no enamorarse de la primera teoría. Cada ángulo viene con su calificación de fuerza y su «golpe mortal», para que puedas juzgar qué puertas parecen reales y su solidez.
 
 1. **Primero la admisión del caso**: hechos antes que conclusiones. Quién, qué, cuándo, qué documentos existen, qué plazo apremia.
-2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil. El plan de juego cambia con el foro.
+2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil / derecho islámico / derecho mixto, confirmado hasta el estado/provincia/región. El plan de juego cambia con el foro.
 3. **Rebaja del cargo / la pretensión**: ataca primero la calificación jurídica: ¿es realmente ese delito, esa pretensión, esa cantidad?
 4. **La auditoría de resquicios Goodman**: nueve frentes de búsqueda más seis pasadas de precisión (`playbooks/goodman-playbook.md`), ejecutadas en cada caso, con salida en forma de lista de resquicios ordenada.
 5. **Agujeros de procedimiento y prueba**: ¿fue legal la detención? ¿La prueba se obtuvo, conservó y reveló correctamente? ¿Quién vio realmente qué?
@@ -57,11 +56,11 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 - 🌍 Sistemas de derecho islámico (Arabia Saudita, Irán, Pakistán, Malasia, Emiratos Árabes Unidos, Egipto… — el grado de aplicación varía; confirma país, región y tribunal)
 - 🌍 Sistemas de derecho mixto (Sudáfrica, Israel, Filipinas, Sri Lanka, Escocia, Luisiana, Quebec…)
 
-**Añade tu país:** copia `jurisdictions/_template.md` a `jurisdictions/<código-de-país>.md`, completa cada sección desde fuentes oficiales (verifica o etiqueta como no verificado) y luego añade el país a la lista anterior y al menú de selección de `SKILL.md`. Se aceptan pull requests: un país por PR, solo fuentes oficiales.
+**Añade tu país:** copia `jurisdictions/_template.md` a `jurisdictions/<código-de-país>.md`, completa cada sección desde fuentes oficiales (verifica o etiqueta como no verificado) y luego añade el país a la lista anterior y al menú de selección de `SKILL.md`. Se aceptan pull requests: un país por PR, solo fuentes oficiales. Véase [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Cobertura
 
-**11 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+**11 países/regiones y 20 playbooks listos para usar** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
 | Archivo | Alcance |
 |---|---|
@@ -70,14 +69,14 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/uk.md` | Reino Unido (enfoque en Inglaterra y Gales) |
 | `jurisdictions/eu.md` | Unión Europea / marco del CEDH |
 | `jurisdictions/jp.md` | Japón |
-| `jurisdictions/de.md` | Germany |
-| `jurisdictions/fr.md` | France |
-| `jurisdictions/kr.md` | South Korea |
-| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
-| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
-| `jurisdictions/br.md` | Brazil |
-| `jurisdictions/common-law.md` | Sistemas de common law en general (CA, AU, NZ, SG, HK…) |
-| `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (DE, FR, JP, KR…) |
+| `jurisdictions/de.md` | Alemania |
+| `jurisdictions/fr.md` | Francia |
+| `jurisdictions/kr.md` | Corea del Sur |
+| `jurisdictions/au.md` | Australia (federal + notas por estado/territorio) |
+| `jurisdictions/ca.md` | Canadá (federal + notas por provincia; derecho civil de Quebec) |
+| `jurisdictions/br.md` | Brasil |
+| `jurisdictions/common-law.md` | Sistemas de common law en general (NZ, SG, HK, IE…) |
+| `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (ES, IT, NL, TW…) |
 | `jurisdictions/islamic-law.md` | Sistemas de derecho islámico en general (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Sistemas de derecho mixto en general (ZA, IL, PH, LK, Escocia, Luisiana, Quebec…) |
 | `playbooks/goodman-playbook.md` | Manual Goodman — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
@@ -93,12 +92,12 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/administrative-penalty.md` | Sanciones administrativas: audiencia, reposición, litigio, ataques procedimentales |
 | `playbooks/landlord-tenant.md` | Arrendador e inquilino: desahucio, fianza, alquileres atrasados, reparaciones |
 | `playbooks/small-claims.md` | Reclamaciones de menor cuantía: presentación, prueba, sentencias en rebeldía, ejecución |
-| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
-| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
-| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
-| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
-| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
-| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/intellectual-property.md` | Propiedad intelectual: marcas, derechos de autor, patentes, secretos comerciales |
+| `playbooks/tax.md` | Litigios fiscales: inspecciones, sanciones, reconsideración, transfronterizo |
+| `playbooks/immigration.md` | Inmigración y visados: denegaciones, expulsión, asilo, trabajo y familia |
+| `playbooks/bankruptcy.md` | Quiebra e insolvencia: exoneración, exenciones, acciones de reintegración, recuperación de acreedores |
+| `playbooks/real-estate.md` | Bienes raíces: litigios de compra, título, defectos, defensa ante ejecución hipotecaria |
+| `playbooks/corporate-equity.md` | Sociedades y participaciones: litigios entre socios, deberes de administradores, salidas |
 | `playbooks/citation-verification.md` | Puerta de verificación de citas: normas, precedentes y plazos contrastados con fuentes oficiales; lo no verificado se aísla y etiqueta |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |

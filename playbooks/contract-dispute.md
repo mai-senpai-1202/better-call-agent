@@ -2,6 +2,8 @@
 
 Use with the chosen jurisdiction file. Civil law rewards the party with the better paper trail.
 
+> **Verify first:** statutes, deadlines, amounts, and procedure in this playbook are a working frame, not current law. Check every cited rule against the chosen jurisdiction's current official text before relying on it; label anything unchecked **unverified** and never state another jurisdiction's number as local law.
+
 ## Intake
 
 - The contract: signed copy, amendments, standard terms, order confirmations, chat/email trail. If it's oral, reconstruct from messages, payments, and performance.

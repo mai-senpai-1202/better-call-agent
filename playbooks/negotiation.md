@@ -2,6 +2,8 @@
 
 The Goodman core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
 
+> **Verify first:** statutes, deadlines, amounts, and procedure in this playbook are a working frame, not current law. Check every cited rule against the chosen jurisdiction's current official text before relying on it; label anything unchecked **unverified** and never state another jurisdiction's number as local law.
+
 ## Before the table
 
 - **BATNA both sides:** what happens if no deal — trial risk, cost, time, publicity, collateral damage. Their BATNA is your leverage; price it honestly.
@@ -15,7 +17,7 @@ The Goodman core skill: every case is a negotiation with a trial-shaped shadow. 
 1. **Anchor with reasons:** first number plus the documents/logic behind it anchors harder than a bare number.
 2. **Trade, never give:** every concession buys something — money, time, wording, confidentiality, record treatment.
 3. **Shrink the pie fight:** split issues (liability now, quantum later; charge now, sentence later) to bank progress.
-4. **Use the file:** proof problems, disclosure gaps, witness risks — shown selectively, never bluffed where they can check.
+4. **Use the file:** proof problems, disclosure gaps, witness risks — shown selectively and truthfully — never bluffed, checked or not: no false claims about evidence, authority, deadlines, or instructions; selective disclosure is allowed, misrepresentation is not.
 5. **Silence:** after your offer, stop talking. The next voice usually concedes.
 6. **Bracket and close:** "We're at X, you're at Y. Split with [structure] and we sign today" — with authority confirmed.
 7. **Write it down in the room:** heads of terms signed before people leave; memory renegotiates overnight.

@@ -1,6 +1,6 @@
 # Mixed-law systems (general)
 
-> Load when the user picks a country whose law deliberately combines two or more legal families and no country-specific file exists — e.g., South Africa, Israel, the Philippines, Sri Lanka, Scotland (within the UK), and subnational systems such as Louisiana and Québec. **"Mixed" is not one system**: each country mixes different ingredients in different proportions, and the mix often varies by subject (family law from one tradition, commercial law from another, procedure from a third). This file is the shared method, not a substitute. Verify the chosen country's current law from official sources, subject by subject.
+> Load when the user picks a country whose law deliberately combines two or more legal families and no country-specific file exists — e.g., South Africa, Israel, the Philippines, Sri Lanka, and subnational systems such as Louisiana and Québec. Scotland is mixed in character but sits inside the UK: load `uk.md` first and use this file only as a supplement on the mixed-system method. **"Mixed" is not one system**: each country mixes different ingredients in different proportions, and the mix often varies by subject (family law from one tradition, commercial law from another, procedure from a third). This file is the shared method, not a substitute. Verify the chosen country's current law from official sources, subject by subject.
 
 ## Shared skeleton
 
@@ -16,7 +16,7 @@
 - **Israel**: common-law foundations + codified statutes (increasingly continental in style) + religious courts (rabbinical, Sharia, Druze, Christian) with jurisdiction over marriage/divorce for their communities; civil courts handle most other matters. Who you are determines the family-law forum.
 - **Philippines**: Spanish civil law (Civil Code) + American common-law procedure, evidence, and constitutional law; Muslim personal law (Code of Muslim Personal Laws) applies in specified regions/communities; indigenous customary law recognized in defined areas.
 - **Sri Lanka**: Roman-Dutch law (general private law) + English law (commercial, evidence) + Kandyan, Thesawalamai (Tamil), and Muslim personal laws by community/region.
-- **Scotland**: its own mixed system inside the UK — civil-law roots, precedent, separate courts and criminal procedure; never apply England & Wales rules to Scotland (see `jurisdictions/uk.md`).
+- **Scotland**: its own mixed system inside the UK — civil-law roots, precedent, separate courts and criminal procedure; never apply England & Wales rules to Scotland. Primary file: `uk.md`; this file supplements on method only.
 - **Louisiana (US)**: civil-code private law inside a common-law federation; federal law and procedure still apply in federal court. **Québec (Canada)**: Civil Code of Québec for private law, common-law public/criminal law federally. In both, the state/province is the jurisdiction that matters.
 - **Mauritius, Seychelles, Malta, Cyprus**: French civil codes + English procedure/precedent in varying proportions.
 

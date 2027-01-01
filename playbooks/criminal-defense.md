@@ -2,6 +2,8 @@
 
 Use with the chosen jurisdiction file. The jurisdiction file supplies the rules; this playbook supplies the fight plan.
 
+> **Verify first:** statutes, deadlines, amounts, and procedure in this playbook are a working frame, not current law. Check every cited rule against the chosen jurisdiction's current official text before relying on it; label anything unchecked **unverified** and never state another jurisdiction's number as local law.
+
 ## First hour (arrest / detention / police at the door)
 
 1. Silence + lawyer. Script: "I want a lawyer. I won't answer questions until I've had legal advice." Repeat, politely, forever. **Jurisdiction note:** this silence script applies in common-law jurisdictions. China has no right to silence: a suspect under interrogation must answer truthfully (如实陈述), but may check the interrogation record (核对讯问笔录), demand corrections and additions (要求更正补充), and refuse to sign an inaccurate record (拒绝签署不实笔录).
@@ -47,7 +49,7 @@ Present, in writing: trial win probability drivers, plea offer terms, sentencing
 
 | Risk | Guardrail |
 |---|---|
-| Self-incrimination in "informal" talks | Silence script, no exceptions |
+| Self-incrimination in "informal" talks | Jurisdiction-dependent script (see First hour): silence + lawyer where silence is a right; in China, truthful answers plus record-checking/correction rights — never import the silence script there |
 | Evidence overwritten (CCTV/bodycam) | Preservation letters in week one |
 | Plea collateral damage | Immigration/license/firearms check pre-plea |
 | Co-defendant conflicts | Separate advice; no joint stories |

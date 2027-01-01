@@ -1,6 +1,6 @@
 # Playbook: Citation verification — the gate before delivery
 
-Use with the chosen jurisdiction file, `playbooks/goodman-playbook.md`, and the matter playbook. This is not a research nicety. It is a gate: **no citation leaves the desk until it has been checked, graded, and logged.** A sharp angle built on an invented article number, a repealed provision, or a case that no longer says what you claim is worse than no angle at all — it burns the client's credibility and yours in one move.
+Use with the chosen jurisdiction file, `goodman-playbook.md`, and the matter playbook. This is not a research nicety. It is a gate: **no citation leaves the desk until it has been checked, graded, and logged.** A sharp angle built on an invented article number, a repealed provision, or a case that no longer says what you claim is worse than no angle at all — it burns the client's credibility and yours in one move.
 
 The rule in one line: **if you cannot show the source, you cannot lean on it.**
 
@@ -162,29 +162,29 @@ If any box cannot be ticked, deliver with the gap stated at the top — or do no
 
 ### Intake questionnaire
 
-- Which country and region govern this matter, and which official source will citations be checked against?
-- What paper already exists — notices, decisions, contracts, prior filings — and what provisions or cases does that paper cite?
-- What are the operative dates (act, decision, service, filing) that decide which version of the law applies?
-- Has the user been given any deadline, amount, or article number by an official, opponent, or adviser that must be verified before use?
-- Are there foreign-language texts, translations, or cross-border elements that cap any citation at yellow?
-- What will this deliverable be used for — advice, negotiation, filing — and therefore how much weight must each citation bear?
+- [ ] Which country and region govern this matter, and which official source will citations be checked against?
+- [ ] What paper already exists — notices, decisions, contracts, prior filings — and what provisions or cases does that paper cite?
+- [ ] What are the operative dates (act, decision, service, filing) that decide which version of the law applies?
+- [ ] Has the user been given any deadline, amount, or article number by an official, opponent, or adviser that must be verified before use?
+- [ ] Are there foreign-language texts, translations, or cross-border elements that cap any citation at yellow?
+- [ ] What will this deliverable be used for — advice, negotiation, filing — and therefore how much weight must each citation bear?
 
 ### Procedural red flags
 
-- A citation that exists only in a summary, a headnote, a blog post, or another AI's draft — with no official text behind it.
-- Provision numbers that do not resolve in the official source, or resolve to unrelated subject matter.
-- Quoted wording that cannot be found verbatim in the official text.
-- A case with no court, no date, or a holding that fits the facts suspiciously perfectly.
-- Deadlines stated without a start event, counting method, or rollover rule.
-- Amounts, thresholds, or penalty ranges with no source figure and no recalculation.
-- Current text cited for old conduct (or old text for current conduct) with no transitional analysis.
-- Conflicting sources resolved by picking the convenient one without disclosure.
+- [ ] A citation that exists only in a summary, a headnote, a blog post, or another AI's draft — with no official text behind it.
+- [ ] Provision numbers that do not resolve in the official source, or resolve to unrelated subject matter.
+- [ ] Quoted wording that cannot be found verbatim in the official text.
+- [ ] A case with no court, no date, or a holding that fits the facts suspiciously perfectly.
+- [ ] Deadlines stated without a start event, counting method, or rollover rule.
+- [ ] Amounts, thresholds, or penalty ranges with no source figure and no recalculation.
+- [ ] Current text cited for old conduct (or old text for current conduct) with no transitional analysis.
+- [ ] Conflicting sources resolved by picking the convenient one without disclosure.
 
 ### Pre-delivery QA
 
-- Ledger complete: one row per citation, no blank cells, grades with reasons.
-- Green means official, current-or-operative version, read word by word — nothing less.
-- Yellow labelled in the text; red and NOT_FOUND isolated, with conclusions withdrawn or made conditional.
-- Case history, hierarchy, and fact fit checked; adverse authority searched for, not stumbled into.
-- Numbers re-footed; deadlines carry their mechanics or a "verify current law" label.
-- Final text re-read against the ledger, line by line, after the last edit — edits after the gate re-open the gate.
+- [ ] Ledger complete: one row per citation, no blank cells, grades with reasons.
+- [ ] Green means official, current-or-operative version, read word by word — nothing less.
+- [ ] Yellow labelled in the text; red and NOT_FOUND isolated, with conclusions withdrawn or made conditional.
+- [ ] Case history, hierarchy, and fact fit checked; adverse authority searched for, not stumbled into.
+- [ ] Numbers re-footed; deadlines carry their mechanics or a "verify current law" label.
+- [ ] Final text re-read against the ledger, line by line, after the last edit — edits after the gate re-open the gate.

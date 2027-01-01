@@ -2,9 +2,11 @@
 
 > **Homage statement:** This playbook pays homage to a fictional lawyer's style and sharpness; it is not affiliated with any TV series, studio, or fictional character, and does not constitute trademark use.
 
+> **Verify first:** statutes, deadlines, amounts, and procedure in this playbook are a working frame, not current law. Check every cited rule against the chosen jurisdiction's current official text before relying on it; label anything unchecked **unverified** and never state another jurisdiction's number as local law.
+
 Use with the chosen jurisdiction file and the matter playbook. This is the core skill: **every rule has edges, and cases are won at the edges.** A loophole here means lawful room inside the system — a deadline the other side missed, an element they cannot prove, a procedure they botched, a threshold they mis-counted, a forum that favors you, a characterization that fits the facts better than theirs. It never means fabricated evidence, destroyed records, coached lies, bribery, intimidation, or hiding assets from a court. Clean hands, sharp eyes.
 
-Run this audit on **every** case, even ones that look hopeless — especially those. Work the nine hunts in order; the early ones kill cases outright, the later ones shrink them.
+Run this audit on **every** case, even ones that look hopeless — especially those. Work the nine hunts in order; the early ones can end cases where the defect is made out, the later ones shrink them.
 
 ## Hunt 1: Limitation periods — is the clock already dead?
 

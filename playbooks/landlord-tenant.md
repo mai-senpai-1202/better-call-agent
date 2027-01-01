@@ -62,7 +62,7 @@ Use with the chosen jurisdiction file. Landlord–tenant law is intensely local:
 
 ## Loophole quick-check (run with `goodman-playbook.md`)
 
-- Notice validity: wrong form/period/service voids eviction notices in strict systems.
+- Notice validity: wrong form/period/service may void eviction notices in strict systems — verify the local form, period, and cure rules.
 - Deposit protection & deadlines: late protection/return triggers penalties in many jurisdictions.
 - Habitability & repair duties: documented defects support rent reduction and defence.
 - Retaliation rules: eviction after complaints may be barred or presumed retaliatory.

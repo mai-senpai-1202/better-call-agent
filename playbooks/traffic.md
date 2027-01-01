@@ -52,15 +52,15 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 |---|---|
 | Refusing a test blindly | Know refusal penalties in advance |
 | Paying a ticket = admitting | Check points/record effect before paying |
-| Dashcam overwritten | Save/export within 24 hours |
+| Dashcam overwritten | Save/export promptly (practical guidance: within 24 hours — not a statutory deadline) |
 | Insurer recorded statement unprepared | Written questions, prepared answers |
 | Nomination deadlines (camera tickets) | Calendar on receipt |
 
 ## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Device calibration & operator certification records: expired paper, dead reading.
-- Observation/operator procedure: skipped steps (observation period, signage, road markings) void tickets.
-- Camera-ticket nomination & service deadlines: defective service kills default liability.
+- Observation/operator procedure: skipped steps (observation period, signage, road markings) may invalidate the ticket — verify which defects are fatal in current local law.
+- Camera-ticket nomination & service deadlines: defective service may defeat default liability — verify service rules and cure provisions.
 - Speed margin & measurement tolerance: recount against the threshold that triggers points/ban.
 - Paying = admitting in many systems: check points/record effect before any payment.
 

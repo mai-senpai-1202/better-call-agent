@@ -1,18 +1,16 @@
 # Common-law systems (general)
 
-> Load when the user picks a common-law country without its own file here — e.g., Canada, Australia, New Zealand, Singapore, Hong Kong, South Africa (mixed), Ireland. Then verify that country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
+> Load when the user picks a common-law country without its own file here — e.g., New Zealand, Singapore, Hong Kong, Ireland. Countries with their own file (United States, United Kingdom, Australia, Canada) load that file instead; mixed systems (e.g., South Africa) load `mixed-law.md`. Then verify the chosen country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
 
 ## Shared skeleton
 
 - Adversarial trial, precedent (stare decisis), statutes interpreted through case law.
-- Criminal: prosecution bears proof beyond reasonable doubt; presumption of innocence; right to silence in most; exclusionary rules for improperly obtained evidence (strength varies: strong in US, discretionary balancing in CA/AU/NZ).
+- Criminal: prosecution bears proof beyond reasonable doubt; presumption of innocence; right to silence in most; exclusionary rules for improperly obtained evidence (strength varies: strong in US, discretionary balancing in some systems (e.g., NZ; CA/AU have their own files)).
 - Civil: balance of probabilities, pleadings → discovery/disclosure → trial; costs often follow the event outside the US.
 - Plea/charge negotiation is normal everywhere; sentencing discounts for early guilty pleas are common.
 
 ## Official sources (examples — always use the chosen country's)
 
-- Canada: https://laws-lois.justice.gc.ca ; courts https://www.scc-csc.ca
-- Australia: https://www.legislation.gov.au ; state legislation sites for most criminal law
 - New Zealand: https://www.legislation.govt.nz
 - Singapore: https://sso.agc.gov.sg
 - Hong Kong: https://www.elegislation.gov.hk

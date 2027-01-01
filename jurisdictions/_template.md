@@ -37,3 +37,18 @@
 | Risk | Trigger | Guardrail |
 |---|---|---|
 |  |  |  |
+
+## Country Playbook Appendix
+
+- **Procedure map:** the local route for the common matter types (criminal, civil money, labor, family, administrative), forum by forum.
+- **Deadlines:** each filing/appeal/limitation concept with its start event and counting method — verify current day-count against the statute in force; never copy another country's numbers.
+- **Court hierarchy:** levels, what each decides, and where appeals go.
+- **Negotiation culture:** plea/settlement practice, mediation requirements, costs consequences of offers.
+- **Evidence points:** admissibility, exclusion, disclosure, and expert-evidence rules that differ from the family skeleton.
+
+## Street rights: stops, ID checks, and searches
+
+- What police may demand on the street / at a traffic stop (ID, answers, search, detention), and the legal basis for each.
+- Whether a Miranda-style caution or equivalent rights notification exists here; quote the official wording if it does, and say plainly if it does not — never import another country's script.
+- What the person may say, must say, and may refuse, in the local language with translation; consequences of silence or refusal.
+- How to record the encounter lawfully and what to preserve for a later complaint or exclusion application.

@@ -60,7 +60,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
-**11 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
+**11 countries/regions and 20 playbooks out of the box** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
 
 | File | Scope |
 |---|---|
@@ -98,7 +98,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
-| `playbooks/citation-verification.md` | Citation verification gate: every statute, case, and deadline checked against official sources; anything unverified is isolated and labeled |
+| `playbooks/citation-verification.md` | Citation verification gate: cited statutes, cases, and deadlines checked against official sources where available; anything unverified is isolated and labeled |
 | `examples/cn-traffic-appeal.md` | Fictional example: China traffic-ticket appeal |
 | `examples/us-dui-first-offense.md` | Fictional example: US first-offense DUI |
 | `examples/cn-loan-contract.md` | Fictional example: China private-loan contract dispute |
@@ -180,7 +180,7 @@ The agent should: ask the missing facts, identify the jurisdiction, then give yo
 
 ## Disclaimer
 
-This project provides general legal information and preparation help only. It is not legal advice, does not create an attorney–client relationship, and laws change and vary by locality. Verify every statute, deadline, and filing rule against official sources, and consult a licensed attorney in the relevant jurisdiction for advice on your specific situation.
+This project provides general legal information and preparation help only. It is not legal advice, does not create an attorney–client relationship, and laws change and vary by locality. Verify cited statutes, deadlines, and filing rules against official sources, and consult a licensed attorney in the relevant jurisdiction for advice on your specific situation.
 
 ## License
 

@@ -6,7 +6,6 @@
 
 **一个街头智慧、防守思维的律师智能体技能包——全球版。比普通律师更灵敏、更精准、更会找角度。**
 
-> 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
 灵感来自某位虚构的阿尔伯克基刑事律师的*风格*——那股拼劲、钻空子的本事和不断找办法的劲头。本项目与任何电视剧、制片方或虚构角色无关，未获其背书或关联。全部内容为原创。
 
@@ -57,11 +56,11 @@
 - 🌍 伊斯兰法系（沙特、伊朗、巴基斯坦、马来西亚、阿联酋、埃及……适用程度各国不同，须确认国家、地区与法院）
 - 🌍 混合法系（南非、以色列、菲律宾、斯里兰卡、苏格兰、路易斯安那、魁北克……）
 
-**新增你的国家：** 把 `jurisdictions/_template.md` 复制为 `jurisdictions/<国家代码>.md`，依据官方来源填满每一节（核实或标注未证实），再把该国加进上面的列表和 `SKILL.md` 的选择菜单。欢迎提交 Pull Request——一个 PR 一个国家，只认官方来源。
+**新增你的国家：** 把 `jurisdictions/_template.md` 复制为 `jurisdictions/<国家代码>.md`，依据官方来源填满每一节（核实或标注未证实），再把该国加进上面的列表和 `SKILL.md` 的选择菜单。欢迎提交 Pull Request——一个 PR 一个国家，只认官方来源。见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 覆盖范围
 
-**开箱即用：11 个国家/地区、20 本打法**，外加引用核查门（`playbooks/citation-verification.md`）——交付前逐条把法条、判例、期限对照官方来源核查，未核实的隔离标注；`evals/` 里有 10 个虚构回归测试案，改动后跑一遍防退化。
+**开箱即用：11 个国家/地区、20 本打法**——其中一本是引用核查门（`playbooks/citation-verification.md`），旨在交付前在官方来源可得时逐条核对所引法条、判例与期限，未核实的隔离标注；另有 `evals/` 里 10 个虚构回归测试案，改动后跑一遍防退化。
 
 | 文件 | 范围 |
 |---|---|
@@ -70,14 +69,14 @@
 | `jurisdictions/uk.md` | 英国（以英格兰和威尔士为主） |
 | `jurisdictions/eu.md` | 欧盟／《欧洲人权公约》框架 |
 | `jurisdictions/jp.md` | 日本 |
-| `jurisdictions/de.md` | Germany |
-| `jurisdictions/fr.md` | France |
-| `jurisdictions/kr.md` | South Korea |
-| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
-| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
-| `jurisdictions/br.md` | Brazil |
-| `jurisdictions/common-law.md` | 英美法系通则（加拿大、澳大利亚、新西兰、新加坡、香港……） |
-| `jurisdictions/civil-law.md` | 大陆法系通则（德国、法国、日本、韩国……） |
+| `jurisdictions/de.md` | 德国 |
+| `jurisdictions/fr.md` | 法国 |
+| `jurisdictions/kr.md` | 韩国 |
+| `jurisdictions/au.md` | 澳大利亚（联邦 + 逐州/领地注记） |
+| `jurisdictions/ca.md` | 加拿大（联邦 + 逐省注记；魁北克大陆法系） |
+| `jurisdictions/br.md` | 巴西 |
+| `jurisdictions/common-law.md` | 英美法系通则（新西兰、新加坡、香港、爱尔兰……） |
+| `jurisdictions/civil-law.md` | 大陆法系通则（西班牙、意大利、荷兰、台湾……） |
 | `jurisdictions/islamic-law.md` | 伊斯兰法系通则（沙特、伊朗、巴基斯坦、马来西亚、阿联酋、埃及……） |
 | `jurisdictions/mixed-law.md` | 混合法系通则（南非、以色列、菲律宾、斯里兰卡、苏格兰、路易斯安那、魁北克……） |
 | `playbooks/goodman-playbook.md` | Goodman 手册——空子排查：九路排查、创造性论证、对手分析、灵敏度训练 |
@@ -93,12 +92,12 @@
 | `playbooks/administrative-penalty.md` | 行政处罚：听证、复议、诉讼、程序攻击 |
 | `playbooks/landlord-tenant.md` | 房东租客：驱逐、押金、欠租、维修 |
 | `playbooks/small-claims.md` | 小额诉讼：立案、证据、缺席判决、执行 |
-| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
-| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
-| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
-| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
-| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
-| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/intellectual-property.md` | 知识产权：商标、版权、专利、商业秘密 |
+| `playbooks/tax.md` | 税务纠纷：稽查、处罚、复议、跨境 |
+| `playbooks/immigration.md` | 移民与签证：拒签、遣返、庇护、工作与家庭 |
+| `playbooks/bankruptcy.md` | 破产与资不抵债：免责、豁免财产、撤销追回、债权人回收 |
+| `playbooks/real-estate.md` | 房地产：购房纠纷、产权、瑕疵、止赎抗辩 |
+| `playbooks/corporate-equity.md` | 公司与股权：股东纠纷、董事义务、退出 |
 | `playbooks/citation-verification.md` | 引用核查门：法条、判例、期限逐条对照官方来源核查，未核实的隔离标注 |
 | `examples/cn-traffic-appeal.md` | 虚构示例：中国交通罚单申诉 |
 | `examples/us-dui-first-offense.md` | 虚构示例：美国首次酒驾 |

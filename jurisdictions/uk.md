@@ -8,7 +8,7 @@
 - Criminal: Magistrates' Court (summary) vs Crown Court (indictable); either-way offences can go either route — venue choice is strategy.
 - Prosecution by the CPS applying the Full Code Test (evidential stage + public interest stage). Representations against charge are a real tool.
 - Sentencing Council guidelines structure most sentences; guilty-plea credit is staged by timing — early plea, bigger discount.
-- Civil: pre-action protocols, costs shifting (loser often pays), small claims / fast track / multi-track allocation.
+- Civil: pre-action protocols, costs shifting (loser often pays), small claims / fast track / intermediate track / multi-track allocation (England & Wales; verify current track thresholds and criteria).
 
 ## Official sources
 
@@ -16,7 +16,7 @@
 - Courts & tribunals: https://www.gov.uk/courts
 - CPS guidance: https://www.cps.gov.uk
 - Sentencing Council: https://www.sentencingcouncil.org.uk
-- PACE Codes of Practice: https://www.gov.uk/government/publications/pace-code-a-2015 (and sibling codes)
+- PACE Codes of Practice: current versions via GOV.UK (search "PACE codes of practice") — verify the version in force; do not rely on archived year-specific copies
 - Judgments: https://caselaw.nationalarchives.gov.uk
 - Scotland: https://www.legislation.gov.uk (Scots law), Scottish Courts https://www.scotcourts.gov.uk; Northern Ireland: https://www.legislation.gov.uk/nia
 

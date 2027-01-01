@@ -86,12 +86,12 @@ Use with the chosen jurisdiction file. Tax procedure is statutory and unforgivin
 ## Jurisdiction notes
 
 - **China:** tax reconsideration is mandatory-first for assessment-type disputes in concept, generally requiring prior payment of tax and late fees or security before applying — verify current rule and windows. Late fee accrues daily on unpaid tax; penalty ranges and first-violation / minor-error leniency benchmarks are published — obtain the current table.
-- **US:** IRS exam → Appeals → Tax Court (prepayment) vs refund suit (pay first) is the core fork; accuracy and fraud penalties, reasonable-cause relief, offers in compromise, and collection due process hearings — verify current thresholds and rates.
+- **US:** IRS exam → Appeals → Tax Court (generally no prepayment of the disputed deficiency) vs refund suit (pay first, then sue for a refund) is the core fork — verify current jurisdictional and payment rules; accuracy and fraud penalties, reasonable-cause relief, offers in compromise, and collection due process hearings — verify current thresholds and rates.
 - **UK/EU:** HMRC enquiry / discovery assessment, appeal and postponement of tax, penalty suspension for careless errors; EU state-aid and VAT cross-border rules overlay national procedure. Interest harmonisation varies. Bottom line everywhere: no fabricated invoices, no destroyed records, no collusive testimony, no hidden accounts.
 
 ## Loophole quick-check (run with `goodman-playbook.md`)
 
-- Assessment limitation: stale years and defective extensions can kill the adjustment outright.
+- Assessment limitation: stale years and defective extensions may defeat the adjustment — verify the limitation rule, extension validity, and exceptions in current law.
 - Reconsideration-first + prepayment gate: the sequence itself is the trap — and the shield if used right.
 - Penalty benchmarks: first-time, minor, voluntarily disclosed errors often price at zero.
 - Computation audit: credits, prepayments, and loss carryforwards the assessment forgot.

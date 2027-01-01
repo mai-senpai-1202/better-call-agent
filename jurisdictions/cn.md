@@ -17,7 +17,7 @@
 - China Government Website regulations library （中国政府网法规库）: https://www.gov.cn/zhengce
 - Supreme People's Court （最高人民法院）: https://www.court.gov.cn (judicial interpretations, guiding cases)
 - Supreme People's Procuratorate （最高人民检察院）: https://www.spp.gov.cn
-- China Judgments Online （中国裁判文书网）: https://wenshu.court.gov.cn (comparable precedents; check the home province first)
+- China Judgments Online （中国裁判文书网）: https://wenshu.court.gov.cn (comparable precedents; check the province where the incident occurred / the deciding court first)
 - People's Court Case Database （人民法院案例库）: https://rmfyalk.court.gov.cn
 - Ministry of Public Security / traffic management （公安部/交管）: https://www.mps.gov.cn ; handling of traffic violations follows local traffic-police official channels
 - Local rules: official websites of the provincial people's congress, government, public security department, and higher people's court where the incident occurred

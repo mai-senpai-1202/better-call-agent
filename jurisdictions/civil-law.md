@@ -1,6 +1,6 @@
 # Civil-law systems (general)
 
-> Load when the user picks a civil-law country without its own file — e.g., Germany, France, Japan, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan. Verify that country's codes from official sources; this file is the shared skeleton.
+> Load when the user picks a civil-law country without its own file — e.g., Spain, Italy, Netherlands, Taiwan. Countries with their own file (China, Japan, Germany, France, South Korea, Brazil) load that file instead. Verify the chosen country's codes from official sources; this file is the shared skeleton.
 
 ## Shared skeleton
 
@@ -12,12 +12,9 @@
 
 ## Official sources (examples — use the chosen country's)
 
-- Germany: https://www.gesetze-im-internet.de
-- France: https://www.legifrance.gouv.fr
-- Japan: https://elaws.e-gov.go.jp
-- South Korea: https://www.law.go.kr
 - Spain: https://www.boe.es ; Italy: https://www.normattiva.it ; Netherlands: https://wetten.overheid.nl
-- Brazil: https://www.planalto.gov.br ; Taiwan: https://law.moj.gov.tw
+- Taiwan: https://law.moj.gov.tw
+- For China, Japan, Germany, France, South Korea, and Brazil, use the official sources in their own jurisdiction files.
 - Court decisions: supreme/constitutional court sites of the chosen country.
 
 ## Procedure stages & deadline concepts

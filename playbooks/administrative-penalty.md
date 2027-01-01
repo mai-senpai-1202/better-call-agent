@@ -68,8 +68,8 @@ Use with the chosen jurisdiction file. Hearing triggers, filing windows, stay ru
 
 ## Loophole quick-check (run with `goodman-playbook.md`)
 
-- Hearing rights: failure to offer a required hearing annuls penalties outright.
-- Notice & reasons defects: wrong provision, no reasons, unsigned decision — procedural kill shots.
+- Hearing rights: failure to offer a required hearing can be a ground to annul the penalty — verify the remedy and its conditions in current law.
+- Notice & reasons defects: wrong provision, no reasons, unsigned decision — procedural attack points (strength depends on the defect and the remedy current law provides).
 - Discretion benchmarks: first offense / minor harm tiers in the agency's own table.
 - Limitation for imposing penalties: stale conduct may be time-barred for punishment.
 - Stay & instalment applications: stop the surcharge clock while you fight.

@@ -87,8 +87,10 @@ straight to a pull request.
 5. **Don't blend borders.** Rules from other countries do not belong in
    the file. A comparative aside is allowed only if labeled as such.
 6. **Register the country in both indexes** (same PR):
-   - `README.md`: add it to "Supported out of the box" and add a row to
-     the Coverage table.
+   - `README.md` and every translated `README.<language>.md`: add it to
+     "Supported out of the box" and add a row to the Coverage table in
+     each. A translation that cannot be updated in the same PR must be
+     flagged in the PR description as lagging, not silently left stale.
    - `SKILL.md`: add it to the Step 0 selection menu, with the
      `jurisdictions/<country-code>.md` path it loads.
 7. **One country per PR.** Reviewers verify sources country by country;
@@ -127,9 +129,10 @@ jurisdiction file instead.
 5. **Give angles with their kill-shot.** Every tactic ships with its
    strength and what defeats it, so the agent never oversells a door that
    is actually locked.
-6. **Register the playbook in both indexes** (same PR): the Playbooks
-   list in `SKILL.md` and the Coverage table in `README.md`, each with a
-   one-line scope description.
+6. **Register the playbook in the indexes** (same PR): the Playbooks
+   list in `SKILL.md` and the Coverage table in `README.md` and every
+   translated `README.<language>.md`, each with a one-line scope
+   description. Flag any translation left lagging in the PR description.
 7. **One playbook per PR.**
 
 Examples (`examples/<country>-<scenario>.md`) follow the same rules:
@@ -195,7 +198,7 @@ that country's official sources, and a title that says it is fictional.
    - [ ] Every statute, deadline, penalty, and amount traces to an
          official source; the rest is labeled **unverified**
    - [ ] No real person's data; examples are fictional
-   - [ ] Indexes updated (`README.md` and `SKILL.md`) if you added a
+   - [ ] Indexes updated (`README.md`, every translated `README.<language>.md`, and `SKILL.md`) if you added a
          country or playbook
    - [ ] Language switcher updated in every `README*.md` if you added a
          translation
