@@ -62,7 +62,7 @@ Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not
 
 - **China:** lease governed mainly by civil-code contract/lease rules and local housing policy; deposit practice often one-to-three months by custom/contract — verify caps and any rental registration/filing locally. Eviction runs through negotiation, mediation, then court enforcement; no self-help lockouts.
 - **US:** state (sometimes city) law controls everything: eviction notice types/periods, deposit caps and return deadlines with possible multiple-damage penalties, habitability and retaliation rules — verify state and city. Some cities add rent control and just-cause eviction limits.
-- **UK:** assured shorthold tenancies historically split into no-fault (Section 21 concept) and fault-based (Section 8 concept) routes, with deposit protection in an authorized scheme and strict notice validity — this area has been under reform, so verify current law before relying on either route.
+- **UK:** assured tenancies: the old no-fault Section 21 route has been **abolished/replaced under recent reform (verify commencement and transitional rules for the tenancy date)** — never advise serving or relying on a Section 21 notice without checking current law; fault-based grounds (Section 8 concept), deposit protection, and strict notice validity remain central.
 
 ## Loophole quick-check (run with `loophole-audit.md`)
 

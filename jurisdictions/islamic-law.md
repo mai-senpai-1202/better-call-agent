@@ -1,6 +1,8 @@
 # Islamic-law systems (general)
 
-> Load when the user picks a country where Islamic law (Sharia) is a formal source of law and no country-specific file exists — e.g., Saudi Arabia, Iran, Pakistan, Malaysia, the United Arab Emirates, Egypt, Jordan, Morocco; Indonesia only for Aceh qanun / religious-court personal-status matters (nationally mixed — route via `mixed-law.md`). **The degree of application varies enormously by country and by subject**: some states apply it across criminal, family, and civil law; others confine it to personal-status (family/inheritance) matters while commercial and criminal law are codified on civil- or common-law lines. This file is the shared skeleton, not a substitute. Verify the chosen country's current codified law from official sources; never assume a classical rule is in force there, and never assume it is not.
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
+> Load for **personal-status / Sharia-court matters** where Islamic law is a formal source and no country file exists — e.g., Saudi Arabia, Iran, Pakistan, the United Arab Emirates, Jordan, Morocco. **Malaysia:** load `mixed-law.md` generally + this file only for state Sharia-court matters. **Egypt:** load `civil-law.md` generally + this file only for personal-status matters. Indonesia only for Aceh qanun / religious-court personal-status matters (nationally mixed — route via `mixed-law.md`). **The degree of application varies enormously by country and by subject**: some states apply it across criminal, family, and civil law; others confine it to personal-status (family/inheritance) matters while commercial and criminal law are codified on civil- or common-law lines. This file is the shared skeleton, not a substitute. Verify the chosen country's current codified law from official sources; never assume a classical rule is in force there, and never assume it is not.
 
 ## Shared skeleton
 

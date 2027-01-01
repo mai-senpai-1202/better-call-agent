@@ -1,5 +1,7 @@
 # United States
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks the United States. Always pin down the **state** — most criminal, traffic, and civil law is state law. Federal rules apply only to federal matters.
 
 ## System shape
@@ -24,7 +26,7 @@
 | Stage | What happens | Deadline pressure |
 |---|---|---|
 | Stop / arrest | Traffic stop, Terry stop, arrest, Miranda warnings before custodial interrogation | Statements made here decide cases; silence is a right, use it |
-| Booking / first appearance | Charges read, bail set, counsel appointed if indigent | Usually within 24–72 hours depending on jurisdiction (verify) |
+| Booking / first appearance | Charges read, bail set, counsel appointed if indigent | Often within roughly 24–72 hours depending on jurisdiction (**unverified magnitude** — verify the exact rule for the state/federal court) |
 | Preliminary hearing / grand jury | Probable cause test (state practice varies) | Waiving it is a bargaining chip — don't give it free |
 | Arraignment | Formal plea: guilty / not guilty / no contest | Plea deadlines set by the court; late pleas lose discounts |
 | Discovery | Prosecution must disclose evidence (Brady: exculpatory material) | Demand it in writing; late disclosure = motions |
@@ -32,7 +34,7 @@
 | Plea negotiation | Charge/sentence bargaining | Offers expire; get every offer in writing |
 | Trial | Jury or bench; proof beyond reasonable doubt | Speedy-trial clocks (state + 6th Amendment) |
 | Sentencing | Guidelines (federal) / ranges (state), mitigation package | Presentence report objections have short windows |
-| Appeal | Notice of appeal | Very short window (often 14–30 days — verify by jurisdiction) |
+| Appeal | Notice of appeal | Very short window (federal criminal/civil and state windows differ, commonly in the ~14–30 day range — **unverified magnitude**, verify by court and judgment type) |
 
 ## Evidence & exclusion angles
 
@@ -55,9 +57,9 @@
 
 ## Scripts
 
-- Police encounter: "I don't consent to searches. Am I free to leave? I want a lawyer." Then stop talking. Polite, boring, silent.
+- Police encounter (**custody matters**): Miranda warnings and the right to appointed counsel attach to **custodial interrogation**; in a non-custodial stop, invoking "Miranda rights" does not stop lawful orders, and drivers must generally produce licence/registration (and step out if ordered — verify state law). Script: produce required documents, then "I don't consent to searches. Am I free to leave?" If arrested/custodial: "I'm invoking my right to remain silent and my right to counsel." Then stop talking. Polite, boring, silent.
 - After arrest: "I'm invoking my right to remain silent and my right to counsel." Nothing else, to anyone, including cellmates and recorded jail phones.
-- To a prosecutor (through counsel where required): "My client will consider a resolution that reflects [weakness in proof / mitigation]. Put the offer in writing with an expiration date and we'll respond by then."
+- To a prosecutor (**counsel-only wording — a user speaking for themselves must not say "my client"**; through counsel where required): "My client will consider a resolution that reflects [weakness in proof / mitigation]. Put the offer in writing with an expiration date and we'll respond by then." Self-represented version: "I will consider a resolution that reflects [weakness/mitigation]. Please put any offer in writing with an expiration date."
 - Insurance adjuster (civil): "Send your questions in writing. No recorded statement until I've reviewed the policy and the records."
 - Never say: guesses about speed/distance/drinks, apologies that concede fault in writing, consent "to be cooperative," anything on a recorded line you wouldn't read in court.
 

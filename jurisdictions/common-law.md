@@ -1,5 +1,7 @@
 # Common-law systems (general)
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks a common-law country without its own file here — e.g., New Zealand, Singapore, Hong Kong, Ireland. Countries with their own file (United States, United Kingdom, Australia, Canada) load that file instead; mixed systems (e.g., South Africa) load `mixed-law.md`. Then verify the chosen country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
 
 ## Shared skeleton
@@ -78,3 +80,5 @@
 
 - Most common-law systems give a caution on arrest/questioning and some right to silence, but the wording, adverse-inference consequences, ID duties, and search-consent rules differ by country (and state/province). Quote only the chosen country's official caution; never import the US Miranda wording elsewhere.
 - Script only what local law supports: identity/document duties first, then the local silence/counsel line if one exists. Verify from official sources before scripting.
+
+**Singapore and Hong Kong have no jury trials** (Singapore abolished juries; Hong Kong uses judge-alone trials in most courts, with juries only in the Court of First Instance for serious cases — verify). Never script jury election, jury directions, or a blanket "I don't consent" line there: in Singapore/Hong Kong, obstructing police or refusing lawful ID/search powers can itself be an offence. Script only the local caution and document duties from official sources.

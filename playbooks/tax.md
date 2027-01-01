@@ -89,7 +89,7 @@ Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not
 
 ## Jurisdiction notes
 
-- **China:** tax reconsideration is mandatory-first for assessment-type disputes in concept, generally requiring prior payment of tax and late fees or security before applying — verify current rule and windows. Late fee accrues daily on unpaid tax; penalty ranges and first-violation / minor-error leniency benchmarks are published — obtain the current table.
+- **China:** distinguish **tax-amount/assessment disputes** (reconsideration-first in concept, generally requiring prior payment of tax and late fees or security before applying) from **penalty and other administrative-act disputes**, which may go to reconsideration or court directly — verify current rule, sequence, and windows for the decision type in hand. Late fee accrues daily on unpaid tax; penalty ranges and first-violation / minor-error leniency benchmarks are published — obtain the current table.
 - **US:** IRS exam → Appeals → Tax Court (generally no prepayment of the disputed deficiency) vs refund suit (pay first, then sue for a refund) is the core fork — verify current jurisdictional and payment rules; accuracy and fraud penalties, reasonable-cause relief, offers in compromise, and collection due process hearings — verify current thresholds and rates.
 - **UK/EU:** HMRC enquiry / discovery assessment, appeal and postponement of tax, penalty suspension for careless errors; EU state-aid and VAT cross-border rules overlay national procedure. Interest harmonisation varies. Bottom line everywhere: no fabricated invoices, no destroyed records, no collusive testimony, no hidden accounts.
 

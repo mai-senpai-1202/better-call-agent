@@ -1,5 +1,7 @@
 # Brazil — Brasil
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks Brazil, or the facts are in Brazil. Analyse under Brazilian law only; it is a codified civil-law system — the Constituição Federal and the codes decide, with STF/STJ precedent (including binding súmulas and repetitive appeals) steering application.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

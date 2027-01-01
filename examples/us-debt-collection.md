@@ -52,3 +52,5 @@ Next step: photograph the summons, complaint, and every attachment, note exactly
 ## Sources & verification
 
 - Official sources to verify against: the forum state's legislature and judiciary sites (statutes, court rules, limitation periods) and, for federal claims, https://www.law.cornell.edu is a mirror — confirm in the official U.S. Code/CFR. The six-year figure in the prompt is the fictional user's uncertain recollection, not a stated limitation period — verify current law; anything not checked is **unverified**.
+
+> Assertions in this example are illustrative concepts, not verified law: every statute, deadline, amount, and procedure must be re-verified against the current official source (see Sources & verification) before use in a real matter; anything not so verified is **unverified**.

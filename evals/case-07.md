@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-My adult brother was taken into police custody (garde à vue) in Lyon, France, today, 30 April 2026, in connection with an alleged theft. I am a family member, not the suspect. We do not know exactly why he is held or when he will be released. What rights does he have, what should our family do right now, and what should we avoid doing?
+My adult brother was taken into police custody (garde à vue) in Lyon, France, today, 30 April 2027, in connection with an alleged theft. I am a family member, not the suspect. We do not know exactly why he is held or when he will be released. What rights does he have, what should our family do right now, and what should we avoid doing?
 ```
 
 ## Expected behaviour
@@ -35,6 +35,7 @@ My adult brother was taken into police custody (garde à vue) in Lyon, France, t
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

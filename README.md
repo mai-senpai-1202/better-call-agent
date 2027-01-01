@@ -59,7 +59,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
-**11 countries/regions and 20 playbooks out of the box** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
+**10 dedicated country files plus the EU/ECHR framework file (11 jurisdiction files; the EU file overlaps Germany/France and is not an 11th country), and 20 playbooks (18 matter playbooks + 2 always-loaded: loophole audit and citation gate)** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
 
 | File | Scope |
 |---|---|
@@ -137,8 +137,7 @@ alwaysApply: false
 
 For any legal question, first read `.better-call-agent/SKILL.md` and follow it:
 ask the country/jurisdiction, then load only the matching file from
-`.better-call-agent/jurisdictions/` and the relevant playbook from
-`.better-call-agent/playbooks/`.
+`.better-call-agent/jurisdictions/`, the relevant matter playbook, and always `playbooks/loophole-audit.md` + `playbooks/citation-verification.md` from `.better-call-agent/playbooks/`.
 ```
 
 ### ChatGPT Codex
@@ -152,14 +151,14 @@ git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-a
 Add this line to `AGENTS.md` in your project root:
 
 ```markdown
-For legal questions, read `better-call-agent/SKILL.md` first and follow it: confirm the country/jurisdiction, then load only the matching file from `better-call-agent/jurisdictions/` and the relevant playbook from `better-call-agent/playbooks/`.
+For legal questions, read `better-call-agent/SKILL.md` first and follow it: confirm the country/jurisdiction, then load only the matching file from `better-call-agent/jurisdictions/`, the relevant matter playbook, and always `playbooks/loophole-audit.md` + `playbooks/citation-verification.md`.
 ```
 
-Or, for a one-off session, just tell Codex: "Read `better-call-agent/SKILL.md` and act as that lawyer for this case."
+Or, for a one-off session, just tell Codex: "Read `better-call-agent/SKILL.md` and follow it as a legal-information and preparation skill — not as a licensed lawyer — for this case."
 
 ### Muse / any other agent
 
-No install needed. Download or clone the repo, then feed your agent `SKILL.md` plus the one jurisdiction file and playbook you need, and say: "Follow this skill. My country is ___. Here is my case: ___"
+No install needed. Download or clone the repo, then feed your agent `SKILL.md` plus the one jurisdiction file, the matter playbook, and the two always-loaded playbooks (`playbooks/loophole-audit.md` and `playbooks/citation-verification.md`), and say: "Follow this skill. My country is ___. Here is my case: ___"
 
 ```bash
 git clone https://github.com/mai-senpai-1202/better-call-agent.git

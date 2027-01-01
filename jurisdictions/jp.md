@@ -1,5 +1,7 @@
 # Japan — 日本
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks Japan, or the facts are in Japan. Analyse under Japanese law only; do not import other countries' rules.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story.
 
@@ -67,7 +69,7 @@ Deadlines run from the warrant, detention order, judgment, or service document i
 
 ## Document structures
 
-- Detention/bail application (勾留取消・保釈請求): custody status → why detention grounds are absent or bail is proper → residence, supervision, and conditions offered → supporting documents.
+- Detention-cancellation / post-indictment bail application (勾留取消・保釈請求 — bail 保釈 is generally available only after indictment; pre-indictment release runs through detention challenges, not bail): custody status → why detention grounds are absent or bail is proper → residence, supervision, and conditions offered → supporting documents.
 - Opinion to prosecutor (意見書): facts as admitted/disputed → characterisation and evidence problems → jidan/restitution and mitigation → requested disposition (non-indictment, suspended prosecution, summary track).
 - Jidan agreement (示談書): parties and incident identified → apology and itemised compensation/payment terms → victim's stated wishes on punishment → scope, confidentiality limits, and no further claims as agreed.
 - Evidence opinion (証拠意見): item-by-item consent/dispute → hearsay, voluntariness, and relevance grounds → disclosure and witness/expert requests.

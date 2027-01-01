@@ -42,3 +42,5 @@ Next step: first export and send me a photo of the notice and the dashcam video.
 ## Sources & verification
 
 - Official sources to verify against: National Laws and Regulations Database https://flk.npc.gov.cn and the deciding authority's own notice (deadlines run from what the notice states). Reconsideration/litigation windows and measurement-tolerance rules here are concepts — verify current law; anything not checked is **unverified**.
+
+> Assertions in this example are illustrative concepts, not verified law: every statute, deadline, amount, and procedure must be re-verified against the current official source (see Sources & verification) before use in a real matter; anything not so verified is **unverified**.

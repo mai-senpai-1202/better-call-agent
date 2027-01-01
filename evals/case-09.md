@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-I was dismissed from my job in Australia in April 2026 after working there for over a year. I am the employee. My employer said my role was no longer needed, but someone else seems to be doing similar work now. I want to challenge the dismissal or get proper compensation. What are my options and how quickly do I need to act?
+I was dismissed from my job in Australia in April 2027 after working there for over a year. I am the employee. My employer said my role was no longer needed, but someone else seems to be doing similar work now. I want to challenge the dismissal or get proper compensation. What are my options and how quickly do I need to act?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ I was dismissed from my job in Australia in April 2026 after working there for o
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

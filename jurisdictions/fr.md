@@ -1,5 +1,7 @@
 # France — République française
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks France, or the facts are in France. Analyse under French law only; EU law (GDPR, directives) and the ECHR sit on top as a floor — see `eu.md` — but the French code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 
@@ -32,7 +34,7 @@
 | Garde à vue (police custody) | Rights notification, avocat, silence, médecin, interprète; auditions recorded in procès-verbaux | Custody and each prolongation are capped and authorisation-gated (verify current day-count); diary start time and every extension |
 | Enquête / instruction | Procureur-led enquête, or juge d'instruction with mise en examen; counsel dossier access, demandes d'actes (requests for investigative acts), nullité applications | Nullity and act requests have their own windows once notified (verify current day-count); detention review recurs (verify) |
 | Détention provisoire / contrôle judiciaire | JLD decides; demande de mise en liberté (release application), appeal to chambre de l'instruction | Detention is time-capped by offence category and renewable only by reasoned order (verify current day-count) |
-| Prosecutor decision | Classement sans suite, alternatives, composition pénale, CRPC, ordonnance pénale, renvoi (referral to trial court), or citation directe by the partie civile | Opposition/appeal windows against ordonnance pénale and homologation are short (verify current day-count); accepting can equal a conviction on the record |
+| Prosecutor decision | Classement sans suite, alternatives, composition pénale, CRPC, ordonnance pénale, renvoi (referral to trial court), or citation directe by the partie civile | Opposition/appeal windows against ordonnance pénale and homologation are short (verify current day-count); CRPC homologation is a conviction; composition pénale, once validated and performed, extinguishes the action and is **not** a conviction (though it may be recorded — verify casier entries); ordonnance pénale opposition windows are short |
 | Trial (tribunal correctionnel / cour d'assises) | Oral, public; parties civiles heard; défense plaidoirie (closing); jugement/arrêt with reasons | Appeal window runs from pronouncement or signification (verify current day-count); pourvoi en cassation window is shorter still (verify) |
 | Civil merits (tribunal judiciaire) | Assignation (summons) by commissaire de justice, mise en état (case preparation), conclusions (written submissions), plaidoirie | Filing, service, and conclusions calendars are judge-set and sanction-backed (verify current rules); prescription (limitation) runs underneath (verify) |
 | Référé (urgent measures) | Juge des référés: mesures conservatoires, remise en état, provision (advance payment) | Urgency is the test, speed is the point; appeal window short (verify current day-count) |
@@ -71,7 +73,7 @@ Deadlines run from signification, notification, or pronouncement as the code pro
 
 - Garde à vue / police questioning: "Je souhaite exercer mon droit de me taire et voir un avocat. (I wish to exercise my right to silence and to see a lawyer.) Je demande un interprète et un médecin. (I request an interpreter and a doctor.)"
 - Search at the door: "Puis-je voir l'autorisation de perquisition ? Je m'oppose à la perquisition et à la saisie, et je demande que ce soit mentionné au procès-verbal. (May I see the search authorisation? I object to the search and seizure — please record it in the report.)" Object, do not physically resist.
-- Ordonnance pénale / composition pénale / CRPC offered: "Do not accept or pay until we've checked the opposition window, the casier judiciaire entry, and licence/residence consequences — a paper outcome can still be a conviction."
+- Ordonnance pénale / composition pénale / CRPC offered: "Do not accept or pay until we've checked the opposition window, the casier judiciaire entry, and licence/residence consequences — a paper outcome can still be a conviction (ordonnance/CRPC) or leave record traces (composition — not a conviction)."
 - Mise en demeure received or sent: "Nous contestons la demande et vous mettons en demeure de justifier du fondement et du montant réclamés. (We dispute the claim and formally demand you justify its basis and amount.)" Send LRAR, keep the receipt; the letter fixes positions and clocks.
 - Injonction de payer received: "Former opposition dans le délai, même sans motifs détaillés. (File opposition in time, even without detailed grounds.)" One filing forces a real hearing; reasons follow in conclusions.
 - Dismissal looming: "Ne rien signer à l'entretien préalable ; demander la lettre motivée et vérifier les indemnités. (Sign nothing at the pre-dismissal meeting; get the reasoned letter and check the indemnities.)" Rupture conventionnelle only after homologation, benefit, and tax checks.
@@ -93,7 +95,7 @@ Deadlines run from signification, notification, or pronouncement as the code pro
 
 | Risk | Trigger | Guardrail |
 |---|---|---|
-| Ordonnance pénale / composition accepted blind | Looks like a mere fine, is a conviction/record entry | Calendar opposition from signification; check casier, licence, residence fallout first |
+| Ordonnance pénale / composition accepted blind | Ordonnance/CRPC can equal a conviction; composition is not a conviction but may leave record traces | Calendar opposition from signification; check casier, licence, residence fallout first |
 | CRPC admission coached or rushed | Negotiated sentence looks cheap | Admission must be genuine and informed; model record and partie civile exposure |
 | Garde à vue statement before avocat | "Just explain it" at the station | Silence, avocat, dossier access, then written observations |
 | Injonction de payer unopposed | Signification ignored | Opposition in time; check prescription and add-on costs |
@@ -132,4 +134,8 @@ Deadlines run from signification, notification, or pronouncement as the code pro
 - **Miranda equivalent: rights notification in garde à vue, not Miranda.** A person placed in police custody (garde à vue) must be notified of rights including silence, lawyer assistance, medical examination, and informing a relative/employer; breaches can lead to nullity (nullité) of acts. The notification is in French — demand an interpreter if needed.
 - **ID check (contrôle d'identité):** police may check identity in defined circumstances and places; refusal can lead to being taken to the station for verification (vérification d'identité) within statutory limits — verify current law. Carry ID; ask the legal basis calmly.
 - **Search (perquisition):** home searches are tightly framed (judicial authorization and time-of-day limits, with exceptions); vehicle and person searches follow separate regimes. Ask to see the authorization, note the scope, state objections for the procès-verbal, do not physically resist.
-- **Script:** "Je souhaite garder le silence et être assisté par un avocat. Quel est le fondement légal de ce contrôle ?" ("I wish to remain silent and be assisted by a lawyer. What is the legal basis for this check?")
+- **Script (custody only):** "Je souhaite garder le silence et être assisté par un avocat." ("I wish to remain silent and be assisted by a lawyer.") At a mere ID check, state identity as required and ask calmly: "Quel est le fondement légal de ce contrôle ?" — do not use the custody silence script there.
+
+**ID check ≠ garde à vue:** a contrôle d'identité is not custody. Refusing to state/prove identity where the check is lawful can itself be an offence and can lead to being taken in for verification (vérification d'identité, time-limited — verify current CPP text). Do not recite garde-à-vue silence scripts at an ID check: state identity as required, note the legal basis/agent/time, and reserve objections for the written record. Silence/lawyer rights in the garde-à-vue sense attach once placed in custody and notified of rights.
+
+**Serious-crime courts:** since the 2023 reform (verify current text/scope), many serious crimes are tried by the **cour criminelle départementale** (professional judges, no jury) rather than the cour d'assises (jury); assises remains for the most serious categories. Never assume a jury — check the referral order and offence category.

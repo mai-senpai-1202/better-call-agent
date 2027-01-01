@@ -1,11 +1,13 @@
 # China (mainland) — 中国（大陆）
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Loading condition: the user selects China, or the facts are located in mainland China. Analyse using Chinese law only; do not mix in rules from other countries.
 > Statutory text must be checked against the current official text; this file is a working framework, not a compilation of provisions. Mark anything that cannot be found as 「未证实」 (unverified).
 
 ## Characteristics of the Jurisdiction
 
-- Codified-law system: laws （全国人大/常委会， National People's Congress / its Standing Committee) → administrative regulations （国务院， State Council) → departmental rules → local regulations/rules; judicial interpretations （最高法、最高检， Supreme People's Court, Supreme People's Procuratorate) have practical binding force — always check them when handling a case.
+- Codified-law system: **Constitution （宪法） at the top**, then laws （全国人大/常委会， National People's Congress / its Standing Committee) → administrative regulations （国务院， State Council) → departmental rules → local regulations/rules; judicial interpretations （最高法、最高检， Supreme People's Court, Supreme People's Procuratorate) have practical binding force — always check them when handling a case.
 - Criminal: investigation （公安/监察/检察自侦， public security / supervision / procuratorate's own investigation) → review for prosecution （审查起诉， procuratorate) → trial （法院， court), three stages; 认罪认罚从宽 (leniency for pleading guilty and accepting punishment) is the core variable, and room for sentencing negotiation lies mainly there.
 - Administrative: three tracks — 行政处罚 (administrative penalty), 行政复议 (administrative reconsideration), 行政诉讼 (administrative litigation); many "minor matters" (traffic, public order) go through administrative procedure — first distinguish criminal, public-order （治安）, or purely administrative; characterization （定性） decides everything.
 - Civil: case filing by registration （立案登记）, pre-litigation mediation （诉前调解） is common; evidence rules emphasize documentary evidence and the original carrier of electronic data; the limitation period for actions is generally 3 years （民法典， Civil Code), special limitation periods to be checked separately (verify current day-count against the statute in force).
@@ -38,7 +40,7 @@ Time limits are always based on the dates on documents such as the service recei
 
 ## Evidence Points and Exclusion Angles
 
-- 非法证据排除 (exclusion of illegally obtained evidence): confessions obtained by illegal methods such as torture to extract a confession （刑讯逼供）, and physical/documentary evidence collected in violation of statutory procedure that seriously affects judicial fairness, are the main battleground for exclusion applications. An application must identify the specific method, time, persons, and injury / video leads.
+- 非法证据排除 (exclusion of illegally obtained evidence): confessions obtained by illegal methods such as torture （刑讯逼供）, **threats, unlawful restriction of personal freedom, and repeat confessions tainted by a prior illegal interrogation （重复性供述， subject to statutory exceptions)**, witness/victim statements obtained by violence/threats, and physical/documentary evidence collected in violation of statutory procedure that seriously affects judicial fairness and cannot be corrected/explained, are the main battleground (verify current CPL + exclusion-rule text) for exclusion applications. An application must identify the specific method, time, persons, and injury / video leads.
 - 讯问笔录 (interrogation record): check interrogation time, place, interrogators, and whether simultaneous audio-video recording is complete; pick out every inconsistency between the record and the recording.
 - 鉴定意见 (expert opinion): qualifications of the appraisal institution/personnel, source and chain of custody of samples, appraisal method standards, whether the appraisal exceeds its scope; injury, blood-alcohol, toxicology, and price appraisals are frequent points of dispute — a re-appraisal / supplementary appraisal may be requested.
 - 电子数据 (electronic data): original carrier, extraction process, hash / integrity, whether extraction was complete (extracting only fragments favourable to one's own side is a common flaw).
@@ -46,7 +48,7 @@ Time limits are always based on the dates on documents such as the service recei
 - 辨认、搜查、扣押 (identification, search, seizure): whether procedural documents are complete, witnesses present, and whether the inventory matches the physical items.
 - 认罪认罚 (pleading guilty and accepting punishment): voluntariness, whether the sentencing recommendation is clearly improper, whether counsel was present at signing （具结）; settle the sentencing range before signing — the cost of reneging after signing is high, so explain this first.
 
-## Checklist of Common Defence / Downgrading Angles
+## Checklist of Common Defence / Downgrading Angles (defence-side perspective; where a point flips for victims/claimants, label the side explicitly before using it)
 
 1. Downgrading characterization （定性降级）: intent ↔ negligence （故意↔过失）, fraud ↔ civil dispute （诈骗↔民事纠纷）, picking quarrels and provoking trouble ↔ ordinary dispute （寻衅滋事↔普通纠纷）, clearly minor circumstances in dangerous driving （危险驾驶）, theft amount thresholds （盗窃数额门槛）, embezzlement by an employee ↔ misappropriation （职务侵占↔挪用）.
 2. Recalculating amounts / circumstances: amount involved, injury grade, alcohol content, speeding ratio — recheck the raw data item by item; near a threshold, a hair's difference is a whole tier.
@@ -99,13 +101,13 @@ Time limits are always based on the dates on documents such as the service recei
 - Confirm level jurisdiction （级别管辖） and territorial jurisdiction （地域管辖） separately; jurisdictional objection is an early, cheap lever.
 
 ### Negotiation habits
-- Mediation （调解） is institutionally favoured: court mediation, people's mediation, and industry mediation; a mediated settlement recorded by the court is enforceable.
+- Mediation （调解） is institutionally favoured: court mediation, people's mediation, and industry mediation; a **court mediation statement （法院调解书）** is enforceable like a judgment; a **people's mediation agreement （人民调解协议）** is a contract unless judicially confirmed （司法确认）, after which it becomes enforceable — never conflate the two (verify current text).
 - Compensation plus 谅解书 (letter of forgiveness) is the standard criminal-mitigation package; sequence payment before the letter, in writing.
 - 认罪认罚从宽 (plea leniency): negotiate the sentencing recommendation before signing; the signed affidavit anchors the court unless an exception applies.
 - Expect relationship and face considerations; put every number itemised under statutory heads so the other side can justify accepting.
 
 ### Evidence rules
-- No general silence right in criminal interrogation: answer truthfully, but correct the record page by page and refuse to sign a record that does not match what was said.
+- No general silence right in criminal interrogation (CPL Art. 52 no-compelled-self-incrimination coexists with Art. 120 truthful answers + refuse unrelated questions — verify numbering): answer truthfully, but correct the record page by page and refuse to sign a record that does not match what was said.
 - 非法证据排除 (exclusion of illegally obtained evidence): confessions by torture/coercion and seriously unlawful physical/documentary evidence are attackable; file the exclusion application with specific clues, early.
 - Civil: who asserts, proves （谁主张谁举证）, with burden reversals in specific categories; evidence submitted after the court-set period may be rejected or sanctioned.
 - Electronic data: preserve originals, metadata, and platform records; notarised preservation （公证保全） strengthens screenshots and chat logs.
@@ -118,4 +120,6 @@ Time limits are always based on the dates on documents such as the service recei
 - **Search:** a search of a person, home, or belongings normally requires a search warrant/certificate shown to you, subject to statutory exceptions (e.g., emergency or search incident to detention). Ask to see the document, ask what is being sought, and ask for the search record/inventory to be signed and a copy kept.
 - **Summons / compelled attendance:** ask which document authorizes it (summons, detention, arrest) and the stated reason; family/employer notification and lawyer-access rights attach at defined stages; assert them in writing where possible.
 - **Phone and records:** do not volunteer passwords or consent beyond what the document shown requires; state objections calmly for the record ("I do not consent beyond the scope of the document shown; please record my objection") without obstructing.
-- **Script:** "Please show your police ID and the document authorizing this. I will cooperate with lawful procedures. Please record my objection to anything beyond its scope, and I want to contact a lawyer and my family."
+- **Script:** "Please show your police ID and the document authorizing this. I will cooperate with lawful procedures. Please record my objection to anything beyond its scope, and please notify my family." (At street-questioning/盘查 stage there is no general statutory right to have a lawyer present or to halt the check pending counsel; lawyer-access and family-notification rights attach at defined later stages — detention/arrest/first interrogation, verify current text. Asking politely is fine; presenting it as an enforceable street right is not.)
+
+**Supervision detention （监察留置）:** in duty-related cases investigated by supervision commissions （监察委员会）, 留置 is a distinct coercive measure under the Supervision Law — different authority, approval, duration, and lawyer-access position from criminal detention/arrest (verify current text). Identify first whether the case is 公安/检察 criminal investigation or 监察 investigation; do not apply criminal-procedure clocks or counsel assumptions to 留置 without checking.

@@ -40,7 +40,7 @@ The cheapest win in law: the other side filed too late, or you still have time t
 - A venue transfer buys time, changes the jury pool/judge culture, and raises their cost of fighting. Sometimes that's the settlement.
 
 **Script**
-> "My client was never validly served at that address, and this court isn't the forum the contract names. We can fix both — or we can settle while fixing them is still cheap for you."
+> "Service at that address looks defective and the contract names a different forum — both to be verified against the documents. We can litigate both points, or settle while fixing them is still cheap." (Assert only what you have verified; phrase the rest as to-be-checked.)
 
 ## Hunt 3: Standing & party defects — is the right person suing, being sued?
 
@@ -151,7 +151,7 @@ Leverage is anything that makes settling cheaper than fighting — for them.
 **Lawful leverage sources**
 - Their deadline pain: limitation about to kill their claim, custody clocks, licence/regulatory exposure, reporting dates, financing covenants.
 - Their cost curve: expert fees, management time, cost-shifting risk if they reject a reasonable offer (where offer-of-judgment rules exist).
-- Their paper problem: every defect from Hunts 1–5, priced. A defect you can prove is worth more unfiled, in a letter, than filed and fixed.
+- Their paper problem: every defect from Hunts 1–5, priced **only once verified green** under the citation gate. An unverified (yellow/red) defect may be raised as a question to check, never priced or asserted as fact to extract a discount; withholding a known defect purely to spring it later must also respect disclosure duties and good-faith rules in the forum — verify.
 - Their audience: regulators, platforms, insurers, employers, licensing bodies — lawful complaints and reports, made truthfully, never threatened falsely. (Threatening a report to extract money can itself be extortion in some systems — know the local line before speaking.)
 - Your BATNA quality: a credible trial threat, a funded appeal, a counterclaim with real numbers. "We will file" may be said only with genuine current intention and authority to file.
 - Pricing an unverified defect: an angle you have not verified may be raised as a question to be checked ("we are verifying X; if it holds, the number moves"), never asserted as established fact to extract a discount.
@@ -163,7 +163,7 @@ Leverage is anything that makes settling cheaper than fighting — for them.
 - Get it in writing, same day, with default consequences spelled out.
 
 **Script**
-> "Here's my client's offer, good until Friday — that's when we file the limitation defence and your costs start. After Friday the number changes."
+> "Here's the offer, open until [real date tied to a real event — filing/hearing/limitation]. After that date our position changes because [true reason]." (Never invent the date, the filing, or the cost consequence; a manufactured deadline is a false statement.)
 
 ## Creative legal argument — when the text seems closed
 
@@ -202,7 +202,7 @@ Rules for the list:
 - If the audit finds nothing, say so plainly and pivot to damage control: mitigation, quantum, schedule, record protection. A clean "no hole here" is also a service.
 
 
-## Sensitivity training — details ordinary lawyers walk past
+## Detail sensitivity — small facts that change tiers (checklist, not a claim about other lawyers)
 
 Sharper beats stronger. Train the eye on the small print where cases quietly die:
 

@@ -41,7 +41,7 @@ Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not
 ## Scripts
 
 - Demand letter: "You owe [amount] under [agreement dated — verify], made up of [breakdown]. Pay or propose a written plan by [date], failing which proceedings and preservation will be considered."
-- Acknowledgment request: "Please confirm in writing the balance you accept and the date you will pay; a signed acknowledgment protects both sides." (Check limitation effect locally.)
+- Acknowledgment request — **only transparently**: a signed acknowledgment can interrupt/restart limitation in many systems, so never sell it as neutral paperwork ("protects both sides") to induce a signature. Say what it does: "Please confirm in writing the balance you accept and the date you will pay. You should know a signed acknowledgment may affect limitation periods — take advice if unsure." (Verify local limitation effect first; inducing a signature by concealing that effect is misrepresentation.)
 - Settlement offer: "Pay [sum] by [date / in installments as scheduled] and the balance is waived; miss an installment and the full judgment sum revives." (Verify enforceability.)
 - Debtor contact boundary: "All communication in writing from now on. We will not contact your family or employer about this debt."
 

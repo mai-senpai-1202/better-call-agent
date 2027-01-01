@@ -9,7 +9,7 @@ Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not
 ## Phase 1: Classify the claim before demanding anything
 
 1. **Ordinary breach/defect:** refund, repair, replacement, price reduction, actual losses. No multiplier without a specific statutory basis.
-2. **Fraud-based punitive claim (concept: refund plus a multiple of the price, e.g. "treble"):** needs a materially false statement or concealment, intent to deceive, reliance, and a purchase for personal/household use. Mere poor quality, delay, or negligence usually is not fraud — verify the local test.
+2. **Fraud-based punitive claim (concept only — multiples such as "treble"/"tenfold" are jurisdiction-specific figures that must pass the citation gate against the current official text before being stated; never quote a multiple from this playbook):** needs a materially false statement or concealment, intent to deceive, reliance, and a purchase for personal/household use. Mere poor quality, delay, or negligence usually is not fraud — verify the local test.
 3. **Food-safety punitive claim (concept: a higher multiple, e.g. "tenfold"):** needs food that fails safety standards, not just disappointing taste. Minor labelling flaws that neither affect safety nor mislead are often carved out — verify the carve-out, any minimum award, and whether the base is price paid or loss suffered.
 4. Pin down the **seller's legal identity** first: contract party, invoice issuer, payment recipient, licence holder. Suing a shopfront name or a franchise brand alone wastes the limitation period.
 

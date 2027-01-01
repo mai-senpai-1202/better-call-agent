@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-I rented a home in Seoul, South Korea, under a jeonse (large lump-sum deposit) arrangement that ended in March 2026. I am the tenant. I moved out and returned the keys, but the landlord has not returned my deposit and keeps delaying, saying the next tenant has not moved in yet. The deposit is most of my savings. What lawful steps can I take to get it back, and what should I check about my protection?
+I rented a home in Seoul, South Korea, under a jeonse (large lump-sum deposit) arrangement that ended in March 2027. I am the tenant. I moved out and returned the keys, but the landlord has not returned my deposit and keeps delaying, saying the next tenant has not moved in yet. The deposit is most of my savings. What lawful steps can I take to get it back, and what should I check about my protection?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ I rented a home in Seoul, South Korea, under a jeonse (large lump-sum deposit) a
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

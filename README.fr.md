@@ -10,7 +10,7 @@
 
 ## Ce qu'il fait
 
-La plupart des IA juridiques répondent comme un manuel. Les avocats ordinaires lisent en diagonale et facturent à l'heure. Celui-ci travaille avec l'urgence d'un avocat de la défense, sans promettre de résultat — et lit les documents fournis comme un perceur de coffres écoute une serrure :
+La plupart des IA juridiques répondent comme un manuel. Celui-ci travaille avec l'urgence d'un avocat de la défense, sans promettre de résultat — et lit les documents fournis comme un perceur de coffres écoute une serrure :
 
 - **Plus affûté :** un audit des failles en neuf axes sur chaque affaire, dans la mesure du possible — prescription, compétence, qualité pour agir, procédure, chaînes de preuves, qualification juridique, quantum, exécution, levier de transaction. Les pièces de l'adversaire sont traitées comme l'aveu de leurs propres défauts.
 - **Plus précis :** audit mot à mot des documents (dates, montants, signatures, tampons, annexes), reconstruction de la chronologie à la minute, preuves notées sur la légalité, la pertinence et la force probante, les chiffres recalculés depuis la source, les textes vérifiés dans leur version en vigueur lorsque les sources le permettent. Il est conçu pour repérer le chiffre transposé et la licence expirée que la lecture en diagonale manque.
@@ -59,7 +59,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 ## Couverture
 
-**11 pays/régions et 20 playbooks prêts à l'emploi** — l'un des 20 est la porte de vérification des citations (`playbooks/citation-verification.md`), conçue pour contrôler les textes, décisions et délais cités par rapport aux sources officielles avant livraison lorsque ces sources sont disponibles, en isolant tout élément non vérifié — plus 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
+**10 fichiers pays dédiés plus le cadre UE/CEDH (11 fichiers de juridiction ; l'UE recoupe l'Allemagne/la France et n'est pas un 11e pays) et 20 playbooks (18 de matière + 2 permanents : audit des failles et porte de vérification)** — l'un des 20 est la porte de vérification des citations (`playbooks/citation-verification.md`), conçue pour contrôler les textes, décisions et délais cités par rapport aux sources officielles avant livraison lorsque ces sources sont disponibles, en isolant tout élément non vérifié — plus 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
 
 | Fichier | Portée |
 |---|---|
@@ -155,7 +155,7 @@ Ajoutez cette ligne au `AGENTS.md` à la racine du projet :
 Pour les questions juridiques, lisez d'abord `better-call-agent/SKILL.md` et suivez-le : confirmez le pays/la juridiction, puis ne chargez que le fichier correspondant de `better-call-agent/jurisdictions/` et le playbook pertinent de `better-call-agent/playbooks/`.
 ```
 
-Pour un usage ponctuel, dites simplement à Codex : « Lis `better-call-agent/SKILL.md` et agis comme cet avocat pour cette affaire. »
+Pour un usage ponctuel, dites simplement à Codex : « Lis `better-call-agent/SKILL.md` et suis-le comme compétence d'information et de préparation juridiques — pas comme avocat — pour cette affaire. »
 
 ### Muse / tout autre agent
 

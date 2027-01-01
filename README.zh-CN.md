@@ -59,7 +59,7 @@
 
 ## 覆盖范围
 
-**开箱即用：11 个国家/地区、20 本打法**——其中一本是引用核查门（`playbooks/citation-verification.md`），旨在交付前在官方来源可得时逐条核对所引法条、判例与期限，未核实（unverified）隔离标注；另有 `evals/` 里 10 个虚构回归测试案，改动后跑一遍防退化。
+**开箱即用：10 个国家专属文件 + 欧盟/ECHR 框架文件（共 11 个法域文件；欧盟与德/法重叠，不算第 11 国）、20 本打法（18 本事项打法 + 2 本常驻：空子排查与引用核查门）**——其中一本是引用核查门（`playbooks/citation-verification.md`），旨在交付前在官方来源可得时逐条核对所引法条、判例与期限，未核实（unverified）隔离标注；另有 `evals/` 里 10 个虚构回归测试案，改动后跑一遍防退化。
 
 | 文件 | 范围 |
 |---|---|
@@ -154,7 +154,7 @@ git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-a
 法律问题先读 `better-call-agent/SKILL.md` 并照着做：先确认国家/法域，再只加载 `better-call-agent/jurisdictions/` 里对应的文件和 `better-call-agent/playbooks/` 里相关的打法手册。
 ```
 
-临时用一次的话，直接对 Codex 说：「读 `better-call-agent/SKILL.md`，这个案子你就按那个律师来。」
+临时用一次的话，直接对 Codex 说：「读 `better-call-agent/SKILL.md`，这个案子按法律信息与准备技能来跟（不是持证律师）。」
 
 ### Muse / 其他智能体
 

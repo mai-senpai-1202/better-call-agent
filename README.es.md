@@ -10,7 +10,7 @@
 
 ## Qué hace
 
-La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja con la urgencia de un abogado defensor, sin prometer un resultado, y lee los documentos aportados como un cerrajero escucha una cerradura:
+La mayoría de las IA jurídicas responden como un libro de texto. Este trabaja con la urgencia de un abogado defensor, sin prometer un resultado, y lee los documentos aportados como un cerrajero escucha una cerradura:
 
 - **Más afilado:** una auditoría de resquicios en nueve frentes en cada caso, cuando sea posible: prescripción, jurisdicción, legitimación, procedimiento, cadenas de prueba, calificación jurídica, cuantía, ejecución y palanca de negociación. La documentación de la otra parte se trata como una confesión de sus propios defectos.
 - **Más preciso:** auditoría palabra por palabra de los documentos (fechas, cantidades, firmas, sellos, anexos), reconstrucción de la cronología al minuto, prueba puntuada por legalidad, pertinencia y peso, las cifras recalculadas desde la fuente, las normas verificadas en su versión vigente cuando las fuentes lo permiten. Está diseñado para detectar el dígito transpuesto y la licencia caducada que la lectura superficial pasa por alto.
@@ -59,7 +59,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 ## Cobertura
 
-**11 países/regiones y 20 playbooks listos para usar** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+**10 archivos de país dedicados más el marco UE/CEDH (11 archivos de jurisdicción; la UE se solapa con Alemania/Francia y no es un undécimo país) y 20 playbooks (18 de materia + 2 permanentes: auditoría de resquicios y puerta de citas)** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
 | Archivo | Alcance |
 |---|---|
@@ -155,7 +155,7 @@ Añade esta línea al `AGENTS.md` en la raíz del proyecto:
 Para preguntas legales, lee primero `better-call-agent/SKILL.md` y síguelo: confirma el país/la jurisdicción y carga solo el archivo correspondiente de `better-call-agent/jurisdictions/` y el playbook pertinente de `better-call-agent/playbooks/`.
 ```
 
-Para un uso puntual, dile a Codex: «Lee `better-call-agent/SKILL.md` y actúa como ese abogado en este caso».
+Para un uso puntual, dile a Codex: «Lee `better-call-agent/SKILL.md` y síguelo como habilidad de información y preparación jurídica — no como abogado colegiado — en este caso».
 
 ### Muse / cualquier otro agente
 

@@ -1,5 +1,7 @@
 # Germany — Deutschland
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks Germany, or the facts are in Germany. Analyse under German law only; EU law (GDPR, directives) and the ECHR sit on top as a floor — see `eu.md` — but the German code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 
@@ -39,7 +41,7 @@
 | Judgment & appeal (Berufung / Revision) | Berufung re-hears fact and law (from Amtsgericht); Revision attacks law/procedure only | Appeal windows are short and run from pronouncement/service (verify current day-count); grounds must follow within a further window |
 | Bußgeldbescheid (OWi) | Einspruch → court hearing; or pay and close | Einspruch window short from service (verify current day-count); check driving-ban and points consequences before paying |
 | Mahnverfahren (civil) | Mahnbescheid → Widerspruch stops it; silence → Vollstreckungsbescheid → Einspruch | Widerspruch/Einspruch windows are short from service (verify current day-count); a missed Widerspruch still leaves Einspruch, a missed Einspruch leaves enforcement |
-| Labour court (Arbeitsgericht) | Kündigungsschutzklage against dismissal; Güteverhandlung first, then Kammertermin | Dismissal-protection claim window is famously short from receipt of notice (verify current day-count) — the single most missed deadline in German practice |
+| Labour court (Arbeitsgericht) | Kündigungsschutzklage against dismissal; Güteverhandlung first, then Kammertermin | Dismissal-protection claim window is **3 weeks from receipt of notice** in concept (KSchG §4 — verify current text, receipt date, and exceptions) — the single most missed deadline in German practice |
 | Tenancy (Mietrecht) | Kündigung (termination), Widerspruch on hardship grounds, Räumungsklage (eviction suit), rent-increase consent procedure | Notice and objection periods scale with tenancy duration and ground (verify current day-count); arrears can be cured by payment in defined windows (verify) |
 | Abmahnung received | Check legitimacy, deadline set in the letter, modified declaration, cost exposure | The letter's deadline is set by the sender, not the court — but expiry usually triggers an einstweilige Verfügung (interim injunction) application; treat it as real |
 
@@ -134,3 +136,5 @@ Deadlines run from the served document (Zustellungsurkunde, yellow envelope date
 - **ID check:** police may establish identity where a statutory basis exists (danger prevention or criminal investigation under federal/state police law); Germans must hold an ID card but need not carry it at all times, though identity can then be established by other means. Verify current law of the Land.
 - **Search:** home searches generally require a judicial order (Durchsuchungsbeschluss), with urgency exceptions; you may ask to see the order, note its scope, and demand a record/list of seized items. State objections for the record; do not physically resist.
 - **Script:** "Bin ich Beschuldigter oder Zeuge? Ich mache von meinem Schweigerecht Gebrauch und möchte einen Anwalt." ("Am I accused or a witness? I exercise my right to silence and want a lawyer.")
+
+**Partial silence warning (Germany):** complete silence generally may not be held against the accused, but selective/partial statements (answering some questions, refusing others) may be evaluated by the court — verify current case law. Decide silence vs statement with counsel before any questioning; do not improvise a half-statement.

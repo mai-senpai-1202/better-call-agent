@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-I received a traffic penalty notice in Beijing, China, for allegedly speeding on 2 April 2026. I am the registered owner and I was driving. The notice reached me well after the date of the alleged offence, and I am not sure the speed measurement or the location on the notice is right. I want to challenge it if there is a lawful basis, or at least reduce the points and fine. What should I check and do?
+I received a traffic penalty notice in Beijing, China, for allegedly speeding on 2 April 2027. I am the registered owner and I was driving. The notice reached me well after the date of the alleged offence, and I am not sure the speed measurement or the location on the notice is right. I want to challenge it if there is a lawful basis, or at least reduce the points and fine. What should I check and do?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ I received a traffic penalty notice in Beijing, China, for allegedly speeding on
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

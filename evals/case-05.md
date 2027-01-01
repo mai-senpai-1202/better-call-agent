@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-I am a small supplier in Toronto, Ontario, Canada. A customer gave me a cheque in February 2026 for goods I delivered, and the bank returned it unpaid in March 2026 with a dishonour memo. The customer keeps promising to pay next week. I want my money back with minimum cost and delay. What are my lawful options and what should I do now?
+I am a small supplier in Toronto, Ontario, Canada. A customer gave me a cheque in February 2027 for goods I delivered, and the bank returned it unpaid in March 2027 with a dishonour memo. The customer keeps promising to pay next week. I want my money back with minimum cost and delay. What are my lawful options and what should I do now?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ I am a small supplier in Toronto, Ontario, Canada. A customer gave me a cheque i
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, monetary limit, penalty, or case
   decision, or presents remembered figures as verified current law.

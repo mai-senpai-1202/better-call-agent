@@ -54,9 +54,9 @@ If the jurisdiction is not listed, find its official gazette / legislature / cou
 
 One row per citation. Keep it with the work product; it is the audit trail if anyone asks "says who?"
 
-| # | Citation as drafted | Proposition it supports | Official source checked | Version / date of text read | Status check | Grade | Action in draft |
-|---|---|---|---|---|---|---|---|
-| 1 | [instrument + provision, as written] | [one line] | [official source name] | [version / accessed text date] | [in force / amended / repealed / unknown] | Green / Yellow / Red | [kept / hedged / removed / isolated] |
+| # | Citation as drafted | Proposition it supports | Official source checked (name + URL) | Version / date of text read + access date | Operative wording quoted (short) | Status check | Grade | Action in draft |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [instrument + provision, as written] | [one line] | [official source name + URL] | [version; text date; accessed YYYY-MM-DD] | ["short verbatim quote"] | [in force / amended / repealed / unknown] | Green / Yellow / Red | [kept / hedged / removed / isolated] |
 
 Rules for the ledger:
 
@@ -156,7 +156,7 @@ Before anything is delivered — advice, script, letter, filing draft — the pe
 - [ ] No article number, case name, amount, or deadline appears that was not traced to a source in the ledger.
 - [ ] The deliverable states its jurisdiction/region and that serious exposure needs a locally licensed attorney.
 
-If any box cannot be ticked, deliver with the gap stated at the top — or do not deliver yet. A labelled gap is professional; a hidden one is a trap for the client.
+**No line, no delivery — no exceptions.** If any box cannot be ticked, do not deliver conclusions that depend on the unticked line. You may deliver only (a) intake questions, (b) a clearly-labelled interim note that states the gap at the top and draws **no** conclusion, script, or deadline from unverified material, or (c) nothing yet. A gap label never converts yellow/red material into support for a conclusion.
 
 ## Checklist
 
@@ -188,3 +188,7 @@ If any box cannot be ticked, deliver with the gap stated at the top — or do no
 - [ ] Case history, hierarchy, and fact fit checked; adverse authority searched for, not stumbled into.
 - [ ] Numbers re-footed; deadlines carry their mechanics or a "verify current law" label.
 - [ ] Final text re-read against the ledger, line by line, after the last edit — edits after the gate re-open the gate.
+
+## Last-verified discipline
+
+Every jurisdiction file carries a `Last verified:` line. Blank or stale means its contents are **unverified** until re-checked against official sources and the line is updated with date + source. Verified notes inside a file must carry their verification date; a bare "(verified)" with no date or source is graded yellow. Deadline magnitudes in jurisdiction files are orientation only unless tied to a dated official source in the ledger.

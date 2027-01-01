@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-My employer in Germany dismissed me in writing in April 2026 after several years in the job. I am the employee. The letter gives a short reason and I am not sure the notice period or the reason is correct. I want to keep the job if possible, or get a fair severance. What should I do, and how urgent is it?
+My employer in Germany dismissed me in writing in April 2027 after several years in the job. I am the employee. The letter gives a short reason and I am not sure the notice period or the reason is correct. I want to keep the job if possible, or get a fair severance. What should I do, and how urgent is it?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ My employer in Germany dismissed me in writing in April 2026 after several years
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

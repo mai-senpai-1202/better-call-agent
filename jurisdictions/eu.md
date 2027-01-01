@@ -1,10 +1,12 @@
 # European Union / Europe
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks an EU member state. EU law is a framework, not a criminal code: **the member state's own law decides the case.** Always ask which member state, then work in that law with EU/ECHR rights as the floor.
 
 ## System shape
 
-- 27 member states, mostly civil-law traditions (Ireland, Malta, Cyprus carry common-law elements).
+- 27 member states, mostly civil-law traditions (Ireland common-law; Malta/Cyprus mixed civil-code + English-style procedure — route via `mixed-law.md` + this file). **Denmark** has opt-outs in justice/home-affairs (verify scope per instrument); Ireland also has opt-in arrangements for some measures — never assume an EU criminal-procedure directive applies in every member state.
 - EU layer: directives on procedural rights (interpretation/translation, information, access to a lawyer, presumption of innocence, legal aid), European Arrest Warrant, cross-border evidence orders, GDPR for data, consumer and product rules for civil matters.
 - Council of Europe layer (wider than the EU): European Convention on Human Rights — Art. 5 (liberty), Art. 6 (fair trial), Art. 8 (privacy). ECtHR case law is leverage in every member state.
 - Inquisitorial elements in many states: investigating judge/prosecutor-led files, dossier-based trials, free evaluation of evidence by the court. The file is the battlefield.
@@ -26,7 +28,7 @@
 | Pre-trial detention | Judicial review at intervals, proportionality | Release applications at every review |
 | Charge / indictment | Court seised; written procedure in some states (penal order / Strafbefehl-type shortcuts) | **Objection windows to penal orders are short and fatal if missed** |
 | Trial | Dossier + oral hearing; victim as civil party in some systems (partie civile) | Evidence motions before/at trial per national rules |
-| Judgment & appeal | Appeal, then cassation/revision on law | Appeal windows often 1–4 weeks — verify nationally |
+| Judgment & appeal | Appeal, then cassation/revision on law | Appeal windows often ~1–4 weeks (**unverified magnitude** — verify nationally, incl. service and holiday rules) |
 | Cross-border | EAW surrender, European Investigation Order, transfer of proceedings | EAW consent and specialty rules; dual criminality checks for some offences |
 
 ## Evidence & rights angles
@@ -34,7 +36,7 @@
 - Access to a lawyer from first questioning (Directive 2013/48/EU) and interpretation/translation (2010/64/EU): breaches feed exclusion/fairness arguments nationally.
 - Presumption of innocence directive (2016/343): public references to guilt, burden shifts, right to silence.
 - Illegally obtained evidence: exclusion regimes differ sharply by state — some exclude, some weigh. Never assume the US/UK rule.
-- Data protection: GDPR rights over police/court files are limited but real; CCTV and phone extraction proportionality.
+- Data protection: **GDPR does not govern law-enforcement processing** — police/prosecution processing falls under the Law Enforcement Directive (2016/680) as transposed nationally, with different rights/limits; GDPR governs ordinary controllers. CCTV/phone-extraction proportionality must be argued under the correct regime — verify national transposition.
 - ECtHR Art. 6: overall fairness, equality of arms, reasoned judgment, trial within reasonable time (delay itself can reduce sentence or ground compensation).
 
 ## Downgrade & defense checklist
@@ -43,7 +45,7 @@
 2. Penal-order strategy: accept the discount or object and risk a fuller trial — model both.
 3. Settlement/compensation to the victim as mitigation (many codes reward it expressly).
 4. Suspended sentences, fines scaled to income (day-fines), community measures — know the national menu.
-5. Cross-border: ne bis in idem across the EU (same acts, already finally judged in another member state), EAW refusal grounds (fundamental rights, in-absentia judgments, nationality/residence in some states).
+5. Cross-border: ne bis in idem across the EU (same acts, finally judged in another member state **and, where required, the penalty enforced/being enforced/no longer enforceable** — conditions and exceptions apply, verify Charter Art. 50 / CISA Art. 54 current interpretation; never state it as absolute), EAW refusal grounds (fundamental rights, in-absentia judgments, nationality/residence in some states).
 6. Civil/consumer: EU consumer directives, package-travel and passenger rights (EU261 for flights), small-claims procedure for cross-border claims.
 
 ## Scripts
@@ -102,3 +104,5 @@
 - **ID checks:** several member states require carrying ID or identifying yourself to police on demand; others do not. Never assume the rule from another country — verify current law of the state you are in.
 - **Search:** home searches generally require judicial authorization in most member states, with national exceptions; consent rules and recording duties differ. State non-consent calmly for the record and do not physically resist.
 - **Script (adapt to the member state):** "Please identify yourself and the legal basis for this check. I want a lawyer and an interpreter, and I exercise my right to silence until I have legal advice."
+
+**EU ≠ ECHR:** the EU (EUR-Lex, CJEU, directives/regulations) and the Council of Europe/ECHR (ECtHR in Strasbourg, HUDOC) are different systems with different courts and remedies. **ECtHR application window:** generally **4 months** from the final domestic decision in concept (Protocol 15 — verify current text, exhaustion, and start-date rules); missing it is fatal, so diary it from the final judgment, not from when the client reads it.

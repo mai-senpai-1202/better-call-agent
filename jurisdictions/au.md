@@ -1,5 +1,7 @@
 # Australia — Commonwealth and States/Territories
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks Australia, or the facts are in Australia. Analyse under Australian law only; first ask which state or territory — criminal, tenancy, and many civil rules differ by state, while federal law covers areas such as Fair Work, consumer guarantees, and privacy.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 
@@ -37,7 +39,7 @@
 | Trial / sentence | Jury or judge-alone where available; sentencing submissions, character evidence, reports | Appeal windows from conviction/sentence are short (verify current day-count); seek a stay of enforcement where needed |
 | Civil claim / small claims | Letter of demand, statement of claim, defence, mediation, hearing | Limitation periods differ by claim type and state (verify current day-count); tribunal filing windows are separate (verify) |
 | Calderbank / offer of compromise | Written offer, costs consequences if refused and not beaten | Offer must stay open a reasonable/statutory period (verify current day-count); costs orders follow the event unless displaced |
-| Fair Work unfair dismissal | FWC application, conciliation, arbitration if unresolved | Filing window after dismissal takes effect is famously short (verify current day-count) — the single most missed deadline |
+| Fair Work unfair dismissal | FWC application, conciliation, arbitration if unresolved | Filing window is **21 days after dismissal takes effect** in concept for Fair Work unfair-dismissal applications (verify current text, eligibility, and extension rules) — the single most missed deadline |
 | General protections | FWC conference, then court application if unresolved | Filing windows differ from unfair dismissal (verify current day-count); do not confuse the two tracks |
 | Tenancy tribunal | Termination notice, bond claim, repair/rent orders, possession | Notice periods and bond-claim windows are state-specific (verify current day-count); arrears may be cured in defined windows (verify) |
 | Consumer guarantee | Remedy from supplier/manufacturer, ACCC/state complaint, tribunal claim | No single filing clock, but limitation and guarantee assessment depend on time and use (verify current law) |
@@ -47,7 +49,7 @@ Deadlines run from service, dismissal taking effect, or the court order as the s
 
 ## Evidence rules & angles
 
-- Silence: the accused generally need not answer police questions beyond identification particulars required by law (state-specific — verify); a record of interview without caution/legal advice, or oppressive questioning, feeds exclusion arguments under evidence legislation (uniform Evidence Acts in several jurisdictions — verify which applies).
+- Silence: the accused generally need not answer police questions beyond identification particulars required by law (state-specific — verify). **NSW exception to flag:** Evidence Act 1995 (NSW) s.89A allows adverse inferences from silence in defined serious-indictable circumstances after a special caution and opportunity for legal advice (verify current scope) — do not give blanket silence advice in NSW without that warning. Other states differ. a record of interview without caution/legal advice, or oppressive questioning, feeds exclusion arguments under evidence legislation (uniform Evidence Acts in several jurisdictions — verify which applies).
 - Illegally/improperly obtained evidence: courts weigh probative value against impropriety and public policy; search warrants, phone extraction, and surveillance authorities are challenged on validity, scope, and execution separately.
 - Disclosure: the brief of evidence must contain material the prosecution relies on and exculpatory material known to it; late, missing, or edited body-worn camera/CCTV, missing notebook entries, and undisclosed informant material are arguments in themselves. Request categories in writing.
 - Hearsay, tendency/coincidence, identification, and expert evidence each have admissibility gates; attack identification procedure, expert qualifications/method/raw data, and chain of custody for drugs, DNA, toxicology, and digital extraction.
@@ -61,7 +63,7 @@ Deadlines run from service, dismissal taking effect, or the court order as the s
 2. Brief flaws: inconsistent statements, missing CCTV/body-worn camera, identification weakness, search/interview impropriety, expert gaps — representations for withdrawal or downgrade before plea.
 3. Plea negotiation and diversion: lesser offence, amended facts, mental-health diversion, youth/caution schemes where available (verify eligibility); model record, licence, employment, migration, and spent-conviction fallout before any plea.
 4. Sentencing menu: dismissal/conditional release, fines scaled to means, community-based orders, intensive correction, imprisonment as last resort; early plea, remorse, rehabilitation evidence, and character references built early (verify current options).
-5. Bail: unacceptable-risk test, conditions proportionate and workable, surety/accommodation/employment evidence; variation applications when conditions block work or treatment.
+5. Bail (**NSW terminology — other states use different tests/labels; verify the state test**): unacceptable-risk test in NSW, conditions proportionate and workable, surety/accommodation/employment evidence; variation applications when conditions block work or treatment.
 6. Civil costs risk: Calderbank/formal offers made and answered in time, security for costs, proportionate dispute resolution before filing; a winning party who refused a good offer can still lose on costs.
 7. Fair Work: eligibility (minimum employment period, income threshold, genuine redundancy, small business code — verify current amounts), valid reason vs harsh/unjust/unreasonable, general protections prohibited reason and reverse onus; file inside the window or the claim dies.
 8. Tenancy: termination ground and notice validity (state forms), bond claim evidence, repair obligations, rent increase rules, retaliatory conduct protections (verify current state law).

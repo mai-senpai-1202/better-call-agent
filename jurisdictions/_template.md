@@ -1,5 +1,7 @@
 # <Country> — jurisdiction file template
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Copy this file to `jurisdictions/<country-code>.md`, fill every section from official sources, and add the country to the README supported list and the SKILL.md selection menu. No section may be left as a guess: verify it or label it **unverified**.
 
 ## System shape

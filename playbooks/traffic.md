@@ -9,7 +9,7 @@ Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not
 ## At the stop
 
 1. Pull over safely, hands visible, documents ready. Polite and boring wins roadside encounters.
-2. Answer identity/document demands as local law requires. Beyond that: "I don't consent to searches. Am I free to leave?" (where that right exists).
+2. **Jurisdiction first:** answer identity/document demands as local law requires (in many places producing licence/registration/ID on a lawful stop is compulsory — refusing can itself be an offence). Only where the jurisdiction file confirms refusal/silence rights, add: "I don't consent to searches. Am I free to leave?" In China there is no general right to silence: cooperate, answer truthfully, record objections for the written procedure — do not recite a US-style script (see Scripts).
 3. DUI/DWI stops: know your jurisdiction's testing regime *before* you need it — roadside screening vs evidential test, refusal consequences (often worse than failing), right to counsel timing. Never improvise this at midnight.
 4. Note: officer, location, stated reason for the stop, road/weather/lighting, exact words. Dashcam saved, not edited.
 

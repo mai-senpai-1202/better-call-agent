@@ -50,3 +50,5 @@ Next step: send me a photo of the original IOU, the 170,000-yuan statement, the 
 ## Sources & verification
 
 - Official sources to verify against before relying on any statement above: National Laws and Regulations Database https://flk.npc.gov.cn and the Supreme People's Court https://www.court.gov.cn . Interest standards, burden-of-proof/appraisal procedure, and limitation mechanics in this fictional example are labelled concepts — verify current law; anything not checked there is **unverified**.
+
+> Assertions in this example are illustrative concepts, not verified law: every statute, deadline, amount, and procedure must be re-verified against the current official source (see Sources & verification) before use in a real matter; anything not so verified is **unverified**.

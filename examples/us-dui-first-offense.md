@@ -44,3 +44,5 @@ Next step: photograph every page they gave you and send it over; then book a Tex
 ## Sources & verification
 
 - Official sources to verify against: Texas Legislature https://capitol.texas.gov and Texas judiciary/court sites for the current statute, testing regime, and licence consequences. Penalty ranges and refusal consequences in this fictional example are concepts — verify current law; anything not checked is **unverified**.
+
+> Assertions in this example are illustrative concepts, not verified law: every statute, deadline, amount, and procedure must be re-verified against the current official source (see Sources & verification) before use in a real matter; anything not so verified is **unverified**.

@@ -1,5 +1,7 @@
 # South Korea — 대한민국 (Republic of Korea)
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks South Korea, or the facts are in South Korea. Analyse under Korean law only; the Constitution and ratified treaties sit on top as a floor, but the Korean code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 
@@ -132,6 +134,6 @@ Deadlines run from 송달 (service) or 선고 (pronouncement) as the code provid
 
 - **Miranda equivalent: a Miranda-style notice exists.** On arrest, police must inform the person of the charges, the right to remain silent (진술거부권), and the right to counsel; statements taken without the required notice face exclusion fights. Invoke both rights expressly and early.
 - **Street questioning (불심검문):** police may stop and question a person reasonably suspected of a crime and ask for ID/belongings inspection; compulsion beyond the statutory scope is contested. Ask whether you may leave and record the answer.
-- **ID:** residents carry registration; foreigners must carry their registration card and present it on demand — verify current law.
+- **ID:** no general duty for Korean residents to carry ID at all times (verify current law and specific duties, e.g. driving); foreigners must generally carry their registration card and present it on demand — verify current law.
 - **Search:** searches generally require a warrant (영장), with exceptions such as search incident to arrest; ask to see the warrant and its scope, state objections for the record, do not physically resist.
 - **Script:** "진술거부권을 행사하겠습니다. 변호사를 선임하겠습니다." ("I exercise my right to remain silent. I will appoint a lawyer.") Plus: "Am I free to leave? Please show the warrant."

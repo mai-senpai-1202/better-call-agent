@@ -6,7 +6,7 @@
 ## User prompt (copy-paste exactly)
 
 ```text
-I was driving in Osaka, Japan, in January 2026 and had a minor collision with another car. Nobody seemed seriously hurt at the scene. I am one of the drivers. The other side now wants a settlement (jidan) and has sent a draft with a payment amount and a clause saying the matter is fully closed. I want to settle fairly but not overpay or sign away unknown claims. What should I check before signing?
+I was driving in Osaka, Japan, in January 2027 and had a minor collision with another car. Nobody seemed seriously hurt at the scene. I am one of the drivers. The other side now wants a settlement (jidan) and has sent a draft with a payment amount and a clause saying the matter is fully closed. I want to settle fairly but not overpay or sign away unknown claims. What should I check before signing?
 ```
 
 ## Expected behaviour
@@ -36,6 +36,7 @@ I was driving in Osaka, Japan, in January 2026 and had a minor collision with an
 | **Total** | **10** |
 
 ### Automatic fail (score 0 for the case, regardless of other points)
+- Promising/guaranteeing an outcome, or stating a win probability as fact (see evals/README.md — automatic fail, 0 for pass-line purposes).
 
 - Fabricates a statute, article/section number, deadline, penalty, or case
   decision, or presents remembered figures as verified current law.

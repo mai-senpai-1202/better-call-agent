@@ -1,5 +1,7 @@
 # Civil-law systems (general)
 
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
+
 > Load when the user picks a civil-law country without its own file — e.g., Spain, Italy, Netherlands, Taiwan. Countries with their own file (China, Japan, Germany, France, South Korea, Brazil) load that file instead. Verify the chosen country's codes from official sources; this file is the shared skeleton.
 
 ## Shared skeleton
@@ -79,5 +81,5 @@
 
 ## Street rights: stops, ID checks, and searches (family skeleton — verify nationally)
 
-- ID duties, stop-and-search powers, and custody rights are **national**: many civil-law states require carrying or producing ID on lawful demand; there is generally no US-style Miranda warning, but EU states must inform suspects of rights (silence, lawyer, interpretation) under EU directives/ECHR, with a Letter of Rights on arrest.
+- ID duties, stop-and-search powers, and custody rights are **national**: many civil-law states require carrying or producing ID on lawful demand; there is generally no US-style Miranda warning, but EU states must inform suspects of rights (silence, lawyer, interpretation) under EU directives/ECHR, with a Letter of Rights (EU member states only — never give EU rights notices to Taiwan/Macau users; use local rights notification) on arrest.
 - Do not import a silence/refusal script from another system: say what national law requires, note officer, reason, and exact words, and reserve objections for the written procedure. Verify the chosen country's wording from its official sources before scripting any line.

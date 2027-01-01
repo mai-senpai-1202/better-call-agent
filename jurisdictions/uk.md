@@ -1,4 +1,6 @@
-# United Kingdom
+# United Kingdom (England & Wales focus — Scotland & Northern Ireland separate)
+
+> Last verified: ____ (date + official source; blank = contents unverified until checked)
 
 > Load when the user picks the UK. Pin down the nation: **England & Wales**, **Scotland**, and **Northern Ireland** are separate legal systems. This file focuses on England & Wales; flag differences for the others.
 
@@ -32,7 +34,7 @@
 | Disclosure | CPIA: prosecution must disclose undermining/assisting material | Chase it in writing; failures support abuse/stay arguments |
 | Trial | Magistrates (bench/district judge) or Crown Court jury | Half-time submission of no case to answer |
 | Sentence | Guidelines, pre-sentence report, mitigation | Ancillary orders: costs, compensation, driving bans |
-| Appeal | Magistrates → Crown Court rehearing; Crown → Court of Appeal (leave) | Short windows (often 21–28 days — verify) |
+| Appeal | Magistrates → Crown Court rehearing; Crown → Court of Appeal (leave) | Short windows (commonly ~21–28 days depending on route — **unverified magnitude**, verify nation, court, and leave requirements) |
 
 ## Evidence & exclusion angles
 
@@ -80,9 +82,9 @@
 
 - **Venue is strategy (England & Wales):** Magistrates' Court for summary offences and first hearings; Crown Court for indictable-only offences and jury trial. Either-way offences go through allocation, and the defendant's election of Crown Court trial trades sentencing exposure against jury trial — model both before electing.
 - **Charging:** the CPS applies the Code for Crown Prosecutors two-stage test (evidential stage, then public-interest stage). Pre-charge representations attacking either stage are a real tool, especially on weak identification or disclosure gaps.
-- **Guilty-plea credit (verified):** under the Sentencing Council definitive guideline *Reduction in sentence for a guilty plea* (first hearing on or after 1 June 2017), the maximum reduction is **one-third**, and a one-third reduction should be made where the plea is indicated at the first stage of proceedings (subject to the guideline's exceptions); after the first stage the maximum is one-quarter, sliding to a maximum of one-tenth on the first day of trial. Source: https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017 — re-check for any newer guideline version before advising. Unlike US plea bargaining, the judge sentences; the prosecution does not sell a term.
+- **Guilty-plea credit (verified, last verified 2027-01-01):** under the Sentencing Council definitive guideline *Reduction in sentence for a guilty plea* (first hearing on or after 1 June 2017), the maximum reduction is **one-third**, and a one-third reduction should be made where the plea is indicated at the first stage of proceedings (subject to the guideline's exceptions); after the first stage the maximum is one-quarter, sliding to a maximum of one-tenth on the first day of trial. Source: https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017 — re-check for any newer guideline version before advising. Unlike US plea bargaining, the judge sentences; the prosecution does not sell a term.
 - **Juries (verify current law):** Crown Court juries have 12 members, with majority-verdict rules (e.g., 10–2 — verify the current threshold, timing, and conditions before relying on it) and judicial directions. Scotland (15 jurors; see the verified note below) and Northern Ireland are separate — never merge their rules into England & Wales advice.
-- **Scotland verdicts (verified):** the "not proven" verdict was abolished for all new criminal trials in Scotland from **1 January 2026** under the Victims, Witnesses, and Justice Reform (Scotland) Act 2025, leaving guilty / not guilty; from the same date conviction requires at least two-thirds of the 15 jurors (10 of 15). Source: https://www.gov.scot/news/abolition-of-not-proven-verdict/ — check transitional rules for trials that started before that date.
+- **Scotland verdicts (verified, last verified 2027-01-01):** the "not proven" verdict was abolished for all new criminal trials in Scotland from **1 January 2026** under the Victims, Witnesses, and Justice Reform (Scotland) Act 2025, leaving guilty / not guilty; from the same date conviction requires at least two-thirds of the 15 jurors (10 of 15). Source: https://www.gov.scot/news/abolition-of-not-proven-verdict/ — check transitional rules for trials that started before that date.
 - **Evidence anchors (England & Wales):** PACE 1984 and its Codes of Practice govern detention, interview, and identification; s.78 gives a fairness discretion to exclude evidence; Criminal Justice Act 2003 governs bad character (ss.98–113) and hearsay (ss.114–136). Silence and adverse-inference rules must be explained on current law before interview.
 
 ## Disclosure checklist (England & Wales)
@@ -122,7 +124,7 @@
 
 ## Street rights: stops, ID checks, and searches
 
-- **Miranda equivalent: a caution, not Miranda (England & Wales).** On arrest/charge the caution is: "You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence." Silence can therefore carry adverse-inference risk — decide comment vs no comment only with a solicitor. Scotland and Northern Ireland have their own caution wording and rules — verify current law for the nation.
+- **Miranda equivalent: a caution, not Miranda (England & Wales).** On arrest/charge the caution is: "You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence." Silence can therefore carry adverse-inference risk — decide comment vs no comment only with a solicitor. Caution wording and Codes are revised from time to time: quote the version in force on the arrest date (verify), and never present a press release or news summary as verified law — grade it yellow until checked in legislation.gov.uk / the Codes. Scotland and Northern Ireland have their own caution wording and rules — verify current law for the nation.
 - **Stop and search (England & Wales):** most powers require reasonable grounds for suspicion (PACE Code A); some authorizations are suspicion-less in defined areas/times. Ask: "What power are you using, and what are the grounds?" You are entitled to a copy of the search record — ask for it.
 - **ID:** there is no general duty to carry ID. Specific duties arise in defined situations (e.g., driving documents, arrest, anti-social-behaviour powers) — verify current law before refusing.
 - **At the police station:** free legal advice from the duty solicitor is a right in England & Wales — use it before interview. Ask for the custody record details and note times of arrest, reviews, and advice requests.
