@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **一个街头智慧、防守思维的律师智能体技能包——全球版。比普通律师更灵敏、更精准、更会找角度。**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -58,6 +60,8 @@
 | `jurisdictions/uk.md` | 英国（以英格兰和威尔士为主） |
 | `jurisdictions/eu.md` | 欧盟／《欧洲人权公约》框架 |
 | `jurisdictions/jp.md` | 日本 |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | 英美法系通则（加拿大、澳大利亚、新西兰、新加坡、香港……） |
 | `jurisdictions/civil-law.md` | 大陆法系通则（德国、法国、日本、韩国……） |
 | `playbooks/goodman-playbook.md` | Goodman 手册——空子排查：九路排查、创造性论证、对手分析、灵敏度训练 |
@@ -73,6 +77,9 @@
 | `playbooks/administrative-penalty.md` | 行政处罚：听证、复议、诉讼、程序攻击 |
 | `playbooks/landlord-tenant.md` | 房东租客：驱逐、押金、欠租、维修 |
 | `playbooks/small-claims.md` | 小额诉讼：立案、证据、缺席判决、执行 |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | 虚构示例：中国交通罚单申诉 |
 | `examples/us-dui-first-offense.md` | 虚构示例：美国首次酒驾 |
 | `examples/cn-loan-contract.md` | 虚构示例：中国民间借贷合同纠纷 |

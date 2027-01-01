@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **A street-smart defense-minded legal agent skill — global edition. Sharper, more precise, and better at finding the angle than an ordinary lawyer.**
 
 
@@ -43,10 +45,12 @@ The skill starts by letting **you choose your country**. It then loads only that
 - 🇬🇧 United Kingdom (England & Wales focus; Scotland / Northern Ireland flagged)
 - 🇪🇺 EU member states (EU/ECHR framework + member-state law)
 - 🇯🇵 Japan
-- 🌍 Other common-law countries (Canada, Australia, New Zealand, Singapore, Hong Kong, India, Ireland…)
-- 🌍 Other civil-law countries (Germany, France, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan…)
+- 🇩🇪 Germany
+- 🇮🇳 India
+- 🌍 Other common-law countries (Canada, Australia, New Zealand, Singapore, Hong Kong, Ireland…)
+- 🌍 Other civil-law countries (France, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan…)
 
-**Add your country:** copy `jurisdictions/_template.md` to `jurisdictions/<country-code>.md`, fill every section from official sources (verify or label unverified), then add the country to the list above and to the selection menu in `SKILL.md`. Pull requests welcome — one country per PR, official sources only.
+**Add your country:** copy `jurisdictions/_template.md` to `jurisdictions/<country-code>.md`, fill every section from official sources (verify or label unverified), then add the country to the list above and to the selection menu in `SKILL.md`. Pull requests welcome — one country per PR, official sources only. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Coverage
 
@@ -57,6 +61,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/uk.md` | United Kingdom (England & Wales focus) |
 | `jurisdictions/eu.md` | European Union / ECHR framework |
 | `jurisdictions/jp.md` | Japan |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Common-law systems generally (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Civil-law systems generally (DE, FR, JP, KR…) |
 | `playbooks/goodman-playbook.md` | Goodman Playbook — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
@@ -72,6 +78,9 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `playbooks/administrative-penalty.md` | Administrative penalties: hearing, reconsideration, litigation, procedure attacks |
 | `playbooks/landlord-tenant.md` | Landlord–tenant: eviction, deposit, rent arrears, repairs |
 | `playbooks/small-claims.md` | Small claims: filing, evidence, default judgments, enforcement |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | Fictional example: China traffic-ticket appeal |
 | `examples/us-dui-first-offense.md` | Fictional example: US first-offense DUI |
 | `examples/cn-loan-contract.md` | Fictional example: China private-loan contract dispute |

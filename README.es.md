@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **Una habilidad de agente abogado con instinto callejero y mentalidad defensiva — edición global. Más afilado, más preciso y mejor encontrando el ángulo que un abogado común.**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -58,6 +60,8 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/uk.md` | Reino Unido (enfoque en Inglaterra y Gales) |
 | `jurisdictions/eu.md` | Unión Europea / marco del CEDH |
 | `jurisdictions/jp.md` | Japón |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Sistemas de common law en general (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (DE, FR, JP, KR…) |
 | `playbooks/goodman-playbook.md` | Goodman 手册 — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
@@ -73,6 +77,9 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/administrative-penalty.md` | Sanciones administrativas: audiencia, reposición, litigio, ataques procedimentales |
 | `playbooks/landlord-tenant.md` | Arrendador e inquilino: desahucio, fianza, alquileres atrasados, reparaciones |
 | `playbooks/small-claims.md` | Reclamaciones de menor cuantía: presentación, prueba, sentencias en rebeldía, ejecución |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
 | `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |

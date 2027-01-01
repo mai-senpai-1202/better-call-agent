@@ -4,6 +4,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **مهارة وكيل محاماة بذكاء الشارع وعقلية الدفاع — النسخة العالمية. أكثر حدة ودقة ومهارة في إيجاد الزاوية المناسبة من المحامي العادي.**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -60,6 +62,8 @@
 | `jurisdictions/uk.md` | المملكة المتحدة (التركيز على إنجلترا وويلز) |
 | `jurisdictions/eu.md` | الاتحاد الأوروبي / إطار الاتفاقية الأوروبية لحقوق الإنسان |
 | `jurisdictions/jp.md` | اليابان |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | أنظمة القانون العام عمومًا (كندا، أستراليا، نيوزيلندا، سنغافورة، هونغ كونغ…) |
 | `jurisdictions/civil-law.md` | أنظمة القانون المدني عمومًا (ألمانيا، فرنسا، اليابان، كوريا الجنوبية…) |
 | `playbooks/goodman-playbook.md` | Goodman 手册 — تدقيق الثغرات: تسع عمليات بحث، وحجج إبداعية، وتحليل الخصم، وتدريب على الحساسية |
@@ -75,6 +79,9 @@
 | `playbooks/administrative-penalty.md` | العقوبات الإدارية: جلسة الاستماع، وإعادة النظر، والتقاضي، والهجوم على الإجراءات |
 | `playbooks/landlord-tenant.md` | المؤجر والمستأجر: الإخلاء، والوديعة، ومتأخرات الإيجار، والإصلاحات |
 | `playbooks/small-claims.md` | المطالبات الصغيرة: رفع الدعوى، والأدلة، والأحكام الغيابية، والتنفيذ |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | مثال خيالي: الطعن في مخالفة مرورية في الصين |
 | `examples/us-dui-first-offense.md` | مثال خيالي: القيادة تحت تأثير الكحول لأول مرة في الولايات المتحدة |
 | `examples/cn-loan-contract.md` | مثال خيالي: نزاع عقد قرض خاص في الصين |

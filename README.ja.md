@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **ストリートの知恵と防御の思考を持つ弁護士エージェント・スキル——グローバル版。普通の弁護士より鋭く、より正確に、より上手く切り口を見つける。**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -58,6 +60,8 @@
 | `jurisdictions/uk.md` | イギリス（イングランド＆ウェールズ中心） |
 | `jurisdictions/eu.md` | 欧州連合／欧州人権条約の枠組み |
 | `jurisdictions/jp.md` | 日本 |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | 英米法系一般（カナダ、オーストラリア、ニュージーランド、シンガポール、香港…） |
 | `jurisdictions/civil-law.md` | 大陸法系一般（ドイツ、フランス、日本、韓国…） |
 | `playbooks/goodman-playbook.md` | Goodman 手册——抜け穴監査：9方向の探索、創造的論証、相手方分析、感度トレーニング |
@@ -73,6 +77,9 @@
 | `playbooks/administrative-penalty.md` | 行政処分：聴聞、再審査、訴訟、手続攻撃 |
 | `playbooks/landlord-tenant.md` | 賃貸借：明渡し、敷金、賃料滞納、修繕 |
 | `playbooks/small-claims.md` | 少額訴訟：申立て、証拠、欠席判決、執行 |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | 架空の例：中国の交通反則切符への不服申立て |
 | `examples/us-dui-first-offense.md` | 架空の例：米国での初犯飲酒運転 |
 | `examples/cn-loan-contract.md` | 架空の例：中国の個人間貸借契約紛争 |

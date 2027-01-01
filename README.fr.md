@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **Une compétence d'agent avocat, malin comme la rue et pensée pour la défense — édition mondiale. Plus affûté, plus précis et meilleur pour trouver l'angle qu'un avocat ordinaire.**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -58,6 +60,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `jurisdictions/uk.md` | Royaume-Uni (accent Angleterre et pays de Galles) |
 | `jurisdictions/eu.md` | Union européenne / cadre CEDH |
 | `jurisdictions/jp.md` | Japon |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Systèmes de common law en général (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Systèmes de droit civil en général (DE, FR, JP, KR…) |
 | `playbooks/goodman-playbook.md` | Goodman 手册 — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
@@ -73,6 +77,9 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `playbooks/administrative-penalty.md` | Sanctions administratives : audition, recours gracieux, contentieux, attaques procédurales |
 | `playbooks/landlord-tenant.md` | Bailleur et locataire : expulsion, dépôt de garantie, loyers impayés, réparations |
 | `playbooks/small-claims.md` | Petites créances : saisine, preuve, jugements par défaut, exécution |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | Exemple fictif : recours contre une contravention en Chine |
 | `examples/us-dui-first-offense.md` | Exemple fictif : première conduite en état d'ivresse aux États-Unis |
 | `examples/cn-loan-contract.md` | Exemple fictif : litige de prêt privé en Chine |

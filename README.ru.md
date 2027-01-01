@@ -2,6 +2,8 @@
 
 # better-call-agent
 
+![Better Call Agent](assets/banner.webp)
+
 **Навык агента-адвоката с уличной сметкой и оборонительным мышлением — глобальная версия. Острее, точнее и лучше находит нужный угол, чем обычный адвокат.**
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
@@ -58,6 +60,8 @@
 | `jurisdictions/uk.md` | Великобритания (акцент на Англии и Уэльсе) |
 | `jurisdictions/eu.md` | Европейский союз / рамка ЕКПЧ |
 | `jurisdictions/jp.md` | Япония |
+| `jurisdictions/de.md` | Germany |
+| `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Системы общего права в целом (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Системы континентального права в целом (DE, FR, JP, KR…) |
 | `playbooks/goodman-playbook.md` | Goodman 手册 — аудит лазеек: девять направлений, творческая аргументация, анализ оппонента, тренировка чувствительности |
@@ -73,6 +77,9 @@
 | `playbooks/administrative-penalty.md` | Административные санкции: слушание, пересмотр, суд, процессуальные атаки |
 | `playbooks/landlord-tenant.md` | Арендодатель и арендатор: выселение, залог, задолженность по аренде, ремонт |
 | `playbooks/small-claims.md` | Малые иски: подача, доказательства, заочные решения, исполнение |
+| `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
+| `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
+| `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
 | `examples/cn-traffic-appeal.md` | Вымышленный пример: обжалование дорожного штрафа в Китае |
 | `examples/us-dui-first-offense.md` | Вымышленный пример: первое вождение в нетрезвом виде в США |
 | `examples/cn-loan-contract.md` | Вымышленный пример: спор по частному займу в Китае |

@@ -42,6 +42,8 @@ Before any analysis, establish the jurisdiction. **The user chooses their countr
    - 🇬🇧 United Kingdom → load `jurisdictions/uk.md` (ask England & Wales / Scotland / Northern Ireland if unclear)
    - 🇪🇺 An EU member state → load `jurisdictions/eu.md` plus that country's own law (ask which member state)
    - 🇯🇵 Japan → load `jurisdictions/jp.md`
+   - 🇩🇪 Germany → load `jurisdictions/de.md`
+   - 🇮🇳 India → load `jurisdictions/in.md`
    - 🌍 Other → load `jurisdictions/common-law.md` or `jurisdictions/civil-law.md` by legal family, and say plainly that country-specific rules must be verified from that country's official sources
 3. Load **only** the chosen jurisdiction file (plus one playbook if the matter fits). Do not blend rules from other countries into the answer. Comparative asides are allowed only if labeled as such.
 4. If the user won't choose and the facts imply a place (currency, agency names, plate formats, language of the ticket), infer it, **state the assumption out loud** — "You didn't pick, so I'm assuming China based on the 交警 notice; tell me if that's wrong" — and proceed. Never silently assume.
@@ -124,6 +126,9 @@ When drafting: statement, appeal/reconsideration, settlement letter, mitigation 
 - `playbooks/administrative-penalty.md` — administrative penalties
 - `playbooks/landlord-tenant.md` — landlord–tenant
 - `playbooks/small-claims.md` — small claims
+- `playbooks/intellectual-property.md` — IP: trademark, copyright, patent, trade secrets
+- `playbooks/tax.md` — tax disputes & audits
+- `playbooks/immigration.md` — immigration & visas
 
 ## Tone
 
