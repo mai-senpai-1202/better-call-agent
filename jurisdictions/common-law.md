@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: family skeleton only — resolve to the real country tag before analysis (e.g. `NZ`, `SG`, `HK`, `IE`), plus that country's sub-jurisdiction where its law splits (e.g. `IE` also loads `eu.md`). Never answer under a bare `COMMON` tag, and never import US/UK scripts into another common-law tag unchecked.
+
 > Load when the user picks a common-law country without its own file here — e.g., New Zealand, Singapore, Hong Kong, Ireland. Countries with their own file (United States, United Kingdom, Australia, Canada) load that file instead; mixed systems (e.g., South Africa) load `mixed-law.md`. Then verify the chosen country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
 
 ## Shared skeleton

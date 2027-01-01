@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `KR` — the main codes and court system are national; confirm the court district/region where venue, local ordinances, or practice change the answer, and tag it `KR-<region>` in the working line when it does.
+
 > Load when the user picks South Korea, or the facts are in South Korea. Analyse under Korean law only; the Constitution and ratified treaties sit on top as a floor, but the Korean code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

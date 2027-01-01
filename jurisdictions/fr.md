@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `FR` for metropolitan France under the national codes, plus `EU` for the EU/ECHR floor; confirm overseas departments/collectivities separately (e.g. `FR-GP`, `FR-NC`) — their applicable law and courts can differ and must be verified locally.
+
 > Load when the user picks France, or the facts are in France. Analyse under French law only; EU law (GDPR, directives) and the ECHR sit on top as a floor — see `eu.md` — but the French code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

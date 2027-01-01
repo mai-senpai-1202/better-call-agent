@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: family skeleton only — resolve to the real country/region/forum tag before analysis (e.g. `SA`, `IR`, `EG` personal status, `MY-<state>` Sharia court, `ID-AC` Aceh). The degree of application varies by country, region, subject, and forum; never answer under a bare `ISLAMIC` tag.
+
 > Load for **personal-status / Sharia-court matters** where Islamic law is a formal source and no country file exists — e.g., Saudi Arabia, Iran, Pakistan, the United Arab Emirates, Jordan, Morocco. **Malaysia:** load `mixed-law.md` generally + this file only for state Sharia-court matters. **Egypt:** load `civil-law.md` generally + this file only for personal-status matters. Indonesia only for Aceh qanun / religious-court personal-status matters (nationally mixed — route via `mixed-law.md`). **The degree of application varies enormously by country and by subject**: some states apply it across criminal, family, and civil law; others confine it to personal-status (family/inheritance) matters while commercial and criminal law are codified on civil- or common-law lines. This file is the shared skeleton, not a substitute. Verify the chosen country's current codified law from official sources; never assume a classical rule is in force there, and never assume it is not.
 
 ## Shared skeleton

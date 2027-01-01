@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `JP` — the main codes and court system are national; confirm the prefecture/court district where local ordinances, court practice, or venue change the answer, and tag it `JP-<prefecture>` in the working line when it does.
+
 > Load when the user picks Japan, or the facts are in Japan. Analyse under Japanese law only; do not import other countries' rules.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story.
 

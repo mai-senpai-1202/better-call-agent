@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `DE` for the federal codes (criminal and civil codes are federal), `DE-<Land>` (e.g. `DE-BY`, `DE-BE`) where court organisation, police law, or local procedure/practice matters; add `EU` for the EU/ECHR floor. Never present German criminal law as Land law.
+
 > Load when the user picks Germany, or the facts are in Germany. Analyse under German law only; EU law (GDPR, directives) and the ECHR sit on top as a floor — see `eu.md` — but the German code decides the case.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

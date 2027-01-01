@@ -35,7 +35,7 @@ La mayoría de las IA jurídicas responden como un libro de texto. Este trabaja 
 
 ## Elige tu país
 
-La habilidad empieza dejándote **elegir tu país**. Después carga solo el archivo de esa jurisdicción y sus fuentes oficiales, sin mezclar reglas entre fronteras. Si no eliges, lo infiere de los hechos y enuncia la suposición en voz alta.
+La habilidad empieza dejándote **elegir tu país**. Después carga solo el archivo de esa jurisdicción y sus fuentes oficiales, sin mezclar reglas entre fronteras. Si no eliges, lo infiere de los hechos y enuncia la suposición en voz alta. **No hay jurisdicción por defecto** — ni Estados Unidos, ni China, ni el país que sugiera tu idioma; si el país (y el estado/provincia/región, cuando importa) no está claro, la habilidad pregunta en vez de adivinar, y etiqueta el asunto (p. ej. `US-TX`, `GB-SCT`, `CA-QC`, `DE` + `EU`) para que ninguna regla del lugar equivocado se cuele.
 
 **Compatibles de fábrica:**
 
@@ -178,6 +178,17 @@ Describe el problema como se lo contarías a un abogado en una oficina de centro
 > «我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？»
 
 El agente debe: pedir los hechos que faltan, identificar la jurisdicción y después darte la calificación jurídica, los ángulos de procedimiento/prueba, un guion, los riesgos y los plazos, en ese orden.
+
+## Estado y carencias conocidas
+
+Límites honestos de la versión actual — léelos antes de confiar en ella:
+
+- Solo 10 archivos de país dedicados más el marco UE/CEDH; cualquier otro país funciona con un esqueleto de familia jurídica (common law / derecho civil / derecho islámico / mixto) cuyas reglas deben verificarse en las fuentes oficiales de ese país antes de usarlas.
+- La cobertura subnacional es desigual: los archivos de EE. UU., Australia, Canadá y Brasil señalan diferencias de estado/provincia sin ser panoramas completos, y el archivo británico se centra en Inglaterra y Gales — Escocia e Irlanda del Norte deben comprobarse en sus propias fuentes.
+- Muchos archivos de jurisdicción aún tienen vacía la línea «Last verified», y plazos/importes suelen darse como conceptos a verificar y no como número de días; la puerta de verificación etiqueta **unverified** lo no comprobado, pero no puede comprobar fuentes a las que el agente no llega.
+- No se incluye ninguna base de jurisprudencia o leyes en vivo: la verificación depende de que la navegación/herramientas del agente alcancen las fuentes oficiales. Donde no lleguen, espera carencias etiquetadas, no respuestas silenciosas.
+- El texto central de la habilidad está en inglés; los siete README están traducidos, pero los archivos de jurisdicción y los playbooks no. Los guiones de derechos en la calle son orientación general, no un sustituto del consejo local en un encuentro real.
+- Los 10 casos de eval son pruebas de regresión ficticias de comportamiento (admisión, elección de jurisdicción, líneas rojas), no una referencia de exactitud jurídica, y no hay función de presentación/e-filing ni de derivación a abogados.
 
 ## Aviso legal
 

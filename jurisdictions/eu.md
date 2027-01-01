@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `EU` is a framework overlay, never a standalone jurisdiction — always pair it with the member-state tag (e.g. `DE` + `EU`, `FR` + `EU`, `IE` + `EU`, `MT`/`CY` mixed + `EU`). `ECHR` is a separate Council of Europe overlay and also never stands alone.
+
 > Load when the user picks an EU member state. EU law is a framework, not a criminal code: **the member state's own law decides the case.** Always ask which member state, then work in that law with EU/ECHR rights as the floor.
 
 ## System shape

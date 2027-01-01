@@ -35,7 +35,7 @@ La plupart des IA juridiques répondent comme un manuel. Celui-ci travaille avec
 
 ## Choisissez votre pays
 
-La compétence commence par **vous laisser choisir votre pays**. Elle ne charge ensuite que le fichier de cette juridiction et ses sources officielles — aucun mélange de règles par-delà les frontières. Si vous ne choisissez pas, elle déduit des faits et énonce l'hypothèse à voix haute.
+La compétence commence par **vous laisser choisir votre pays**. Elle ne charge ensuite que le fichier de cette juridiction et ses sources officielles — aucun mélange de règles par-delà les frontières. Si vous ne choisissez pas, elle déduit des faits et énonce l'hypothèse à voix haute. **Il n'y a aucune juridiction par défaut** — ni les États-Unis, ni la Chine, ni le pays que suggère votre langue ; si le pays (et l'État/la province/la région, quand cela compte) n'est pas clair, la compétence demande au lieu de deviner, et étiquette le dossier (p. ex. `US-TX`, `GB-SCT`, `CA-QC`, `DE` + `EU`) pour qu'aucune règle du mauvais endroit ne s'y glisse.
 
 **Pris en charge d'emblée :**
 
@@ -178,6 +178,17 @@ Décrivez le problème comme à un avocat dans un petit cabinet de centre commer
 > «我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？»
 
 L'agent doit : demander les faits manquants, identifier la juridiction, puis vous donner la qualification juridique, les angles de procédure/preuve, un script, les risques et les délais — dans cet ordre.
+
+## État et limites connues
+
+Les limites honnêtes de la version actuelle — à lire avant de s'y fier :
+
+- Seulement 10 fichiers pays dédiés plus le cadre UE/CEDH ; tout autre pays fonctionne sur un squelette de famille juridique (common law / droit civil / droit islamique / mixte) dont les règles doivent être vérifiées dans les sources officielles de ce pays avant usage.
+- La couverture infranationale est inégale : les fichiers américain, australien, canadien et brésilien signalent les différences d'État/province sans être des panoramas complets, et le fichier britannique vise l'Angleterre et le pays de Galles — l'Écosse et l'Irlande du Nord doivent être vérifiées dans leurs propres sources.
+- Beaucoup de fichiers de juridiction ont encore une ligne « Last verified » vide, et délais/montants sont souvent donnés comme des concepts à vérifier plutôt que des nombres de jours ; la porte de vérification étiquette **unverified** tout ce qui n'est pas contrôlé, mais elle ne peut pas contrôler les sources inaccessibles à l'agent.
+- Aucune base de jurisprudence ou de lois en direct n'est fournie : la vérification dépend de la navigation/des outils de l'agent pour atteindre les sources officielles. Sinon, attendez-vous à des lacunes étiquetées, pas à des réponses silencieuses.
+- Le texte central de la compétence est en anglais ; les sept README sont traduits, mais pas les fichiers de juridiction ni les playbooks. Les scripts de droits dans la rue sont une orientation générale, pas un substitut à un avis local en situation réelle.
+- Les 10 cas d'eval sont des tests de régression fictifs du comportement (accueil, choix de juridiction, lignes rouges), pas un étalon d'exactitude juridique, et il n'y a ni dépôt/e-dépôt ni fonction d'orientation vers un avocat.
 
 ## Avertissement
 

@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `US-<state>` (e.g. `US-TX`, `US-CA`, `US-LA`) or `US-FED` for federal matters. Sub-jurisdiction required: most criminal, family, tenancy, and procedure law is state law — never answer as bare `US` for those, and never carry one state's numbers into another state.
+
 > Load when the user picks the United States. Always pin down the **state** — most criminal, traffic, and civil law is state law. Federal rules apply only to federal matters.
 
 ## System shape

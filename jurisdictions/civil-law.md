@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: family skeleton only — resolve to the real country tag before analysis (e.g. `ES`, `IT`, `NL`, `TW`, `MO`), plus that country's sub-jurisdiction where its law splits. Never answer under a bare `CIVIL` tag, and never import EU rights into a non-EU tag such as `TW`.
+
 > Load when the user picks a civil-law country without its own file — e.g., Spain, Italy, Netherlands, Taiwan. Countries with their own file (China, Japan, Germany, France, South Korea, Brazil) load that file instead. Verify the chosen country's codes from official sources; this file is the shared skeleton.
 
 ## Shared skeleton

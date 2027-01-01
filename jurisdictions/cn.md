@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `CN` = mainland China only. Hong Kong is `HK` (common-law file), Macau is `MO` and Taiwan is `TW` (civil-law file with local sources) — four systems, never blend them. Inside the mainland, confirm the province/city where local rules, courts, or enforcement practice change the answer.
+
 > Loading condition: the user selects China, or the facts are located in mainland China. Analyse using Chinese law only; do not mix in rules from other countries.
 > Statutory text must be checked against the current official text; this file is a working framework, not a compilation of provisions. Mark anything that cannot be found as 「未证实」 (unverified).
 

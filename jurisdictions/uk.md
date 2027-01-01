@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `GB-EAW` (England & Wales, this file's focus), `GB-SCT` (Scotland), or `GB-NIR` (Northern Ireland) — three systems, never blend them and never answer as bare `GB`/`UK` where the system matters. Scotland and Northern Ireland rules must be verified from their own official sources.
+
 > Load when the user picks the UK. Pin down the nation: **England & Wales**, **Scotland**, and **Northern Ireland** are separate legal systems. This file focuses on England & Wales; flag differences for the others.
 
 ## System shape

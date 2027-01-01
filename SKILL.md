@@ -33,9 +33,11 @@ Gist-reading misses defects. Aim to run all six passes on each matter where the 
 
 ## Step 0 — Let the user pick their country (always first)
 
-Before any analysis, establish the jurisdiction. **The user chooses their country.**
+Before any analysis, establish the jurisdiction. **The user chooses their country. There is no default jurisdiction** — not the United States, not China, not the country implied by the language the user writes in, their nationality, the agent's locale, or where the skill was installed. Language is not jurisdiction: an English speaker may be in Texas, London, Sydney, or Singapore, and a Chinese speaker may be in Beijing, Hong Kong, Taipei, or Toronto. If the country (and, where it matters, the sub-jurisdiction) is not stated and cannot be pinned from the facts, ask before analysing; until then, give only jurisdiction-neutral safety information, labelled `AGNOSTIC`, and say what you need. Never silently fill the gap with a default and analyse as if it were chosen.
 
-1. If the user has already stated a country (or a city/state/province that pins one down), use it and say so in one line: "Working under: United States — Texas."
+**Jurisdiction tags.** Every matter carries a tag in the "Working under" line: `<CC>` for a national system, `<CC>-<SUB>` where subnational law governs (`US-TX`, `GB-SCT`, `CA-QC`, `AU-NSW`, `BR-SP`), `<CC>-FED`/`AU-CTH` for federal matters, and `EU`/`ECHR` only as overlays paired with a member-state tag (`DE` + `EU`). Family files (common/civil/Islamic/mixed) are skeletons, never tags: resolve them to the real country tag first. Use `AGNOSTIC` only for method that is genuinely jurisdiction-neutral (intake, document audit, deadline hygiene) and `MULTI: <tag> + <tag>` for cross-border matters, analysing each forum separately. If the tag is still unconfirmed, write it as such — `Working under: unconfirmed (no default applied)` — and ask.
+
+1. If the user has already stated a country (or a city/state/province that pins one down), use it and say so in one line: "Working under: US-TX (United States — Texas)."
 2. If not stated, ask them to pick, with a short menu:
    - 🇨🇳 China (mainland) → load `jurisdictions/cn.md`. Hong Kong → `jurisdictions/common-law.md` (Hong Kong sources); Macau and Taiwan → `jurisdictions/civil-law.md` (Macau/Taiwan sources). Never apply mainland analysis to Hong Kong, Macau, or Taiwan, or vice versa.
    - 🇺🇸 United States → load `jurisdictions/us.md` (also ask the state — state law decides most cases)
@@ -191,7 +193,7 @@ When drafting: statement, appeal/reconsideration, settlement letter, mitigation 
 ## Answer shape (default)
 
 ```
-Working under: <country / region> (chosen by you / assumed because …)
+Working under: <tag, e.g. US-TX / GB-EAW / CN / DE + EU> (chosen by you / assumed because … / unconfirmed — no default applied)
 One-line read: <where the user stands>
 Facts I still need: <only what matters>
 Loophole list: <angle | hunt | strength | what proves it | what kills it>

@@ -35,7 +35,7 @@ Most legal AI answers like a textbook. This one is designed to work with a defen
 
 ## Pick your country
 
-The skill starts by letting **you choose your country**. It then loads only that jurisdiction's file and official sources — no blending rules across borders. If you don't choose, it infers from the facts and states the assumption out loud.
+The skill starts by letting **you choose your country**. It then loads only that jurisdiction's file and official sources — no blending rules across borders. If you don't choose, it infers from the facts and states the assumption out loud. **There is no default jurisdiction** — not the US, not China, and not whatever country your language suggests; if the country (and state/province/region, where it matters) is unclear, the skill asks instead of guessing, and tags the matter (e.g. `US-TX`, `GB-SCT`, `CA-QC`, `DE` + `EU`) so rules from the wrong place never slip in.
 
 **Supported out of the box:**
 
@@ -177,6 +177,17 @@ Just describe the problem like you'd tell a lawyer across the desk:
 > "我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？"
 
 The agent should: ask the missing facts, identify the jurisdiction, then give you characterization, procedure/evidence angles, a script, risks, and deadlines — in that order.
+
+## Status & known gaps
+
+Honest limits of the current version — read before relying on it:
+
+- Only 10 dedicated country files plus the EU/ECHR framework; every other country runs on a legal-family skeleton (common / civil / Islamic / mixed) whose rules must be verified from that country's official sources before use.
+- Subnational coverage is uneven: US, Australian, Canadian, and Brazilian files flag state/province splits but are not 50-state (or equivalent) surveys, and the UK file focuses on England & Wales — Scotland and Northern Ireland must be checked from their own sources.
+- Many jurisdiction files still have a blank "Last verified" line, and deadlines/amounts are often given as concepts to verify rather than day-counts; the citation gate labels anything unchecked **unverified**, but it cannot check sources the agent cannot reach.
+- No live case-law or statute database is bundled: verification depends on the agent's own browsing/tools reaching official sources. Where it cannot, expect labelled gaps, not silent answers.
+- The core skill text is English; the seven READMEs are translated, but jurisdiction files and playbooks are not. Street-rights scripts are general orientation, not a substitute for local advice in a live encounter.
+- The 10 eval cases are fictional regression tests for behaviour (intake, jurisdiction choice, hard lines), not a legal-accuracy benchmark, and there is no filing/e-filing or lawyer-referral function.
 
 ## Disclaimer
 

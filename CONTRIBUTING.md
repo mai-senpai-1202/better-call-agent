@@ -82,10 +82,15 @@ straight to a pull request.
    the top of the file. If a section genuinely cannot be verified yet,
    keep the heading, write what is known, and label the rest
    **unverified**. An honest partial file beats a confident invented one.
-4. **Flag internal splits.** If law differs inside the country (US states,
-   England & Wales vs Scotland vs Northern Ireland, EU member states,
-   federal vs provincial), say so up front and tell the agent to ask which
-   sub-jurisdiction applies. Never present one region's rule as national.
+4. **Flag internal splits and set the jurisdiction tag.** If law differs
+   inside the country (US states, England & Wales vs Scotland vs Northern
+   Ireland, EU member states, federal vs provincial), say so up front and
+   tell the agent to ask which sub-jurisdiction applies. Never present one
+   region's rule as national. Every jurisdiction file carries a
+   `Jurisdiction tag:` line under its "Last verified" line — `<CC>` or
+   `<CC>-<SUB>` (e.g. `US-TX`, `GB-SCT`, `CA-QC`), `<CC>-FED` for federal
+   matters, `EU`/`ECHR` only as overlays. There is no default jurisdiction:
+   never write a file, menu entry, or example that assumes one.
 5. **Don't blend borders.** Rules from other countries do not belong in
    the file. A comparative aside is allowed only if labeled as such.
 6. **Register the country in both indexes** (same PR):
@@ -94,7 +99,12 @@ straight to a pull request.
      each. A translation that cannot be updated in the same PR must be
      flagged in the PR description as lagging, not silently left stale.
    - `SKILL.md`: add it to the Step 0 selection menu, with the
-     `jurisdictions/<country-code>.md` path it loads.
+     `jurisdictions/<country-code>.md` path it loads and its jurisdiction
+     tag pattern.
+   - The "Status & known gaps" section of every README: update it in the
+     same PR if your change closes or opens a gap (new country, newly
+     verified file, subnational coverage). Keep the gaps honest — a gap
+     silently left stale is a claim.
 7. **One country per PR.** Reviewers verify sources country by country;
    bundled countries slow everything down.
 

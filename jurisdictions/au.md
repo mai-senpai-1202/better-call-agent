@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `AU-<state/territory>` (e.g. `AU-NSW`, `AU-VIC`) or `AU-CTH` for Commonwealth/federal matters. Sub-jurisdiction required: criminal, tenancy, and much civil law are state/territory law — never answer as bare `AU` for those.
+
 > Load when the user picks Australia, or the facts are in Australia. Analyse under Australian law only; first ask which state or territory — criminal, tenancy, and many civil rules differ by state, while federal law covers areas such as Fair Work, consumer guarantees, and privacy.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

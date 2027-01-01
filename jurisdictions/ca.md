@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: `CA-<province/territory>` (e.g. `CA-ON`, `CA-QC`, `CA-BC`) or `CA-FED` for federal matters. Sub-jurisdiction required: Québec (`CA-QC`) is civil law, the rest common law, and much procedure is provincial.
+
 > Load when the user picks Canada, or the facts are in Canada. Analyse under Canadian law only; flag Québec separately — its civil law differs from the common-law provinces — and separate federal criminal law from provincial civil, family, and tenancy law.
 > Verify every statute, deadline, and amount against the current official text; this file is a working frame, not a code. Never fabricate evidence, destroy evidence, or collude on a story — only work the openings inside the legal framework.
 

@@ -8,7 +8,8 @@ Standard library only. No network access. Run from anywhere:
 
 Checks: required files, internal Markdown links, backtick file references,
 coverage counts vs. the READMEs, seven-language README structure parity,
-playbook/jurisdiction required sections, banned leftover terms, and generic
+playbook/jurisdiction required sections, jurisdiction tags, no-default-
+jurisdiction and known-gaps statements, banned leftover terms, and generic
 privacy/secret patterns. Exits 1 and lists every failure if anything is off.
 """
 
@@ -172,6 +173,17 @@ def main(argv: list[str]) -> int:
                   f"{path.relative_to(root)} has no Country Playbook Appendix")
         rep.check(re.search(r"^## Street rights", text, re.M) is not None,
                   f"{path.relative_to(root)} has no Street rights section")
+
+    # 7b. Jurisdiction tags, no default jurisdiction, known gaps.
+    for path in jurisdictions:
+        rep.check("Jurisdiction tag:" in texts[path],
+                  f"{path.relative_to(root)} has no Jurisdiction tag line")
+    rep.check("no default jurisdiction" in skill.lower(),
+              "SKILL.md does not state there is no default jurisdiction")
+    rep.check("Jurisdiction tags" in skill and "AGNOSTIC" in skill,
+              "SKILL.md does not define jurisdiction tags / AGNOSTIC")
+    rep.check("Status & known gaps" in readme,
+              "README.md has no Status & known gaps section")
 
     # 8. Banned leftovers and privacy/secret shapes in published text.
     scan = dict(texts)

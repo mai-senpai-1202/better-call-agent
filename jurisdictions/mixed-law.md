@@ -2,6 +2,8 @@
 
 > Last verified: ____ (date + official source; blank = contents unverified until checked)
 
+> Jurisdiction tag: family skeleton only — resolve to the real tag before analysis (e.g. `ZA`, `IL`, `PH`, `LK`, `GB-SCT`, `US-LA`, `CA-QC`, `MT` + `EU`, `CY` + `EU`, `MY`, `ID`). A subnational mixed system keeps its country tag first; never answer under a bare `MIXED` tag.
+
 > Load when the user picks a country whose law deliberately combines two or more legal families and no country-specific file exists — e.g., South Africa, Israel, the Philippines, Sri Lanka, and subnational systems such as Louisiana and Québec. Scotland is mixed in character but sits inside the UK: load `uk.md` first and use this file only as a supplement on the mixed-system method. **"Mixed" is not one system**: each country mixes different ingredients in different proportions, and the mix often varies by subject (family law from one tradition, commercial law from another, procedure from a third). This file is the shared method, not a substitute. Verify the chosen country's current law from official sources, subject by subject.
 
 ## Shared skeleton
