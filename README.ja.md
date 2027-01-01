@@ -47,7 +47,6 @@
 - 🇪🇺 EU加盟国（EU／欧州人権条約の枠組み＋加盟国法）
 - 🇯🇵 日本
 - 🇩🇪 ドイツ
-- 🇮🇳 インド
 - 🇫🇷 フランス
 - 🇰🇷 韓国
 - 🇦🇺 オーストラリア（州ごとの注記あり。必ず州／準州を指定すること）
@@ -62,7 +61,7 @@
 
 ## カバー範囲
 
-**12の国・地域と20のプレイブックを標準搭載**。さらに、提出前にすべての条文・判例・期限を公式情報源と照合する引用検証ゲート（`playbooks/citation-verification.md`）と、変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
+**11の国・地域と20のプレイブックを標準搭載**。さらに、提出前にすべての条文・判例・期限を公式情報源と照合する引用検証ゲート（`playbooks/citation-verification.md`）と、変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
 
 | ファイル | 範囲 |
 |---|---|
@@ -72,7 +71,6 @@
 | `jurisdictions/eu.md` | 欧州連合／欧州人権条約の枠組み |
 | `jurisdictions/jp.md` | 日本 |
 | `jurisdictions/de.md` | Germany |
-| `jurisdictions/in.md` | India |
 | `jurisdictions/fr.md` | France |
 | `jurisdictions/kr.md` | South Korea |
 | `jurisdictions/au.md` | Australia (federal + state/territory notes) |
@@ -82,7 +80,7 @@
 | `jurisdictions/civil-law.md` | 大陸法系一般（ドイツ、フランス、日本、韓国…） |
 | `jurisdictions/islamic-law.md` | イスラム法系一般（サウジアラビア、イラン、パキスタン、マレーシア、UAE、エジプト…） |
 | `jurisdictions/mixed-law.md` | 混合法系一般（南アフリカ、イスラエル、フィリピン、スリランカ、スコットランド、ルイジアナ、ケベック…） |
-| `playbooks/goodman-playbook.md` | Goodman 手册——抜け穴監査：9方向の探索、創造的論証、相手方分析、感度トレーニング |
+| `playbooks/goodman-playbook.md` | Goodman プレイブック——抜け穴監査：9方向の探索、創造的論証、相手方分析、感度トレーニング |
 | `playbooks/criminal-defense.md` | 刑事弁護のワークフロー |
 | `playbooks/traffic.md` | 交通取締り、反則切符、飲酒運転、事故 |
 | `playbooks/contract-dispute.md` | 契約と金銭の紛争 |

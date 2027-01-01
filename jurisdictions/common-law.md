@@ -1,6 +1,6 @@
 # Common-law systems (general)
 
-> Load when the user picks a common-law country without its own file here — e.g., Canada, Australia, New Zealand, Singapore, Hong Kong, India, South Africa (mixed), Ireland. Then verify that country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
+> Load when the user picks a common-law country without its own file here — e.g., Canada, Australia, New Zealand, Singapore, Hong Kong, South Africa (mixed), Ireland. Then verify that country's own statutes and rules from official sources; this file is the shared skeleton, not a substitute.
 
 ## Shared skeleton
 
@@ -16,7 +16,6 @@
 - New Zealand: https://www.legislation.govt.nz
 - Singapore: https://sso.agc.gov.sg
 - Hong Kong: https://www.elegislation.gov.hk
-- India: https://www.indiacode.nic.in
 - Ireland: https://www.irishstatutebook.ie
 - Case law: official court sites; AustLII/CanLII/NZII as free mirrors (verify against official reports for citation).
 

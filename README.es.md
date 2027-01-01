@@ -47,7 +47,6 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 - 🇪🇺 Estados miembros de la UE (marco UE/CEDH + derecho del Estado miembro)
 - 🇯🇵 Japón
 - 🇩🇪 Alemania
-- 🇮🇳 India
 - 🇫🇷 Francia
 - 🇰🇷 Corea del Sur
 - 🇦🇺 Australia (notas estado por estado; especifica siempre el estado/territorio)
@@ -62,7 +61,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 ## Cobertura
 
-**12 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+**11 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
 | Archivo | Alcance |
 |---|---|
@@ -72,7 +71,6 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/eu.md` | Unión Europea / marco del CEDH |
 | `jurisdictions/jp.md` | Japón |
 | `jurisdictions/de.md` | Germany |
-| `jurisdictions/in.md` | India |
 | `jurisdictions/fr.md` | France |
 | `jurisdictions/kr.md` | South Korea |
 | `jurisdictions/au.md` | Australia (federal + state/territory notes) |
@@ -82,7 +80,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (DE, FR, JP, KR…) |
 | `jurisdictions/islamic-law.md` | Sistemas de derecho islámico en general (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Sistemas de derecho mixto en general (ZA, IL, PH, LK, Escocia, Luisiana, Quebec…) |
-| `playbooks/goodman-playbook.md` | Goodman 手册 — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
+| `playbooks/goodman-playbook.md` | Manual Goodman — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
 | `playbooks/criminal-defense.md` | Flujo de defensa penal |
 | `playbooks/traffic.md` | Controles de tráfico, multas, conducción ebria, accidentes |
 | `playbooks/contract-dispute.md` | Disputas contractuales y de dinero |

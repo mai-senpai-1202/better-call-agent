@@ -46,7 +46,6 @@ The skill starts by letting **you choose your country**. It then loads only that
 - 🇪🇺 EU member states (EU/ECHR framework + member-state law)
 - 🇯🇵 Japan
 - 🇩🇪 Germany
-- 🇮🇳 India
 - 🇫🇷 France
 - 🇰🇷 South Korea
 - 🇦🇺 Australia (state-by-state notes; always specify the state/territory)
@@ -61,7 +60,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
-**12 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
+**11 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
 
 | File | Scope |
 |---|---|
@@ -71,7 +70,6 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/eu.md` | European Union / ECHR framework |
 | `jurisdictions/jp.md` | Japan |
 | `jurisdictions/de.md` | Germany |
-| `jurisdictions/in.md` | India |
 | `jurisdictions/fr.md` | France |
 | `jurisdictions/kr.md` | South Korea |
 | `jurisdictions/au.md` | Australia (federal + state/territory notes) |

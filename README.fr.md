@@ -47,7 +47,6 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 - 🇪🇺 États membres de l'UE (cadre UE/CEDH + droit de l'État membre)
 - 🇯🇵 Japon
 - 🇩🇪 Allemagne
-- 🇮🇳 Inde
 - 🇫🇷 France
 - 🇰🇷 Corée du Sud
 - 🇦🇺 Australie (notes État par État ; précisez toujours l'État/le territoire)
@@ -62,7 +61,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 ## Couverture
 
-**12 pays/régions et 20 playbooks prêts à l'emploi**, plus une porte de vérification des citations (`playbooks/citation-verification.md`) qui contrôle chaque texte, décision et délai par rapport aux sources officielles avant livraison, et 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
+**11 pays/régions et 20 playbooks prêts à l'emploi**, plus une porte de vérification des citations (`playbooks/citation-verification.md`) qui contrôle chaque texte, décision et délai par rapport aux sources officielles avant livraison, et 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
 
 | Fichier | Portée |
 |---|---|
@@ -72,7 +71,6 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `jurisdictions/eu.md` | Union européenne / cadre CEDH |
 | `jurisdictions/jp.md` | Japon |
 | `jurisdictions/de.md` | Germany |
-| `jurisdictions/in.md` | India |
 | `jurisdictions/fr.md` | France |
 | `jurisdictions/kr.md` | South Korea |
 | `jurisdictions/au.md` | Australia (federal + state/territory notes) |
@@ -82,7 +80,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `jurisdictions/civil-law.md` | Systèmes de droit civil en général (DE, FR, JP, KR…) |
 | `jurisdictions/islamic-law.md` | Systèmes de droit islamique en général (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Systèmes de droit mixte en général (ZA, IL, PH, LK, Écosse, Louisiane, Québec…) |
-| `playbooks/goodman-playbook.md` | Goodman 手册 — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
+| `playbooks/goodman-playbook.md` | Manuel Goodman — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
 | `playbooks/criminal-defense.md` | Flux de défense pénale |
 | `playbooks/traffic.md` | Contrôles routiers, contraventions, conduite en état d'ivresse, accidents |
 | `playbooks/contract-dispute.md` | Litiges contractuels et d'argent |

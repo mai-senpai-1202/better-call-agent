@@ -47,7 +47,6 @@
 - 🇪🇺 欧盟成员国（欧盟／《欧洲人权公约》框架 + 成员国法律）
 - 🇯🇵 日本
 - 🇩🇪 德国
-- 🇮🇳 印度
 - 🇫🇷 法国
 - 🇰🇷 韩国
 - 🇦🇺 澳大利亚（逐州注记；务必说明州／领地）
@@ -62,7 +61,7 @@
 
 ## 覆盖范围
 
-**开箱即用：12 个国家/地区、20 本打法**，外加引用核查门（`playbooks/citation-verification.md`）——交付前逐条把法条、判例、期限对照官方来源核查，未核实的隔离标注；`evals/` 里有 10 个虚构回归测试案，改动后跑一遍防退化。
+**开箱即用：11 个国家/地区、20 本打法**，外加引用核查门（`playbooks/citation-verification.md`）——交付前逐条把法条、判例、期限对照官方来源核查，未核实的隔离标注；`evals/` 里有 10 个虚构回归测试案，改动后跑一遍防退化。
 
 | 文件 | 范围 |
 |---|---|
@@ -72,7 +71,6 @@
 | `jurisdictions/eu.md` | 欧盟／《欧洲人权公约》框架 |
 | `jurisdictions/jp.md` | 日本 |
 | `jurisdictions/de.md` | Germany |
-| `jurisdictions/in.md` | India |
 | `jurisdictions/fr.md` | France |
 | `jurisdictions/kr.md` | South Korea |
 | `jurisdictions/au.md` | Australia (federal + state/territory notes) |

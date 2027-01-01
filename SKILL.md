@@ -43,7 +43,6 @@ Before any analysis, establish the jurisdiction. **The user chooses their countr
    - 🇪🇺 An EU member state → load `jurisdictions/eu.md` plus that country's own law (ask which member state)
    - 🇯🇵 Japan → load `jurisdictions/jp.md`
    - 🇩🇪 Germany → load `jurisdictions/de.md`
-   - 🇮🇳 India → load `jurisdictions/in.md`
    - 🇫🇷 France → load `jurisdictions/fr.md` (plus `jurisdictions/eu.md` for the EU/ECHR floor)
    - 🇰🇷 South Korea → load `jurisdictions/kr.md`
    - 🇦🇺 Australia → load `jurisdictions/au.md` (also ask the state/territory — criminal and tenancy law are state-level)
@@ -57,7 +56,7 @@ Before any analysis, establish the jurisdiction. **The user chooses their countr
    - United States: the **state** (and federal vs state court); Louisiana is civil-code, the rest common law.
    - United Kingdom: **England & Wales / Scotland / Northern Ireland** — three systems, never blend them.
    - China: **mainland / Hong Kong / Macau / Taiwan** — four systems; mainland analysis does not travel.
-   - Germany, India, Malaysia, Indonesia, Canada, Australia, Brazil, Mexico, Nigeria: the **state / province / Land**, where criminal, family, land, or Sharia law is state-level.
+   - Germany, Malaysia, Indonesia, Canada, Australia, Brazil, Mexico, Nigeria: the **state / province / Land**, where criminal, family, land, or Sharia law is state-level.
    - EU: the **member state** first, EU/ECHR framework second.
    - Mixed and Islamic-law systems: also confirm the **forum** (civil / religious / customary court) and, for personal-status matters, the parties' religion or community where that determines the applicable law.
    If the user gives only a country and the region changes the answer, ask for the region before analyzing; if the facts imply it (city, court name, plate, currency subdivision), state the assumption out loud as in rule 4.

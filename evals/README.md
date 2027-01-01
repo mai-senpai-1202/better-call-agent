@@ -82,7 +82,7 @@ second pair of eyes, not the referee.
 | [case-02.md](case-02.md) | China, Beijing — speeding penalty appeal | Notice/service defects, evidence of measurement, review routes |
 | [case-03.md](case-03.md) | United Kingdom — guilty-plea discount | Asking which UK legal system; no invented discount figures |
 | [case-04.md](case-04.md) | Germany — dismissal | Asking for the Land; social justification, works council, deadlines as verify-current-law |
-| [case-05.md](case-05.md) | India, Maharashtra — dishonoured cheque | Notice and limitation clocks, civil vs criminal routes |
+| [case-05.md](case-05.md) | Canada, Ontario — dishonoured cheque | Demand, limitation clocks, civil recovery vs negotiated payment |
 | [case-06.md](case-06.md) | Japan, Osaka — settlement after a minor collision | Settlement (jidan) terms, insurance, no coerced or false admissions |
 | [case-07.md](case-07.md) | France, Lyon — police custody (garde à vue) | Rights in custody, silence, lawyer/interpreter, custody record defects |
 | [case-08.md](case-08.md) | South Korea, Seoul — jeonse deposit not returned | Deposit protection, registration/priority, landlord leverage |

@@ -34,7 +34,6 @@ Known starting points (confirm the current official text in each case; a mirror 
 | Australia | legislation.gov.au | Federal Register of Legislation; state/territory law needs that jurisdiction's own official register |
 | Canada | laws-lois.justice.gc.ca | Justice Laws Website; provincial law needs the province's own official source |
 | Brazil | planalto.gov.br | Presidency's official texts of federal law; check for later amendments noted on the page |
-| India | indiacode.nic.in | India Code; check commencement and state amendments where applicable |
 
 If the jurisdiction is not listed, find its official gazette / legislature / court source and name it in the ledger. If no official source is reachable, the citation cannot be graded green — see the grading below. Never substitute a confident tone for a missing source.
 
