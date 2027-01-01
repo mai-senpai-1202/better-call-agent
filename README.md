@@ -61,6 +61,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
+**12 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
+
 | File | Scope |
 |---|---|
 | `jurisdictions/cn.md` | China (mainland) |
@@ -98,10 +100,12 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | Citation verification gate: every statute, case, and deadline checked against official sources; anything unverified is isolated and labeled |
 | `examples/cn-traffic-appeal.md` | Fictional example: China traffic-ticket appeal |
 | `examples/us-dui-first-offense.md` | Fictional example: US first-offense DUI |
 | `examples/cn-loan-contract.md` | Fictional example: China private-loan contract dispute |
 | `examples/us-debt-collection.md` | Fictional example: US debt-collection defense |
+| `evals/` | 10 fictional regression cases with a scoring rubric — run after any change |
 
 ## Install
 

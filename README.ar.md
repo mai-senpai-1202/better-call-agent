@@ -64,6 +64,8 @@
 
 ## نطاق التغطية
 
+**12 دولة/منطقة و20 دليل لعب جاهزًا للاستخدام**، إضافة إلى بوابة التحقق من الاستشهادات (`playbooks/citation-verification.md`) التي تقارن كل نص وسابقة ومهلة بالمصادر الرسمية قبل التسليم، و10 حالات اختبار انحدار خيالية في `evals/` لاكتشاف أي تراجع بعد التعديلات.
+
 | الملف | النطاق |
 |---|---|
 | `jurisdictions/cn.md` | الصين (البر الرئيسي) |
@@ -101,10 +103,12 @@
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | بوابة التحقق من الاستشهادات: مقارنة النصوص والسوابق والمهل بالمصادر الرسمية؛ غير المؤكد يُعزل ويُوسم |
 | `examples/cn-traffic-appeal.md` | مثال خيالي: الطعن في مخالفة مرورية في الصين |
 | `examples/us-dui-first-offense.md` | مثال خيالي: القيادة تحت تأثير الكحول لأول مرة في الولايات المتحدة |
 | `examples/cn-loan-contract.md` | مثال خيالي: نزاع عقد قرض خاص في الصين |
 | `examples/us-debt-collection.md` | مثال خيالي: الدفاع في قضية تحصيل دين في الولايات المتحدة |
+| `evals/` | 10 حالات اختبار انحدار خيالية مع معايير تقييم — تُشغَّل بعد كل تعديل |
 
 ## التثبيت
 

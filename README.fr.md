@@ -62,6 +62,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 ## Couverture
 
+**12 pays/régions et 20 playbooks prêts à l'emploi**, plus une porte de vérification des citations (`playbooks/citation-verification.md`) qui contrôle chaque texte, décision et délai par rapport aux sources officielles avant livraison, et 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
+
 | Fichier | Portée |
 |---|---|
 | `jurisdictions/cn.md` | Chine (continentale) |
@@ -99,10 +101,12 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | Porte de vérification des citations : textes, décisions et délais contrôlés sur sources officielles ; le non-vérifié est isolé et étiqueté |
 | `examples/cn-traffic-appeal.md` | Exemple fictif : recours contre une contravention en Chine |
 | `examples/us-dui-first-offense.md` | Exemple fictif : première conduite en état d'ivresse aux États-Unis |
 | `examples/cn-loan-contract.md` | Exemple fictif : litige de prêt privé en Chine |
 | `examples/us-debt-collection.md` | Exemple fictif : défense contre un recouvrement de dette aux États-Unis |
+| `evals/` | 10 cas de régression fictifs avec grille de notation — à lancer après chaque modification |
 
 ## Installation
 

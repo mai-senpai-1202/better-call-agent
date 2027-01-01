@@ -62,6 +62,8 @@
 
 ## Охват
 
+**12 стран/регионов и 20 плейбуков из коробки**, плюс шлюз проверки цитат (`playbooks/citation-verification.md`), который перед выдачей сверяет каждую норму, прецедент и срок с официальными источниками, и 10 вымышленных регрессионных кейсов в `evals/` для выявления поломок после изменений.
+
 | Файл | Область |
 |---|---|
 | `jurisdictions/cn.md` | Китай (материковый) |
@@ -99,10 +101,12 @@
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | Шлюз проверки цитат: нормы, прецеденты и сроки сверяются с официальными источниками; непроверенное изолируется и помечается |
 | `examples/cn-traffic-appeal.md` | Вымышленный пример: обжалование дорожного штрафа в Китае |
 | `examples/us-dui-first-offense.md` | Вымышленный пример: первое вождение в нетрезвом виде в США |
 | `examples/cn-loan-contract.md` | Вымышленный пример: спор по частному займу в Китае |
 | `examples/us-debt-collection.md` | Вымышленный пример: защита от взыскания долга в США |
+| `evals/` | 10 вымышленных регрессионных кейсов с рубрикой оценки — запускать после каждого изменения |
 
 ## Установка
 

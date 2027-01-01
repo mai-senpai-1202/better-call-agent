@@ -62,6 +62,8 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 ## Cobertura
 
+**12 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+
 | Archivo | Alcance |
 |---|---|
 | `jurisdictions/cn.md` | China (continental) |
@@ -99,10 +101,12 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | Puerta de verificación de citas: normas, precedentes y plazos contrastados con fuentes oficiales; lo no verificado se aísla y etiqueta |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
 | `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |
 | `examples/us-debt-collection.md` | Ejemplo ficticio: defensa ante cobro de deuda en EE. UU. |
+| `evals/` | 10 casos ficticios de regresión con rúbrica de puntuación: ejecutar tras cada cambio |
 
 ## Instalación
 

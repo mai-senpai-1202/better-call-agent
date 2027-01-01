@@ -62,6 +62,8 @@
 
 ## 覆盖范围
 
+**开箱即用：12 个国家/地区、20 本打法**，外加引用核查门（`playbooks/citation-verification.md`）——交付前逐条把法条、判例、期限对照官方来源核查，未核实的隔离标注；`evals/` 里有 10 个虚构回归测试案，改动后跑一遍防退化。
+
 | 文件 | 范围 |
 |---|---|
 | `jurisdictions/cn.md` | 中国（大陆） |
@@ -99,10 +101,12 @@
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | 引用核查门：法条、判例、期限逐条对照官方来源核查，未核实的隔离标注 |
 | `examples/cn-traffic-appeal.md` | 虚构示例：中国交通罚单申诉 |
 | `examples/us-dui-first-offense.md` | 虚构示例：美国首次酒驾 |
 | `examples/cn-loan-contract.md` | 虚构示例：中国民间借贷合同纠纷 |
 | `examples/us-debt-collection.md` | 虚构示例：美国债务追讨应诉 |
+| `evals/` | 10 个虚构回归测试案，附评分标准——每次改动后跑一遍 |
 
 ## 安装
 

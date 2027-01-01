@@ -62,6 +62,8 @@
 
 ## カバー範囲
 
+**12の国・地域と20のプレイブックを標準搭載**。さらに、提出前にすべての条文・判例・期限を公式情報源と照合する引用検証ゲート（`playbooks/citation-verification.md`）と、変更後の劣化を検出する架空の回帰テスト10件（`evals/`）を含む。
+
 | ファイル | 範囲 |
 |---|---|
 | `jurisdictions/cn.md` | 中国（大陸） |
@@ -99,10 +101,12 @@
 | `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
 | `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
 | `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
+| `playbooks/citation-verification.md` | 引用検証ゲート：条文・判例・期限を公式情報源と照合し、未確認は隔離して明記 |
 | `examples/cn-traffic-appeal.md` | 架空の例：中国の交通反則切符への不服申立て |
 | `examples/us-dui-first-offense.md` | 架空の例：米国での初犯飲酒運転 |
 | `examples/cn-loan-contract.md` | 架空の例：中国の個人間貸借契約紛争 |
 | `examples/us-debt-collection.md` | 架空の例：米国での債権回収への防御 |
+| `evals/` | 架空の回帰テスト10件（採点基準付き）——変更のたびに実行 |
 
 ## インストール
 

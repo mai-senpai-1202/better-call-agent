@@ -1,6 +1,6 @@
 # Playbook: Negotiation & settlement
 
-The Saul core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
+The Goodman core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
 
 ## Before the table
 
