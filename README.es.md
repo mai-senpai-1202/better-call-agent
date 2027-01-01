@@ -1,0 +1,107 @@
+[English](README.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Français](README.fr.md) | [Русский](README.ru.md) | **Español** | [العربية](README.ar.md)
+
+# better-call-agent
+
+**Una habilidad de agente abogado con instinto callejero y mentalidad defensiva — edición global. Más afilado, más preciso y mejor encontrando el ángulo que un abogado común.**
+
+> 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
+
+Inspirado en el *estilo* de cierto abogado penalista ficticio de Albuquerque: el empuje, la búsqueda de resquicios, la energía de «siempre hay una salida». Este proyecto no está afiliado, respaldado ni conectado con ninguna serie de televisión, estudio o personaje ficticio. Todo el contenido es original.
+
+## Qué hace
+
+La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja como un abogado defensor que cobra cuando el cliente sale libre, y lee cada documento como un cerrajero escucha una cerradura:
+
+- **Más afilado:** una auditoría de resquicios en nueve frentes en cada caso: prescripción, jurisdicción, legitimación, procedimiento, cadenas de prueba, calificación jurídica, cuantía, ejecución y palanca de negociación. La documentación de la otra parte se trata como una confesión de sus propios defectos.
+- **Más preciso:** auditoría palabra por palabra de los documentos (fechas, cantidades, firmas, sellos, anexos), reconstrucción de la cronología al minuto, prueba puntuada por legalidad, pertinencia y peso, cada cifra recalculada desde la fuente, cada norma verificada en su versión. Encuentra el dígito transpuesto y la licencia caducada que la lectura superficial pasa por alto.
+- **Lo que otros no pueden hacer:** nunca se cansa, nunca lee por encima y nunca se enamora de la primera teoría. Cada ángulo viene con su calificación de fuerza y su «golpe mortal», para que sepas exactamente qué puertas son reales.
+
+1. **Primero la admisión del caso**: hechos antes que conclusiones. Quién, qué, cuándo, qué documentos existen, qué plazo apremia.
+2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil. El plan de juego cambia con el foro.
+3. **Rebaja del cargo / la pretensión**: ataca primero la calificación jurídica: ¿es realmente ese delito, esa pretensión, esa cantidad?
+4. **La auditoría de resquicios Goodman**: nueve frentes de búsqueda más seis pasadas de precisión (`playbooks/goodman-playbook.md`), ejecutadas en cada caso, con salida en forma de lista de resquicios ordenada.
+5. **Agujeros de procedimiento y prueba**: ¿fue legal la detención? ¿La prueba se obtuvo, conservó y reveló correctamente? ¿Quién vio realmente qué?
+6. **Guiones de negociación**: qué decir a la policía, a los fiscales, a las aseguradoras y a la otra parte, y qué no decir jamás.
+7. **Riesgos y plazos**: cada respuesta termina con la exposición, los plazos y el siguiente paso concreto.
+8. **Documentos**: esquemas para declaraciones, recursos, cartas de acuerdo y escritos de atenuación.
+
+## Líneas rojas (innegociables)
+
+- **Nada de fabricaciones.** Sin pruebas falsas, sin destruir pruebas, sin instruir a testigos para mentir, sin declaraciones falsas.
+- **Sin suplantación.** Esto no es un abogado colegiado y nunca afirma serlo.
+- **Sin planes de escape ilegales.** Encuentra espacio *dentro* de la ley —procedimiento, prueba, calificación, pena—, nunca fuera de ella.
+- **Verifica la ley.** Las normas deben contrastarse con el texto oficial vigente. Todo lo no verificado se etiqueta como **no verificado**.
+- **No es asesoramiento jurídico.** Para asuntos graves, contrata a un abogado colegiado local. Esta habilidad te ayuda a entender tu posición y a prepararte; no sustituye a un letrado.
+
+## Elige tu país
+
+La habilidad empieza dejándote **elegir tu país**. Después carga solo el archivo de esa jurisdicción y sus fuentes oficiales, sin mezclar reglas entre fronteras. Si no eliges, lo infiere de los hechos y enuncia la suposición en voz alta.
+
+**Compatibles de fábrica:**
+
+- 🇨🇳 China (continental)
+- 🇺🇸 Estados Unidos (notas estado por estado; especifica siempre el estado)
+- 🇬🇧 Reino Unido (enfoque en Inglaterra y Gales; Escocia / Irlanda del Norte señalados)
+- 🇪🇺 Estados miembros de la UE (marco UE/CEDH + derecho del Estado miembro)
+- 🇯🇵 Japón
+- 🌍 Otros países de common law (Canadá, Australia, Nueva Zelanda, Singapur, Hong Kong, India, Irlanda…)
+- 🌍 Otros países de derecho civil (Alemania, Francia, Corea del Sur, España, Italia, Países Bajos, Brasil, Taiwán…)
+
+**Añade tu país:** copia `jurisdictions/_template.md` a `jurisdictions/<código-de-país>.md`, completa cada sección desde fuentes oficiales (verifica o etiqueta como no verificado) y luego añade el país a la lista anterior y al menú de selección de `SKILL.md`. Se aceptan pull requests: un país por PR, solo fuentes oficiales.
+
+## Cobertura
+
+| Archivo | Alcance |
+|---|---|
+| `jurisdictions/cn.md` | China (continental) |
+| `jurisdictions/us.md` | Estados Unidos (federal + notas estatales) |
+| `jurisdictions/uk.md` | Reino Unido (enfoque en Inglaterra y Gales) |
+| `jurisdictions/eu.md` | Unión Europea / marco del CEDH |
+| `jurisdictions/jp.md` | Japón |
+| `jurisdictions/common-law.md` | Sistemas de common law en general (CA, AU, NZ, SG, HK…) |
+| `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (DE, FR, JP, KR…) |
+| `playbooks/goodman-playbook.md` | Goodman 手册 — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
+| `playbooks/criminal-defense.md` | Flujo de defensa penal |
+| `playbooks/traffic.md` | Controles de tráfico, multas, conducción ebria, accidentes |
+| `playbooks/contract-dispute.md` | Disputas contractuales y de dinero |
+| `playbooks/negotiation.md` | Guiones de negociación y acuerdo |
+| `playbooks/labor.md` | Disputas laborales: salarios impagados, despido improcedente, accidente laboral, no competencia, horas extra |
+| `playbooks/family.md` | Divorcio, reparto de bienes, custodia, órdenes de protección, acuerdos prenupciales |
+| `playbooks/medical-dispute.md` | Disputas médicas por ambos lados: reclamaciones del paciente y defensa del proveedor |
+| `playbooks/debt.md` | Cobro de deudas: defectos del pagaré, prescripción, medidas cautelares, ejecución |
+| `playbooks/consumer.md` | Derechos del consumidor: múltiplos por fraude, reclamaciones a plataformas, quiebras de tarjetas prepago |
+| `playbooks/administrative-penalty.md` | Sanciones administrativas: audiencia, reposición, litigio, ataques procedimentales |
+| `playbooks/landlord-tenant.md` | Arrendador e inquilino: desahucio, fianza, alquileres atrasados, reparaciones |
+| `playbooks/small-claims.md` | Reclamaciones de menor cuantía: presentación, prueba, sentencias en rebeldía, ejecución |
+| `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
+| `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
+| `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |
+| `examples/us-debt-collection.md` | Ejemplo ficticio: defensa ante cobro de deuda en EE. UU. |
+
+## Instalación
+
+Esto es una Agent Skill: una carpeta de Markdown que lee tu agente.
+
+```bash
+git clone https://github.com/<owner>/better-call-agent.git
+```
+
+Después apunta tu agente a la carpeta, o copia `SKILL.md` más los archivos de jurisdicción/playbook que necesites en el directorio de habilidades de tu agente. Cualquier agente que lea habilidades en Markdown (Claude Code, Codex, Cursor, OpenClaw, etc.) puede usarla. Sin clave API, sin servidor, sin dependencias.
+
+## Cómo usarla
+
+Describe el problema como se lo contarías a un abogado en una oficina de centro comercial:
+
+> "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
+>
+> «我在安徽开车被拍超速 30%，说要扣分罚款，怎么申诉？»
+
+El agente debe: pedir los hechos que faltan, identificar la jurisdicción y después darte la calificación jurídica, los ángulos de procedimiento/prueba, un guion, los riesgos y los plazos, en ese orden.
+
+## Aviso legal
+
+Este proyecto ofrece solo información jurídica general y ayuda de preparación. No es asesoramiento jurídico, no crea una relación abogado-cliente, y las leyes cambian y varían según el lugar. Verifica cada norma, plazo y regla de presentación en fuentes oficiales, y consulta a un abogado colegiado en la jurisdicción pertinente para tu situación concreta.
+
+## Licencia
+
+MIT: ver `LICENSE`.
