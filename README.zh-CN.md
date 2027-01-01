@@ -157,7 +157,7 @@ git clone https://github.com/mai-senpai-1202/better-call-agent.git
 
 > "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
 >
-> 「我在安徽开车被拍超速 30%，说要扣分罚款，怎么申诉？」
+> 「我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？」
 
 智能体应当：先问清缺失的事实，识别法域，然后依次给出定性、程序／证据角度、话术、风险和期限。
 

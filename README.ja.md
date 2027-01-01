@@ -157,7 +157,7 @@ Markdown を読めるエージェント（Muse、Codex、Cursor、OpenClaw、フ
 
 > "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
 >
-> 「我在安徽开车被拍超速 30%，说要扣分罚款，怎么申诉？」
+> 「我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？」
 
 エージェントは次の順序で応答すべきである。不足している事実を尋ね、法域を特定し、その後、法的性質決定、手続／証拠の切り口、スクリプト、リスク、期限を示す。
 

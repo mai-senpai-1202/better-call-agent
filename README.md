@@ -159,7 +159,7 @@ Just describe the problem like you'd tell a lawyer in a strip-mall office:
 
 > "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
 >
-> "我在安徽开车被拍超速 30%，说要扣分罚款，怎么申诉？"
+> "我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？"
 
 The agent should: ask the missing facts, identify the jurisdiction, then give you characterization, procedure/evidence angles, a script, risks, and deadlines — in that order.
 

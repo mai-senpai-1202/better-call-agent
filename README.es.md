@@ -158,7 +158,7 @@ Describe el problema como se lo contarías a un abogado en una oficina de centro
 
 > "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
 >
-> «我在安徽开车被拍超速 30%，说要扣分罚款，怎么申诉？»
+> «我在北京开车被拍超速 30%，说要扣分罚款，怎么申诉？»
 
 El agente debe: pedir los hechos que faltan, identificar la jurisdicción y después darte la calificación jurídica, los ángulos de procedimiento/prueba, un guion, los riesgos y los plazos, en ese orden.
 
