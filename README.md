@@ -4,7 +4,6 @@
 
 **A street-smart defense-minded legal agent skill — global edition. Sharper, more precise, and better at finding the angle than an ordinary lawyer.**
 
-> 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
 Inspired by the *style* of a certain fictional Albuquerque criminal lawyer — the hustle, the loophole-hunting, the "there's always a way" energy. This project is not affiliated with, endorsed by, or connected to any TV series, studio, or fictional character. All content is original.
 
@@ -60,7 +59,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/jp.md` | Japan |
 | `jurisdictions/common-law.md` | Common-law systems generally (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Civil-law systems generally (DE, FR, JP, KR…) |
-| `playbooks/goodman-playbook.md` | Goodman 手册 — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
+| `playbooks/goodman-playbook.md` | Goodman Playbook — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
 | `playbooks/criminal-defense.md` | Criminal defense workflow |
 | `playbooks/traffic.md` | Traffic stops, tickets, DUI, accidents |
 | `playbooks/contract-dispute.md` | Contract & money disputes |
