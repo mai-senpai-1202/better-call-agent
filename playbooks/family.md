@@ -73,3 +73,31 @@ Use with the chosen jurisdiction file. Family law is intensely local: property r
 - Custody status quo: interim arrangements harden — move early, document caregiving.
 - Protection-order standards: route and proof threshold differ by court — pick the right door.
 - Agreement formalities: unsigned/unwitnessed prenups and missing independent advice unravel.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Safety first: any violence or coercive control needing a protection order before property tactics?
+- [ ] Marriage/relationship status, children (ages, schooling, care history), and current living arrangements?
+- [ ] Full estate map: property, debts, pensions, business interests — marital or separate, and title holders?
+- [ ] Disclosure so far: sworn statements exchanged, gaps, lifestyle inconsistent with declared income?
+- [ ] Any prenup or prior agreement: disclosure given, independent advice taken, signing pressure?
+- [ ] Interim needs: housing, child arrangements, support, asset preservation — what cannot wait?
+
+### Procedural red flags
+
+- [ ] Mediation pushed where fear or control prevents free bargaining, or required step skipped entirely.
+- [ ] Protection order with vague conditions, no proof of service, or breaches left undocumented.
+- [ ] Informal handshake deal on property or children with no consent order to enforce it.
+- [ ] Prenup signed without disclosure, independent advice, or time to consider (verify current law).
+- [ ] Interim custody arrangement hardening into a status quo nobody chose or documented.
+- [ ] Assets moved or hidden pre-filing by either side, with no preservation application made.
+
+### Pre-delivery QA
+
+- [ ] Property schedule values sourced (title, statements, valuation), marital/separate claim stated per item.
+- [ ] Support figures recomputed from verified income inputs; formula labelled verify current law.
+- [ ] Waiting periods, filing steps, and order review dates calendared, none stated from memory.
+- [ ] Applications/orders signed, dated, and served provably; service proof kept for enforcement.
+- [ ] Hard-line check: no hacked accounts, spyware, coached children, or children used as leverage.

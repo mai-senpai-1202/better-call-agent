@@ -74,3 +74,31 @@ Use with the chosen jurisdiction file. Oppression remedies, derivative-action st
 - Dilution plays: share issues for improper purpose are challengeable even if formally authorised.
 - Unpaid capital calls: a cheap share price may hide a callable contribution liability.
 - Tag/drag triggers: drag clauses can force a sale; tag clauses can block a control premium kept by insiders.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Articles/constitution, shareholders' agreement, and share register — do all three tell the same story?
+- [ ] Who holds what, what capital is unpaid, and are any holdings nominee or unregistered transfers?
+- [ ] Which hat is injured — shareholder, director, or employee — and is the loss the company's or personal?
+- [ ] What conduct is complained of, with dates: exclusion, dilution, diverted opportunity, withheld dividends?
+- [ ] Transfer restrictions in play: pre-emption, ROFR, tag/drag, board approval, buy-sell triggers?
+- [ ] What exit does the client want — buyout price, reinstatement, reversal — and by when?
+
+### Procedural red flags
+
+- [ ] Derivative claim brought without board demand or court permission where required (verify current law).
+- [ ] Share transfer completed ignoring pre-emption/ROFR offer procedure — void or voidable risk.
+- [ ] Meeting/resolution defects: defective notice, quorum boycott, conflicted director voting undisclosed.
+- [ ] Inspection refused, or demanded beyond the scope/purpose the documents and statute allow.
+- [ ] Valuation ambush: date, minority discount, or valuer instructions never agreed in writing.
+- [ ] Reflective-loss bar ignored — company harm pleaded as a duplicative personal claim.
+
+### Pre-delivery QA
+
+- [ ] Holdings, unpaid capital, and register entries verified against the register, not the cap-table summary.
+- [ ] Valuation inputs (earnings normalisation, discount/premium basis) recomputed and sourced.
+- [ ] Standing thresholds, permission steps, and filing windows labelled verify current law.
+- [ ] Petition/term sheet signed and dated; service on company and shareholders evidenced.
+- [ ] Hard-line check: no minutes or accounts falsified or backdated, no assets stripped pre-exit.

@@ -75,3 +75,31 @@ Use with the chosen jurisdiction file. Filing thresholds, exemption amounts, loo
 - Non-dischargeability pleading: fraud/support/tax characterisation decides survival — check how the debt was documented.
 - Secured-creditor defects: unperfected or unregistered security drops a creditor to unsecured.
 - Guarantor and co-debtor stays: protection for the filer rarely extends to guarantors — pursue or protect accordingly.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Debtor or creditor side — and is the debtor a person, a company, or both through guarantees?
+- [ ] Full list: every asset, debt, income source, guarantee, and pending enforcement, with values and basis?
+- [ ] Any transfers, gifts, or repayments to family/insiders in the look-back period (verify current law)?
+- [ ] Which debts may be non-dischargeable (tax, support, fraud-based, penalties) and must still be budgeted?
+- [ ] Licences, directorships, and credit-record consequences the client cannot accept?
+- [ ] Creditor side: security documents, priority claimed, payments already received, guarantor position?
+
+### Procedural red flags
+
+- [ ] Proof-of-claim bar date missed, or claim filed without the underlying debt documents (verify current law).
+- [ ] Security unperfected or unregistered, dropping a supposedly secured creditor to unsecured rank.
+- [ ] Schedules omit assets, income, or transfers — discharge and credibility exposure for the debtor.
+- [ ] Insider preference or undervalue transfer inside the look-back window, undocumented and unexplained.
+- [ ] Stay assumed to cover guarantors or excepted debts when it does not (verify scope and exceptions).
+- [ ] Director kept incurring credit while insolvent, with no advice taken and no minutes recording decisions.
+
+### Pre-delivery QA
+
+- [ ] Asset/debt/income schedules reconcile to source documents; valuation basis stated for each asset.
+- [ ] Priority ranking and any distribution or plan payment figures recomputed from the claim amounts.
+- [ ] Bar date, stay scope, and look-back periods all labelled verify current law, none stated from memory.
+- [ ] Petition/claim/plan signed and dated; filing and service on creditors evidenced, not assumed.
+- [ ] Hard-line check: nothing concealed, no insider paid ahead, no eve-of-filing asset conversion advised.

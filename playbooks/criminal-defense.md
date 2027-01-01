@@ -61,3 +61,31 @@ Present, in writing: trial win probability drivers, plea offer terms, sentencing
 - Disclosure failures: late or withheld exculpatory material can exclude evidence or sink credibility.
 - Threshold recount: amount/quantity/injury grade decides the tier — recount from source, not the charge sheet.
 - Lesser-characterization offer: give the court a respectable downgrade on agreed facts.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Exact allegation in the authorities' words — charge sheet or detention papers photographed and held?
+- [ ] Minute-by-minute timeline for the relevant window, and where CCTV/location/receipt records still exist?
+- [ ] What has the client already said, signed, consented to, or handed over, and to whom?
+- [ ] Prior record, pending cases, bail/probation status, and immigration/licence exposure if convicted?
+- [ ] Witnesses who help, who hurt, and any co-defendant conflict requiring separate advice?
+- [ ] Goal ranking confirmed by the client: no conviction, no custody, keep job/licence, speed, cost?
+
+### Procedural red flags
+
+- [ ] Custody, charge, or speedy-trial clocks breached or miscounted by the authorities (verify current law).
+- [ ] Search, seizure, or questioning without lawful authority, counsel, or interpreter where required.
+- [ ] Disclosure late, incomplete, or exculpatory material withheld until it cannot be used.
+- [ ] Threshold figure (amount, quantity, injury grade) taken from the charge sheet, never recounted.
+- [ ] Interrogation record times contradict detention log or recordings; unsigned or uncorrected record.
+- [ ] Plea deadline pressure applied before collateral consequences were checked in writing.
+
+### Pre-delivery QA
+
+- [ ] Each element of the charge matched to evidence actually disclosed; thinnest element identified.
+- [ ] Threshold and sentencing arithmetic recomputed from source documents, custody credit included.
+- [ ] Custody, filing, and appeal deadlines calendared from day one, labelled verify current law.
+- [ ] Applications/letters signed, dated, and served by a provable method; proof kept on file.
+- [ ] Hard-line check: no coached story, no joint defence with conflicted co-defendants, nothing posted publicly.

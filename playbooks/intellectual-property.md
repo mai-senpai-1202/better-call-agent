@@ -89,3 +89,31 @@ Use with the chosen jurisdiction file. Registration systems, infringement tests,
 - Ownership gaps: contractor and founder-held rights quietly sink otherwise strong claims.
 - Fair use / fair dealing: criticism, parody, and transformative use can defeat a takedown.
 - Validity counterattack: prior art and descriptiveness turn the plaintiff's right into the issue.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Which right is actually in play — trademark, copyright, patent, trade secret — and who owns it?
+- [ ] Title chain verified: registration status, assignments, licences, employee/contractor ownership clauses?
+- [ ] Accused act specified: product, URL, dates, channel — and evidence preserved before complaint?
+- [ ] First use, creation, or R&D records held with metadata, unaltered since the dispute arose?
+- [ ] For trade secrets: secrecy measures actually in place (access controls, NDAs, marking, exit process)?
+- [ ] Remedy wanted: cessation, licence, coexistence, damages — and interim relief realistically available?
+
+### Procedural red flags
+
+- [ ] Threat issued on a lapsed, unowned, or already-licensed right; title never checked first.
+- [ ] Opposition, invalidation, or platform complaint window missed (verify current law for each).
+- [ ] Takedown aimed at lawful criticism, parody, descriptive, or nominative use — counter-notice exposure.
+- [ ] Patent claim asserted without an element-by-element chart, or validity/prior art never searched.
+- [ ] Registered mark unused on the registered goods, inviting non-use cancellation (verify current law).
+- [ ] Warning letter overclaims the right or demands payment untethered to a damages theory.
+
+### Pre-delivery QA
+
+- [ ] Registration numbers, status, and ownership checked against the register on the day of sending.
+- [ ] Damages theory (lost profits, infringer's profits, royalty, multiplier basis) recomputed and sourced.
+- [ ] Limitation, opposition, and reply deadlines calendared, labelled verify current law.
+- [ ] Letter/notice signed, dated, sent provably; evidence index and preservation demand enclosed.
+- [ ] Hard-line check: no false takedown, backdated creation records, or hacked forensic evidence.

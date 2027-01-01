@@ -73,3 +73,31 @@ Use with the chosen jurisdiction file. Hearing triggers, filing windows, stay ru
 - Discretion benchmarks: first offense / minor harm tiers in the agency's own table.
 - Limitation for imposing penalties: stale conduct may be time-barred for punishment.
 - Stay & instalment applications: stop the surcharge clock while you fight.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] What document arrived — prior notice or final decision — and how, when, and on whom was it served?
+- [ ] What conduct, licence, and premises does it allege, and is any part factually wrong or already remediated?
+- [ ] Has a hearing been requested in writing, and what separate windows are running (verify current law for each)?
+- [ ] Any prior penalties, warnings, or repeat-conduct history the agency will rely on?
+- [ ] What would closure, licence loss, or seizure do to operations — is a stay or security needed now?
+- [ ] What records exist (inspection notes, photos, logs) and have they been preserved untouched since notice?
+
+### Procedural red flags
+
+- [ ] Prior notice omits facts, legal basis, proposed penalty, or rights/hearing information.
+- [ ] Hearing denied, held by the investigators, or transcript not offered for correction before signing.
+- [ ] Service on the wrong person/address, no proof of service, or clocks computed from issue not service.
+- [ ] Officers acting outside authority, without credentials, or below any required number (verify current law).
+- [ ] Decision rests on facts never put to the respondent, or issued after the handling period expired.
+- [ ] Penalty sits outside the published discretion benchmark for comparable, mitigated, first-time conduct.
+
+### Pre-delivery QA
+
+- [ ] Every cited provision checked against the official text; no invented article numbers or benchmark figures.
+- [ ] Fine amount recomputed against the benchmark range, with mitigation and remediation evidence indexed.
+- [ ] Hearing, reconsideration, and court windows each calendared separately and labelled verify current law.
+- [ ] Stay/security request, signature, date, seal details, and service method with proof all present.
+- [ ] Hard-line check: no record altered, backdated, or destroyed after notice; no admission beyond instructions.

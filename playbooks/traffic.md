@@ -63,3 +63,31 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 - Camera-ticket nomination & service deadlines: defective service kills default liability.
 - Speed margin & measurement tolerance: recount against the threshold that triggers points/ban.
 - Paying = admitting in many systems: check points/record effect before any payment.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Ticket, DUI, or accident — and what document was served, when, and on whom (driver or owner)?
+- [ ] Stop facts noted: officer, location, stated reason, road/weather/lighting, exact words, dashcam saved?
+- [ ] Measurement basis: device type, signage/limit validity, camera identification and nomination position?
+- [ ] DUI timeline: drinking, food, last drink, stop time, test time, medical conditions or medication?
+- [ ] Current points/record and what paying would admit — points, ban, insurance, employment effects?
+- [ ] Accident file: photos, witnesses, police report number, insurer notified within policy deadline?
+
+### Procedural red flags
+
+- [ ] Calibration, maintenance, or operator-certification records expired or never disclosed.
+- [ ] Observation period, mouth-alcohol, or blood/urine option procedure skipped in testing (verify current law).
+- [ ] Camera-ticket nomination or service deadline missed, creating default owner liability.
+- [ ] Notice served late, wrong particulars, or prosecution limitation expired unexamined.
+- [ ] Test refusal made blind, without knowing refusal penalties may exceed failing (verify current law).
+- [ ] Fault admitted at the scene or in an unprepared recorded insurer statement.
+
+### Pre-delivery QA
+
+- [ ] Speed/alcohol figures recounted against the threshold that triggers points or ban, margin checked.
+- [ ] Points and ban arithmetic recomputed from the current record, hardship evidence documented.
+- [ ] Nomination, representation, appeal, and insurance deadlines calendared, labelled verify current law.
+- [ ] Appeal/representation signed, dated, served provably; disclosure requests listed and tracked.
+- [ ] Hard-line check: dashcam preserved unedited, no false driver nomination, no invented excuse.

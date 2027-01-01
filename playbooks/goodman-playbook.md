@@ -223,3 +223,32 @@ Method: read every opponent document twice — once for what it says, once only 
 - No false threats (fake reports, fake lawyers, fake deadlines you don't control).
 - No impersonating a licensed lawyer. Verify law from official sources; label the rest unverified.
 - Loopholes are found in the rulebook. The moment the "angle" requires breaking it, it's not an angle — it's a new charge.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] What is the exact decision, charge, or claim being audited — document held, not a summary of it?
+- [ ] Every clock identified: limitation, appeal, hearing-request, service, evidence, enforcement (verify current law)?
+- [ ] Right parties both sides: title to sue, assignment chain, correct entity, necessary parties missing?
+- [ ] Forum check: jurisdiction, venue, arbitration clause, mandatory administrative or tribunal first step?
+- [ ] Element-by-element fit: which element (intent, causation, loss) is thinnest on these facts?
+- [ ] Quantum recount sources available: principal, interest, thresholds, custody credit, costs exposure?
+- [ ] Collectability/exemptions picture: what can actually be enforced, and what is protected?
+
+### Procedural red flags
+
+- [ ] Service defective — wrong person, address, or method — yet default or deadline consequences assumed valid.
+- [ ] Notice/decision defects: missing warnings, no reasons, unsigned, wrong legal basis, copy-paste errors.
+- [ ] Evidence-chain breaks: unauthenticated documents, calibration gaps, hearsay layers, missing recordings.
+- [ ] Characterization inflated: fraud for breach, criminal for civil, higher tier on an unrecounted threshold.
+- [ ] Disclosure failures or late expert evidence that local rules may exclude or discount (verify current law).
+- [ ] Procedural objection raised late, after merits argued, where order of challenge matters.
+
+### Pre-delivery QA
+
+- [ ] Each loophole stated with its kill-shot: what fact or document would defeat it, checked before use.
+- [ ] All numbers recounted from source documents; totals footed, digits and dates cross-checked.
+- [ ] Every deadline and threshold labelled verify current law with the official source to check named.
+- [ ] Audit output ranked by impact, probability, and cost; unverified items marked unverified, not asserted.
+- [ ] Hard-line check: no fabricated evidence, concealed assets, false threats, or impersonation of counsel.

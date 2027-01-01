@@ -70,3 +70,31 @@ Use with the chosen jurisdiction file. Limitation periods, interest rules, prese
 - Interest & fees stacking: caps, compounding bans, penalty reduction — recount the ledger.
 - Guarantor defences: guarantee period expiry and creditor's own delay release guarantors.
 - Exemptions & instalments: protected income/assets convert lump sums into schedules.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Original agreement/IOU and transfer records held — do lender name and transferor match?
+- [ ] Repayment history reconciled: principal, interest agreed, payments made, balance claimed to the cent?
+- [ ] Repayment date and any part payment or written acknowledgment affecting limitation (verify current law)?
+- [ ] Guarantor or security: scope, expiry of guarantee period, registration of any mortgage/pledge?
+- [ ] Debtor's asset and income picture from lawful sources — is judgment collectable at all?
+- [ ] Expected defences rehearsed: gift, investment, cash repayment, time-barred, duress?
+
+### Procedural red flags
+
+- [ ] Limitation expiring during negotiation with no written acknowledgment and no protective filing.
+- [ ] Interest above the lawful cap, compounding never agreed, or penalty stacked on interest (verify current law).
+- [ ] Demand served unprovably, so interruption of limitation cannot be shown.
+- [ ] Guarantee period already expired, or creditor delay releasing the guarantor unnoticed.
+- [ ] Preservation sought without specific dissipation evidence, urgency, or required security.
+- [ ] Assignment chain broken — debt buyer cannot prove every link or the balance build-up.
+
+### Pre-delivery QA
+
+- [ ] Ledger recomputed from transfer and repayment records; interest recalculated to the lawful maximum.
+- [ ] IOU checked for borrower identity, amount in figures and words, date, and signature consistency.
+- [ ] Limitation start, interruption events, and enforcement windows labelled verify current law.
+- [ ] Demand/claim signed, dated, served provably; proof of service and asset evidence filed.
+- [ ] Hard-line check: no fabricated IOU, forged signature, harassment, shaming, or leaked-data purchases.

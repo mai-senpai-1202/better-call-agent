@@ -76,3 +76,31 @@ Use with the chosen jurisdiction file. Small-claims limits, filing fees, service
 - Counterclaim leverage: a real counterclaim changes settlement math instantly.
 - Costs caps: small-claims cost limits change who can afford to fight.
 - Enforcement reality: exempt income/assets and instalment orders cap collection.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Amount fits the local small-claims cap and limitation period (verify current law for both)?
+- [ ] Defendant's exact legal name and entity type, address for service, and collectability checked?
+- [ ] Pre-action demand sent with a deadline and mediation/settlement offered in writing?
+- [ ] Evidence pack complete: contract, invoices, payment trail, communications exported unedited?
+- [ ] Amount table built line by line, each line tied to a document, interest/costs basis stated?
+- [ ] Counterclaim risk assessed: what could the other side claim back, and for how much?
+
+### Procedural red flags
+
+- [ ] Bad service — stale address, unprovable method — the top cause of vacated default judgments.
+- [ ] Wrong court/venue or trade name sued instead of the owner, wasting the filing fee.
+- [ ] Response deadline missed by the defendant side, or default sought before the period fully ran.
+- [ ] Claim split or inflated beyond the cap to dodge forum limits, inviting strike-out.
+- [ ] Set-aside application delayed after learning of a default judgment (verify current law).
+- [ ] Judgment chased against exempt income/assets while enforcement costs mount.
+
+### Pre-delivery QA
+
+- [ ] Amount table foots exactly; interest and costs claimed only where the local rules allow them.
+- [ ] Parties, venue, and cap checked against current local rules before filing, not assumed.
+- [ ] Filing, service, response, hearing, and judgment-renewal dates calendared and labelled verify current law.
+- [ ] Claim/defence signed, dated, served provably; copies for court and opponent prepared.
+- [ ] Hard-line check: no cropped, altered, or backdated evidence; hearsay not dressed as eyewitness proof.

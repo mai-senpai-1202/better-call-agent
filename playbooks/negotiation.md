@@ -62,3 +62,31 @@ The Saul core skill: every case is a negotiation with a trial-shaped shadow. Pre
 - Cost-shifting offers: where offer rules exist, a reasonable rejected offer moves their costs.
 - Decision-maker mapping: sell the approver the document they need to say yes.
 - Deadline-anchored offers: tie expiry to a real filing/hearing date, and mean it.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] BATNA both sides priced honestly: trial risk, cost, time, publicity, collateral damage if no deal?
+- [ ] Who across the table can actually say yes — approver identified, authority limits known?
+- [ ] Opening, target, and walk-away numbers pre-committed in writing before the session?
+- [ ] Information plan set: what is revealed, what is held, what must be asked and verified?
+- [ ] Real deadlines (court, limitation, offer expiry) separated from manufactured pressure?
+- [ ] Non-money terms valued: confidentiality, non-disparagement, record treatment, payment security?
+
+### Procedural red flags
+
+- [ ] Negotiating with a messenger while the decision-maker never sees a document they can approve.
+- [ ] Concessions given, not traded — each move buys nothing in money, time, or wording.
+- [ ] Offer letter mislabelled for settlement privilege, or costs-consequence rules ignored (verify current law).
+- [ ] Bluff on evidence or competing offers that the other side can check and call.
+- [ ] Verbal deal left unwritten overnight; memory renegotiates what heads of terms would have fixed.
+- [ ] Ultimatum or deadline issued that will not be enforced when it passes.
+
+### Pre-delivery QA
+
+- [ ] Numbers in the offer recomputed from the file; payment structure, security, and default terms explicit.
+- [ ] Privilege/costs label checked against local rules before the letter is sent (verify current law).
+- [ ] Offer expiry tied to a real filing or hearing date and calendared for follow-up.
+- [ ] Heads of terms signed and dated in the room, or confirmation sent same day with proof of sending.
+- [ ] Hard-line check: no invented offers, false threats, or exposure threats amounting to extortion.

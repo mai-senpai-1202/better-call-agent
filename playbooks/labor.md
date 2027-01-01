@@ -72,3 +72,31 @@ Use with the chosen jurisdiction file. Labor law is intensely local: forums, lim
 - Dismissal procedure: skipped warnings/hearings can make a 'fair' dismissal unlawful.
 - Non-compete scope & compensation: overbroad or unpaid restraints often fail.
 - Arbitration-first traps: filing in the wrong forum can burn the limitation period.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Employment status and relationship proof: contract, pay flow, attendance, direction and control?
+- [ ] Which heads are claimed — arrears, dismissal, injury, non-compete, overtime — each pleaded separately?
+- [ ] Dismissal facts: stated reason, procedure followed, anything signed under pressure (resignation, waiver)?
+- [ ] Wage base, pay dates, deductions, overtime hours and approvals — records lawfully in hand?
+- [ ] Work injury: reported through the official channel, medical records from day one, witnesses named?
+- [ ] Non-compete terms: scope, territory, duration, and compensation actually paid during restriction?
+
+### Procedural red flags
+
+- [ ] Arbitration-first or conciliation step skipped, or claim filed in the wrong forum as limitation runs.
+- [ ] Dismissal based on unpublished/unconsulted handbook rules, shifting reasons, or no chance to respond.
+- [ ] Limitation start date assumed rather than verified, including any tolling or pre-filing step.
+- [ ] Settlement with blanket waiver signed without advice, heads unstated, payment date missing.
+- [ ] Overtime claimed beyond provable hours, or recordings made/used without lawful basis (verify current law).
+- [ ] Competing work started while non-compete validity is still unassessed.
+
+### Pre-delivery QA
+
+- [ ] Each head recomputed from wage base and records; formula and multiplier labelled verify current law.
+- [ ] Chronology, evidence index, and limitation explanation consistent across demand and claim.
+- [ ] Forum, filing, hearing, and appeal dates calendared on receipt, none stated from memory.
+- [ ] Demand/claim signed, dated, served provably; proof of service and enclosed documents listed.
+- [ ] Hard-line check: no fabricated attendance, coached witnesses, or threats beyond lawful filing.

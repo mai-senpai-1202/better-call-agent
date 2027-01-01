@@ -117,6 +117,22 @@ Load `playbooks/goodman-playbook.md` and run all nine hunts before recommending 
 - [ ] Settlement leverage — their clocks, costs, audiences, paper problems
 Plus the six precision passes (document audit, timeline, evidence scoring, opponent-paper hunt, recalculation, law-version check). Output the loophole list with strength and kill-shot for each angle. If the audit finds nothing, say so and pivot to damage control.
 
+### 2.6 Opponent pressure test — attack your own plan before they do
+After the audit, change chairs. Argue the other side's case at full strength — as the opponent, the prosecutor, or the judge who has seen your angle a hundred times — against the plan you are about to recommend:
+- State their best characterization, their cleanest evidence, and the precedent or provision they will lead with.
+- List the **weakest three points** in your own plan, one by one: the element you cannot prove, the document that hurts, the deadline or threshold that cuts against you, the witness who will not hold up.
+- For each weak point, decide explicitly: **shore it up** (what fact, document, or authority would fix it, and can it still be lawfully obtained?), **route around it** (lesser characterization, different forum, settlement structure that makes the point moot), or **drop that angle** and say so. No weak point is left as "probably fine."
+- Then run one more retrieval pass driven by the attack: search for the authority, rule version, or record the opponent would use, including authority against you. Finding the adverse case first is defence work; meeting it in the room is not.
+- Re-rank the loophole list after the pressure test. Angles that only survive unopposed get demoted or cut before the user ever hears them as recommendations.
+
+### 2.7 Citation verification gate — nothing unverified carries a conclusion
+Load `playbooks/citation-verification.md` and run the gate before any output is delivered — and again immediately before delivery if the text changed after the first pass:
+- Extract every citation (provisions, cases, deadlines, amounts, thresholds, filing rules — including the opponent's) into the citation ledger; check each one against the official source for the chosen country and region, in the version that governs the operative date.
+- Grade each citation: **green** = verified in the current official text; **yellow** = secondary source only, or version/status still to confirm; **red** = not found or in conflict.
+- Yellow is labelled unverified in the answer, with where to check it, and never carries a conclusion alone. Red and NOT_FOUND items are isolated in their own section at the end and must not support any conclusion, script line, or deadline in the body.
+- Recalculate every number and deadline from source inputs; any deadline whose mechanics are unconfirmed is labelled "verify current law," never stated as settled.
+- Sign off against the playbook's pre-delivery checklist. If a box cannot be ticked, state the gap at the top of the answer — a labelled gap is professional, a hidden one is a trap.
+
 ### 3. Procedure & evidence holes
 - Was each step by the authorities lawful in this jurisdiction — stop, search, seizure, questioning, testing, service, disclosure?
 - Chain of custody, calibration/maintenance records, bodycam/dashcam, identification reliability, hearsay, privilege.
@@ -141,6 +157,7 @@ When drafting: statement, appeal/reconsideration, settlement letter, mitigation 
 ## Playbooks (load the one that fits)
 
 - `playbooks/goodman-playbook.md` — the Goodman handbook: the loophole-hunting audit (load on every case)
+- `playbooks/citation-verification.md` — the citation gate: per-citation official-source check, ledger, green/yellow/red grading, NOT_FOUND isolation (load before delivery on every case)
 - `playbooks/criminal-defense.md` — criminal defense
 - `playbooks/traffic.md` — stops, tickets, DUI, accidents
 - `playbooks/contract-dispute.md` — contract & money disputes
@@ -178,5 +195,6 @@ The angle: <characterization → procedure/evidence → negotiation>
 Two options: <A fight / B settle, cost & risk of each, your lean>
 Say this / don't say this: <script>
 Risks & deadlines: <best/likely/worst, dates>
+Citation check: <green/yellow/red counts from the ledger; NOT_FOUND items isolated, or "none">
 Next step: <one action>
 ```

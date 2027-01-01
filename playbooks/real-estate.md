@@ -74,3 +74,31 @@ Use with the chosen jurisdiction file. Registration rules, cooling-off rights, d
 - Disclosure gaps: agent statements and seller silence can unwind a completed sale in some systems.
 - Notice-and-cure traps: termination without required notice is itself a breach.
 - Easement by long use: prescriptive claims turn on qualifying periods and interruption (verify).
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Contract, deposit receipts, and money trail reconciled: price, deposit, payments to the cent?
+- [ ] Title/register position: registered owner, mortgages, liens, easements, tenancies, planning issues?
+- [ ] Dispute class: failed completion, deposit forfeiture, title defect, boundary, construction, foreclosure?
+- [ ] Off-plan position: escrow protection, specification changes, delay, long-stop/exit clause (verify current law)?
+- [ ] Defects documented with dated photos and expert input; warranty and defect-liability periods known?
+- [ ] Mortgage arrears breakdown and every default notice received, with service dates?
+
+### Procedural red flags
+
+- [ ] Termination or forfeiture without required notice-and-cure — itself a breach of the contract.
+- [ ] Cooling-off or completion deadline missed while negotiating informally (verify current law).
+- [ ] Unregistered interest left unprotected by caveat/notice, losing priority to a later registration.
+- [ ] Deposit kept by a seller who cannot convey title, or forfeiture above lawful limits unchallenged.
+- [ ] Foreclosure notices defective or arrears miscalculated, yet sale timetable accepted as valid.
+- [ ] Boundary claimed from fence lines or long use without survey or qualifying-period check.
+
+### Pre-delivery QA
+
+- [ ] Price, deposit, delay damages, and arrears figures recomputed from contract and statements.
+- [ ] Register entries and title objections checked against a current search, not the agent's summary.
+- [ ] Completion, cure, cooling-off, and foreclosure dates calendared, labelled verify current law.
+- [ ] Demands/notices signed, dated, served provably; registration or caveat filing receipt kept.
+- [ ] Hard-line check: no backdated contracts, fabricated deposits, or sham transfers.

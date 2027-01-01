@@ -74,3 +74,31 @@ Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing
 - Prepaid-card regulation: filing/custody breaches give regulator leverage over the merchant.
 - Evidence of the pitch: ads, livestream claims, chat promises — preserve before they edit.
 - Minimum awards & small-claims cost rules: tiny claims can still be worth filing.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] What exactly was promised, in what words, where (listing, livestream, chat), and what arrived instead?
+- [ ] Seller's legal identity: contract party, invoice issuer, payment recipient — are they the same entity?
+- [ ] Personal/household purchase or bulk/repeat buying that could defeat punitive eligibility (verify current law)?
+- [ ] For food/product safety: item, packaging, batch, expiry retained, and any medical records of harm?
+- [ ] Prepaid balance: amount paid, balance left, contracting entity, and whether premises have closed?
+- [ ] What has the seller/platform already offered, refused, or let expire in its dispute window?
+
+### Procedural red flags
+
+- [ ] Multiplier demanded with no fraud or safety basis — mere defect, delay, or poor quality pleaded as fraud.
+- [ ] Minor labelling flaw that neither affects safety nor misleads, treated as a safety violation (verify carve-out).
+- [ ] Platform dispute window or limitation period running while only the seller is being chased.
+- [ ] Test report on the wrong batch/sample, or no chain of custody from purchase to accredited lab.
+- [ ] Claim aimed at the brand/franchise name while the contracting entity and money sit elsewhere.
+- [ ] Arbitration clause, consumer-status defence, or prompt-correction defence left unexamined.
+
+### Pre-delivery QA
+
+- [ ] Representation quoted exactly from the captured listing/chat, with URL and capture date preserved.
+- [ ] Refund, multiplier base (price actually paid after discounts/refunds), and losses recomputed line by line.
+- [ ] Platform, regulator, and court deadlines each calendared and labelled verify current law.
+- [ ] Demand/complaint signed, dated, and sent by a provable method; ticket or reference number kept.
+- [ ] Hard-line check: genuine purchase only — no planted goods, switched items, fabricated tests, or threats.

@@ -56,3 +56,31 @@ Use with the chosen jurisdiction file. Civil law rewards the party with the bett
 - Limitation & acknowledgment: partial payment or written admission may restart — or its absence may kill — the claim.
 - Penalty reduction: liquidated damages grossly above actual loss get cut in many systems.
 - Set-off & counterclaim: their own breach, priced, often settles the case.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Signed contract, amendments, standard terms, and annexes — which version governs, and is any annex missing?
+- [ ] Performance map: who promised what, who delivered what, and when were defects first complained of?
+- [ ] Money map: paid, owing, withheld, invoiced — and any set-off or counterclaim candidates?
+- [ ] Deciding clauses: forum/arbitration, liability cap, penalty, termination, notice, entire-agreement?
+- [ ] Is the counterparty solvent and asset-holding, or would judgment be uncollectable?
+- [ ] Any oral side-deal, part payment, or written acknowledgment affecting limitation (verify current law)?
+
+### Procedural red flags
+
+- [ ] Harsh clause (arbitration, penalty, jurisdiction) never validly incorporated or brought to attention.
+- [ ] Cure/termination notice sent to the wrong address, in the wrong form, or before the cure window ran.
+- [ ] Limitation computed from the wrong accrual date, or interruption events assumed without documents.
+- [ ] Settlement letter mislabelled for privilege, turning a protected offer into an open admission.
+- [ ] Penalty/liquidated damages grossly above actual loss, unchallenged on enforceability or reduction.
+- [ ] Claim filed in court despite a binding arbitration or mandatory mediation step (verify current law).
+
+### Pre-delivery QA
+
+- [ ] Every clause cited checked against the signed version actually held, annexes included.
+- [ ] Loss, interest, and set-off figures recomputed from invoices and payment records, currency stated.
+- [ ] Limitation and any contractual notice/cure deadlines calendared, labelled verify current law.
+- [ ] Letter/claim signed, dated, and served by a provable method; proof of service filed.
+- [ ] Hard-line check: no threat that will not be executed, no admission in open correspondence.

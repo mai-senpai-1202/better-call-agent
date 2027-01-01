@@ -67,3 +67,31 @@ Use with the chosen jurisdiction file. Landlord–tenant law is intensely local:
 - Habitability & repair duties: documented defects support rent reduction and defence.
 - Retaliation rules: eviction after complaints may be barred or presumed retaliatory.
 - No self-help: lockouts and utility shutoffs create counter-liability for landlords.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Which side, and what is the goal: possession, arrears, deposit, repairs, or a negotiated exit?
+- [ ] Signed lease held: parties, property, term, rent, deposit, prohibited clauses, registration duties?
+- [ ] Payment ledger reconciled: rent due, paid, fees charged, deposit applied — any double-counting?
+- [ ] Move-in/move-out condition evidence with dated photos; deductions itemized with invoices?
+- [ ] Repair history: defects reported when, in writing, affecting heat/water/safety, response received?
+- [ ] Any protected status, retaliation timing, rent control, or just-cause limit in this locality?
+
+### Procedural red flags
+
+- [ ] Eviction notice wrong form, short period, wrong amount, or bad service — case dismissed, clock restarts.
+- [ ] Filing made before the notice period expired, or ground relied on does not exist locally.
+- [ ] Deposit return/protection deadline missed, with penalty exposure (verify current law).
+- [ ] Self-help used or threatened: lock change, utility shutoff, belongings removed — counter-liability.
+- [ ] Rent withheld or repair-and-deduct done informally, outside the strict local procedure.
+- [ ] Claimant not the owner/landlord of record, agent without authority, or wrong tenant named.
+
+### Pre-delivery QA
+
+- [ ] Ledger and deposit arithmetic recomputed; wear separated from damage, invoices matched to items.
+- [ ] Notice form, period, and service method checked against current local rules before filing.
+- [ ] Deposit, notice, hearing, and stay/appeal dates calendared, labelled verify current law.
+- [ ] Notices and filings signed, dated, served provably; proof of service in the hearing pack.
+- [ ] Hard-line check: court process only — no lockouts, shutoffs, harassment, or employer/family shaming.

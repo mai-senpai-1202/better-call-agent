@@ -92,3 +92,31 @@ Use with the chosen jurisdiction file. Immigration is the most jurisdiction-boun
 - Voluntary departure: shorter bans and preserved credibility vs enforced removal.
 - Human-rights / children's best interests: the fallback when the rules themselves are not met.
 - Reapplication vs appeal: fixing the documented gap often beats winning the argument.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Where is the person now and what status, if any, do they currently hold — expiry date known?
+- [ ] Exact decision received in writing: refusal, removal order, revocation — and its stated ground?
+- [ ] Full immigration history disclosed: prior refusals, overstays, bans, inconsistencies between applications?
+- [ ] Which route is truly in play: appeal, administrative review, reapplication, protection, family, work?
+- [ ] Sponsor/employer position: licensed, genuine vacancy, salary and hours against current thresholds?
+- [ ] Children, partner, medical, or protection facts that could bar removal or ground a human-rights claim?
+
+### Procedural red flags
+
+- [ ] Appeal/review window (often short and jurisdictional) miscounted from issue instead of service.
+- [ ] Wrong remedy filed — review where only reapplication lies, or vice versa — burning the window.
+- [ ] Removal directions set while an in-country suspensive appeal or protection claim is pending.
+- [ ] Decision ignores submitted evidence, applies the wrong threshold, or miscalculates funds/dates.
+- [ ] Misrepresentation finding left unchallenged while a new application contradicts the old one.
+- [ ] Detention continued without required reviews, or bail refused without reasons (verify current law).
+
+### Pre-delivery QA
+
+- [ ] Refusal ground quoted exactly; each ground matched to evidence submitted or now supplied.
+- [ ] Funds, salary, residence, and absence calculations recomputed against thresholds labelled verify current law.
+- [ ] Appeal, voluntary-departure, ban, and status-expiry dates calendared separately from service date.
+- [ ] Grounds/representations signed, dated, filed in time, with filing receipt and service proof kept.
+- [ ] Hard-line check: no fabricated letters, statements, or relationship evidence; no advice to abscond.

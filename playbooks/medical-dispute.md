@@ -69,3 +69,31 @@ Use with the chosen jurisdiction file. Medical liability rules, appraisal system
 - Appraisal credentials & scope: expired licence or out-of-specialty appraiser guts the opinion.
 - Causation apportionment: underlying disease vs treatment contribution — percentages are money.
 - Limitation discovery rules: when the patient knew or should have known starts the clock.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] Patient or provider side — and has the full record been copied and sealed/preserved already?
+- [ ] Chronology from record, bills, and messages: what happened, when, and where are the gaps?
+- [ ] Informed consent trail: specific risks, alternatives, capacity, interpreter, who actually consented?
+- [ ] Independent expert screen obtained: standard of care, deviation, and causal link to the harm?
+- [ ] Losses itemized by head with receipts: treatment, earnings, care, disability, distress (verify caps)?
+- [ ] Forum preference and constraints: mediation, regulator complaint, appraisal, litigation — cost and speed?
+
+### Procedural red flags
+
+- [ ] Record altered, late entries unexplained, pages missing, or copy-paste notes across dates.
+- [ ] Appraisal framed with vague questions, incomplete materials, or out-of-specialty/expired-licence appraiser.
+- [ ] Consent form generic — the materialized risk never specifically explained or documented.
+- [ ] Limitation computed from treatment date instead of discovery of harm (verify current law).
+- [ ] Causation asserted without expert support, ignoring pre-existing condition or unavoidable complication.
+- [ ] Quantum padded: duplicate bills, unrelated treatment, unproven earnings, no mitigation.
+
+### Pre-delivery QA
+
+- [ ] Chronology checked page-by-page against the sealed record; inconsistencies flagged, not smoothed over.
+- [ ] Quantum table recomputed, each head receipted and causally linked, caps labelled verify current law.
+- [ ] Appraisal, mediation, and filing deadlines calendared from the correct start date.
+- [ ] Claim/response signed, dated, served provably; materials submitted to appraisal listed in full.
+- [ ] Hard-line check: no record fabricated, altered, or withheld; no coached clinical statements.

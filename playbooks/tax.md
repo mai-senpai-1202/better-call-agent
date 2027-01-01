@@ -96,3 +96,31 @@ Use with the chosen jurisdiction file. Tax procedure is statutory and unforgivin
 - Penalty benchmarks: first-time, minor, voluntarily disclosed errors often price at zero.
 - Computation audit: credits, prepayments, and loss carryforwards the assessment forgot.
 - Treaty / credit procedure: protective claims preserve relief the merits already earned.
+
+## Checklist
+
+### Intake questionnaire
+
+- [ ] What document arrived — audit notice, information request, proposed adjustment, assessment, penalty, collection?
+- [ ] Service date and method recorded; tax types, periods, and legal basis of the audit confirmed?
+- [ ] Books, invoices, contracts, bank and payroll records frozen and reconciled to filings?
+- [ ] Characterisation in dispute: income category, residence/source, related-party pricing, incentive status?
+- [ ] Payment position: tax/late fee paid, secured, or unpaid — and does prepayment gate reconsideration?
+- [ ] Voluntary disclosure, reasonable-cause, or reliance-on-advice facts available for penalty mitigation?
+
+### Procedural red flags
+
+- [ ] Reconsideration-first step skipped, or court filed first, forfeiting the claim (verify current law).
+- [ ] Objection filed without required prepayment or security, treated as never filed.
+- [ ] Assessment issued after the limitation period, or extension claimed without fraud/non-filing basis.
+- [ ] Audit scope exceeded: periods or tax types beyond authorisation, unobjected to in writing.
+- [ ] Late fee computed on the wrong base or period, or kept accruing while a stay was never sought.
+- [ ] Penalty imposed without required prior notice/hearing, or mitigation benchmarks never invoked.
+
+### Pre-delivery QA
+
+- [ ] Computation schedules recomputed: rate, credits, prepaid tax, loss carryforwards, late-fee base.
+- [ ] Grounds ordered limitation, procedure, facts, characterisation, computation, penalty — each evidenced.
+- [ ] Objection, payment, court, and instalment deadlines calendared separately, labelled verify current law.
+- [ ] Application signed, dated, filed provably with prepayment/security proof and stay request enclosed.
+- [ ] Hard-line check: no books repaired, backdated, or destroyed after notice; one authorised voice only.
