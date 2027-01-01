@@ -22,6 +22,13 @@ The core skill: every case is a negotiation with a trial-shaped shadow. Prepare 
 6. **Bracket and close:** "We're at X, you're at Y. Split with [structure] and we sign today" — with authority confirmed.
 7. **Write it down in the room:** heads of terms signed before people leave; memory renegotiates overnight.
 
+## Legality review — leverage vs extortion (run before any pressure line)
+Pressure is lawful only when it is the truthful exercise of a right genuinely held, for its proper purpose. Before using any item below, verify the local extortion/coercion line; when in doubt, separate the reporting decision from the money talk entirely.
+- **Generally lawful:** stating a genuine intention to file a claim/complaint you have the right and authority to file; truthful regulator/platform/insurer complaints made on their merits; cost-consequence offers under local rules; confidentiality/non-disparagement terms that are themselves lawful and do not conceal ongoing crime or bar legally required disclosure.
+- **High-risk / prohibited without local advice:** conditioning a report, complaint, exposure, or silence about alleged wrongdoing on payment or settlement; threatening to publish personal data or private material; inventing a filing plan, deadline, competing offer, or authority; trading withdrawal of a criminal complaint for money; demanding more than any colourable entitlement as the price of not reporting. In many systems these are extortion/coercion even if the underlying allegation is true.
+- **Test each line:** Is it true? Do we hold the right? Would we do it anyway on its merits, unpaid? Is the amount demanded the lawful entitlement, or a premium for silence? Any "no" stops the line.
+- Record the review in the file: leverage used, basis verified, lines rejected and why.
+
 ## Criminal negotiation specifics
 
 - Charge, facts basis, sentence indication, ancillary orders (costs, compensation, bans, forfeiture) are separate dials — turn each.
@@ -97,4 +104,5 @@ Before delivering anything from this playbook, run `citation-verification.md`: l
 - [ ] Privilege/costs label checked against local rules before the letter is sent (verify current law).
 - [ ] Offer expiry tied to a real filing or hearing date and calendared for follow-up.
 - [ ] Heads of terms signed and dated in the room, or confirmation sent same day with proof of sending.
+- [ ] Legality review done: every pressure line true, right genuinely held, no report/exposure/silence conditioned on payment, no personal-data threat.
 - [ ] Hard-line check: no invented offers, false threats, or exposure threats amounting to extortion.

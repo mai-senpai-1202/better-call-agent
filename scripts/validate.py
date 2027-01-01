@@ -211,6 +211,28 @@ def main(argv: list[str]) -> int:
             rep.check(section in text,
                       f"playbooks/{slug}.md missing section: {section}")
 
+    # 7e. Round-2 review fixes must not regress.
+    for needle, label in [
+        ("Review tiers", "three-tier review"),
+        ("Jurisdiction priority", "jurisdiction priority"),
+        ("Reverse analysis", "reverse analysis"),
+        ("MAXIMIZE", "MAXIMIZE audit"),
+        ("Impossible Case Challenge", "impossible-case challenge"),
+        ("layered output", "layered output"),
+        ("Fact-source table", "document fact-source table"),
+    ]:
+        rep.check(needle in skill, f"SKILL.md missing {label}: {needle}")
+    jp = texts.get(root / "jurisdictions" / "jp.md", "")
+    rep.check("Counsel access vs counsel presence" in jp,
+              "jp.md does not distinguish counsel access from presence")
+    cn = texts.get(root / "jurisdictions" / "cn.md", "")
+    for needle in ["Repeat confessions", "Witness testimony / victim statements",
+                   "Physical / documentary evidence"]:
+        rep.check(needle in cn, f"cn.md exclusion classification missing: {needle}")
+    neg = texts.get(root / "playbooks" / "negotiation.md", "")
+    rep.check("Legality review" in neg,
+              "negotiation.md has no leverage legality review")
+
     # 8. Banned leftovers and privacy/secret shapes in published text.
     scan = dict(texts)
     for py in [root / "install.py"]:

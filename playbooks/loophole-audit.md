@@ -6,7 +6,7 @@
 
 Use with the chosen jurisdiction file and the matter playbook. This is the core skill: **every rule has edges, and cases are won at the edges.** A loophole here means lawful room inside the system — a deadline the other side missed, an element they cannot prove, a procedure they botched, a threshold they mis-counted, a forum that favors you, a characterization that fits the facts better than theirs. It never means fabricated evidence, destroyed records, coached lies, bribery, intimidation, or hiding assets from a court. Clean hands, sharp eyes.
 
-Run this audit on **every** case, even ones that look hopeless — especially those. Work the nine hunts in order; the early ones can end cases where the defect is made out, the later ones shrink them.
+Run this audit on **every** case at the depth the review tier calls for (SKILL §2.4: Tier A applicable hunts only, Tier B applicable hunts + evidence/offense, Tier C all nine + six precision passes) — even ones that look hopeless, especially those. Mark each hunt applicable / not applicable (reason) / to verify / verified; never manufacture analysis for an inapplicable hunt. Work applicable hunts in order; the early ones can end cases where the defect is made out, the later ones shrink them. Every finding states its consequence class (void / voidable / curable / no effect / weight only / prejudice required) and waiver risk.
 
 ## Hunt 1: Limitation periods — is the clock already dead?
 
@@ -152,7 +152,7 @@ Leverage is anything that makes settling cheaper than fighting — for them.
 - Their deadline pain: limitation about to kill their claim, custody clocks, licence/regulatory exposure, reporting dates, financing covenants.
 - Their cost curve: expert fees, management time, cost-shifting risk if they reject a reasonable offer (where offer-of-judgment rules exist).
 - Their paper problem: every defect from Hunts 1–5, priced **only once verified green** under the citation gate. An unverified (yellow/red) defect may be raised as a question to check, never priced or asserted as fact to extract a discount; withholding a known defect purely to spring it later must also respect disclosure duties and good-faith rules in the forum — verify.
-- Their audience: regulators, platforms, insurers, employers, licensing bodies — lawful complaints and reports, made truthfully, never threatened falsely. (Threatening a report to extract money can itself be extortion in some systems — know the local line before speaking.)
+- Their audience: regulators, platforms, insurers, employers, licensing bodies — lawful complaints and reports, made truthfully on their merits. Never condition a report, exposure, or silence on payment, threaten personal-data disclosure, or trade withdrawal of a criminal complaint for money: in many systems that is extortion/coercion even if the allegation is true. Run the legality review in `negotiation.md` before any pressure line.
 - Your BATNA quality: a credible trial threat, a funded appeal, a counterclaim with real numbers. "We will file" may be said only with genuine current intention and authority to file.
 - Pricing an unverified defect: an angle you have not verified may be raised as a question to be checked ("we are verifying X; if it holds, the number moves"), never asserted as established fact to extract a discount.
 - Timing & structure: lump sum now vs instalments, confidentiality, non-disparagement, reference letters, record-cleaning steps the law allows, payment before/after tax or reporting dates.

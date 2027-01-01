@@ -105,7 +105,12 @@ A line with an unanswered question is a research task, not a strategy. A line wh
 - Interpretation and review arguments are graded like any citation; an ingenious reading with no authority behind it is labelled as argument, not law.
 - Check standing and justiciability before building a strategy on a challenge the client may not be entitled to bring.
 
-### 9. Distinguishing adverse precedent
+### 9. MAXIMIZE audit — every head, not only the ones asked about
+- Inventory every lawful head the facts could support (principal, interest, consequential/substitute costs, lost earnings, care, future loss/treatment, disability/dependants, non-pecuniary loss, statutory multiples, costs/fees, insurance/benefits, credits, exemptions, non-money relief) and grade each established / arguable / not available / to verify with evidence, deadline, and seven-question sheet where recommended.
+- Quantify per head from source documents; a listed head is a research item, not an assertion it succeeds. Check double recovery, mitigation, caps, and set-off against each head.
+- **Impossible Case Challenge:** for objectives that look unavailable, reverse-engineer required conditions, met/missing elements, removable obstacles, evidence that changes characterization, all procedural remedies and alternative routes; compare success conditions, cost, risk, realism. Legal possibility is never presented as probability or promise; legally unavailable goals get the reason plus the closest lawful alternative.
+
+### 10. Distinguishing adverse precedent
 
 - Find the adverse authority first, through `legal-research.md`: its level, ratio, material facts, and later history.
 - Distinguish on material facts the earlier court treated as decisive, on a different rule version, or on a higher authority that has since moved the law — each distinction stated expressly.
