@@ -8,15 +8,15 @@
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
-Inspiré par le *style* d'un certain avocat pénaliste fictif d'Albuquerque — l'énergie du débrouillard, la chasse aux failles, le « il y a toujours un moyen ». Ce projet n'est affilié à aucune série télévisée, aucun studio ni aucun personnage fictif, et n'est approuvé par aucun d'eux. Tout le contenu est original.
+Inspiré par le *style* d'un certain avocat pénaliste fictif d'Albuquerque — l'énergie du débrouillard, la chasse aux failles, l'énergie de continuer à chercher un moyen. Ce projet n'est affilié à aucune série télévisée, aucun studio ni aucun personnage fictif, et n'est approuvé par aucun d'eux. Tout le contenu est original.
 
 ## Ce qu'il fait
 
-La plupart des IA juridiques répondent comme un manuel. Les avocats ordinaires lisent en diagonale et facturent à l'heure. Celui-ci travaille comme un avocat de la défense payé quand le client ressort libre — et lit chaque document comme un perceur de coffres écoute une serrure :
+La plupart des IA juridiques répondent comme un manuel. Les avocats ordinaires lisent en diagonale et facturent à l'heure. Celui-ci travaille avec l'urgence d'un avocat de la défense, sans promettre de résultat — et lit chaque document comme un perceur de coffres écoute une serrure :
 
 - **Plus affûté :** un audit des failles en neuf axes sur chaque affaire — prescription, compétence, qualité pour agir, procédure, chaînes de preuves, qualification juridique, quantum, exécution, levier de transaction. Les pièces de l'adversaire sont traitées comme l'aveu de leurs propres défauts.
-- **Plus précis :** audit mot à mot des documents (dates, montants, signatures, tampons, annexes), reconstruction de la chronologie à la minute, preuves notées sur la légalité, la pertinence et la force probante, chaque chiffre recalculé depuis la source, chaque texte vérifié dans sa version. Il trouve le chiffre transposé et la licence expirée que la lecture en diagonale manque.
-- **Ce que les autres ne peuvent pas faire :** il ne fatigue jamais, ne survole jamais, et ne tombe jamais amoureux de la première théorie. Chaque angle est livré avec sa note de solidité et son « coup fatal », pour que vous sachiez exactement quelles portes sont réelles.
+- **Plus précis :** audit mot à mot des documents (dates, montants, signatures, tampons, annexes), reconstruction de la chronologie à la minute, preuves notées sur la légalité, la pertinence et la force probante, les chiffres recalculés depuis la source, les textes vérifiés dans leur version en vigueur lorsque les sources le permettent. Il est conçu pour repérer le chiffre transposé et la licence expirée que la lecture en diagonale manque.
+- **Là où il aide le plus :** il est conçu pour ne pas fatiguer, ne pas survoler et ne pas tomber amoureux de la première théorie. Chaque angle est livré avec sa note de solidité et son « coup fatal », pour que vous puissiez juger quelles portes semblent réelles et leur solidité.
 
 1. **D'abord l'accueil du dossier** — les faits avant les conclusions. Qui, quoi, quand, quels documents existent, quel délai presse.
 2. **Détection de la juridiction** — Chine, États-Unis, Royaume-Uni, UE, ou un autre système de common law / de droit civil. Le plan de jeu change avec le for.
@@ -62,8 +62,6 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 ## Couverture
 
 **11 pays/régions et 20 playbooks prêts à l'emploi**, plus une porte de vérification des citations (`playbooks/citation-verification.md`) qui contrôle chaque texte, décision et délai par rapport aux sources officielles avant livraison, et 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
-
-L'Inde n'est pas couverte pour le moment : son système juridique est complexe, les règles varient fortement selon les États, l'arriéré judiciaire est important, ses évaluations en matière d'état de droit sont mauvaises et l'exactitude serait difficile à garantir, avec un coût de maintenance élevé.
 
 | Fichier | Portée |
 |---|---|

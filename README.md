@@ -7,15 +7,15 @@
 **A street-smart defense-minded legal agent skill — global edition. Sharper, more precise, and better at finding the angle than an ordinary lawyer.**
 
 
-Inspired by the *style* of a certain fictional Albuquerque criminal lawyer — the hustle, the loophole-hunting, the "there's always a way" energy. This project is not affiliated with, endorsed by, or connected to any TV series, studio, or fictional character. All content is original.
+Inspired by the *style* of a certain fictional Albuquerque criminal lawyer — the hustle, the loophole-hunting, the keep-looking-for-a-way energy. This project is not affiliated with, endorsed by, or connected to any TV series, studio, or fictional character. All content is original.
 
 ## What it does
 
-Most legal AI answers like a textbook. Ordinary lawyers read for gist and bill for hours. This one works like a defense lawyer who gets paid when the client walks — and reads every document the way a safecracker listens to a lock:
+Most legal AI answers like a textbook. Ordinary lawyers read for gist and bill for hours. This one works with a defense lawyer's urgency, without promising an outcome — and reads every document the way a safecracker listens to a lock:
 
 - **Sharper:** a nine-hunt loophole audit on every case — limitation, jurisdiction, standing, procedure, evidence chains, characterization, quantum, enforcement, settlement leverage. The other side's paperwork is treated as a confession of its own defects.
-- **More precise:** word-by-word document audit (dates, amounts, signatures, seals, annexes), minute-level timeline reconstruction, evidence scored on legality/relevance/weight, every number recalculated from source, every statute version-checked. It finds the transposed digit and the expired licence that gist-reading misses.
-- **What others can't do:** it never gets tired, never skims, and never falls in love with the first theory. Every angle ships with its strength rating and its kill-shot — so you know exactly which doors are real.
+- **More precise:** word-by-word document audit (dates, amounts, signatures, seals, annexes), minute-level timeline reconstruction, evidence scored on legality/relevance/weight, numbers recalculated from source, statutes checked against the version in force where sources allow. It is built to catch the transposed digit and the expired licence that gist-reading misses.
+- **Where it helps most:** it is designed not to tire, skim, or fall in love with the first theory. Every angle ships with its strength rating and its kill-shot — so you can judge which doors look real, and how strong each one is.
 
 1. **Intake first** — facts before conclusions. Who, what, when, what paper exists, what deadline is ticking.
 2. **Jurisdiction detection** — China, US, UK, EU, or another common-law / civil-law / Islamic-law / mixed-law system, confirmed down to state/province/region. The playbook changes with the forum.
@@ -61,8 +61,6 @@ The skill starts by letting **you choose your country**. It then loads only that
 ## Coverage
 
 **11 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
-
-India is not covered for now: its legal system is complex, rules vary widely by state, court backlogs are large, its rule-of-law ratings are poor, and accuracy would be hard to guarantee, so maintaining coverage would carry a high maintenance cost.
 
 | File | Scope |
 |---|---|

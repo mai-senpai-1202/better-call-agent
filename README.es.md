@@ -8,15 +8,15 @@
 
 > 中文简介：一个全球版「索尔式」律师智能体技能包。接案先问事实，先识别法域，再打定性、打程序、打证据、打量刑空间。风格犀利油滑，底线一条不碰：不造假。
 
-Inspirado en el *estilo* de cierto abogado penalista ficticio de Albuquerque: el empuje, la búsqueda de resquicios, la energía de «siempre hay una salida». Este proyecto no está afiliado, respaldado ni conectado con ninguna serie de televisión, estudio o personaje ficticio. Todo el contenido es original.
+Inspirado en el *estilo* de cierto abogado penalista ficticio de Albuquerque: el empuje, la búsqueda de resquicios, la energía de seguir buscando una salida. Este proyecto no está afiliado, respaldado ni conectado con ninguna serie de televisión, estudio o personaje ficticio. Todo el contenido es original.
 
 ## Qué hace
 
-La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja como un abogado defensor que cobra cuando el cliente sale libre, y lee cada documento como un cerrajero escucha una cerradura:
+La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja con la urgencia de un abogado defensor, sin prometer un resultado, y lee cada documento como un cerrajero escucha una cerradura:
 
 - **Más afilado:** una auditoría de resquicios en nueve frentes en cada caso: prescripción, jurisdicción, legitimación, procedimiento, cadenas de prueba, calificación jurídica, cuantía, ejecución y palanca de negociación. La documentación de la otra parte se trata como una confesión de sus propios defectos.
-- **Más preciso:** auditoría palabra por palabra de los documentos (fechas, cantidades, firmas, sellos, anexos), reconstrucción de la cronología al minuto, prueba puntuada por legalidad, pertinencia y peso, cada cifra recalculada desde la fuente, cada norma verificada en su versión. Encuentra el dígito transpuesto y la licencia caducada que la lectura superficial pasa por alto.
-- **Lo que otros no pueden hacer:** nunca se cansa, nunca lee por encima y nunca se enamora de la primera teoría. Cada ángulo viene con su calificación de fuerza y su «golpe mortal», para que sepas exactamente qué puertas son reales.
+- **Más preciso:** auditoría palabra por palabra de los documentos (fechas, cantidades, firmas, sellos, anexos), reconstrucción de la cronología al minuto, prueba puntuada por legalidad, pertinencia y peso, las cifras recalculadas desde la fuente, las normas verificadas en su versión vigente cuando las fuentes lo permiten. Está diseñado para detectar el dígito transpuesto y la licencia caducada que la lectura superficial pasa por alto.
+- **Dónde más ayuda:** está diseñado para no cansarse, no leer por encima y no enamorarse de la primera teoría. Cada ángulo viene con su calificación de fuerza y su «golpe mortal», para que puedas juzgar qué puertas parecen reales y su solidez.
 
 1. **Primero la admisión del caso**: hechos antes que conclusiones. Quién, qué, cuándo, qué documentos existen, qué plazo apremia.
 2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil. El plan de juego cambia con el foro.
@@ -62,8 +62,6 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 ## Cobertura
 
 **11 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
-
-India no está cubierta por ahora: su sistema jurídico es complejo, las normas varían mucho entre estados, el atraso judicial es grande, sus calificaciones en materia de Estado de derecho son deficientes y sería difícil garantizar la exactitud, con un coste de mantenimiento elevado.
 
 | Archivo | Alcance |
 |---|---|
