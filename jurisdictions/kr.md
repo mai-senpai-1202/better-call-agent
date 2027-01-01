@@ -127,3 +127,11 @@ Deadlines run from 송달 (service) or 선고 (pronouncement) as the code provid
 - Silence and counsel before statement; 조서 accuracy is fought at signing, not at trial — correct the record on the spot.
 - Civil: documentary proof and 감정 (expert appraisal) dominate; 내용증명 proves dispatch and content, not truth.
 - PIPA: accountability documentation (lawful basis, timeline, remediation) is both defence and mitigation before the PIPC.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: a Miranda-style notice exists.** On arrest, police must inform the person of the charges, the right to remain silent (진술거부권), and the right to counsel; statements taken without the required notice face exclusion fights. Invoke both rights expressly and early.
+- **Street questioning (불심검문):** police may stop and question a person reasonably suspected of a crime and ask for ID/belongings inspection; compulsion beyond the statutory scope is contested. Ask whether you may leave and record the answer.
+- **ID:** residents carry registration; foreigners must carry their registration card and present it on demand — verify current law.
+- **Search:** searches generally require a warrant (영장), with exceptions such as search incident to arrest; ask to see the warrant and its scope, state objections for the record, do not physically resist.
+- **Script:** "진술거부권을 행사하겠습니다. 변호사를 선임하겠습니다." ("I exercise my right to remain silent. I will appoint a lawyer.") Plus: "Am I free to leave? Please show the warrant."

@@ -125,3 +125,10 @@ Deadlines run from the FIR, remand order, judgment, dishonour memo, notice servi
 - Burden and presumptions: NI Act presumptions favour the holder — the defence must rebut on preponderance with documents, not bare denial.
 - FIR delay, interested witnesses, and recovery procedure are standard credibility attacks; anticipatory-bail and quashing petitions live or die on annexed documents.
 - Blank signed cheques/papers are a recurring trap: never sign blank; fill, copy, and record purpose in writing.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: constitutional protection, no Miranda formula.** Article 20(3) of the Constitution protects an accused from being compelled to be a witness against themselves, and the right to consult and be defended by counsel is constitutional (Art. 22). Arrest safeguards (grounds communicated, production before a magistrate within the constitutional window — verify current law) and BNSS procedure apply; there is no single warning script whose omission automatically excludes statements.
+- **Stop / ID:** police powers to stop, question, and demand identity depend on the statute invoked and state rules; ask for the officer's name/number, the legal basis, and whether you are under arrest or free to leave. Carry government ID when travelling; do not physically resist.
+- **Search:** searches generally require a warrant or recorded statutory authority with witnesses (panchas) and a seizure memo (panchnama); ask to see the authority, note what is taken, and obtain the memo copy. Record objections in writing.
+- **Script:** "Please tell me your name, the legal basis, and whether I am under arrest. I want to inform my family and consult a lawyer. Please record my objection to any search beyond the authority shown."

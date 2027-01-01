@@ -110,3 +110,12 @@ Time limits are always based on the dates on documents such as the service recei
 - Civil: who asserts, proves （谁主张谁举证）, with burden reversals in specific categories; evidence submitted after the court-set period may be rejected or sanctioned.
 - Electronic data: preserve originals, metadata, and platform records; notarised preservation （公证保全） strengthens screenshots and chat logs.
 - Guiding cases （指导性案例） and local discretionary benchmarks matter in practice even though statutes govern; check both.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: none.** China has no general right to silence in criminal investigation; a suspect must answer investigators' questions truthfully, while retaining the right to refuse questions unrelated to the case (verify current Criminal Procedure Law text). Do not import a US-style silence script.
+- **ID check / street questioning:** you may politely ask the officer to show their police ID and state the legal basis for the check; carry ID and cooperate with a lawful check — do not physically resist. Note time, place, officer/unit, and what was asked.
+- **Search:** a search of a person, home, or belongings normally requires a search warrant/certificate shown to you, subject to statutory exceptions (e.g., emergency or search incident to detention — verify current law). Ask to see the document, ask what is being sought, and ask for the search record/inventory to be signed and a copy kept.
+- **Summons / compelled attendance:** ask which document authorizes it (summons, detention, arrest) and the stated reason; family/employer notification and lawyer-access rights attach at defined stages — verify current law and assert them in writing where possible.
+- **Phone and records:** do not volunteer passwords or consent beyond what the document shown requires; state objections calmly for the record ("I do not consent beyond the scope of the document shown; please record my objection") without obstructing.
+- **Script:** "Please show your police ID and the document authorizing this. I will cooperate with lawful procedures. Please record my objection to anything beyond its scope, and I want to contact a lawyer and my family."

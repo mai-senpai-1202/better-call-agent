@@ -127,3 +127,10 @@ Deadlines run from the served document (Zustellungsurkunde, yellow envelope date
 - Silence and counsel before statement; evidence obtained in breach of instruction duties （Belehrung） may be excluded — raise the breach specifically.
 - Civil: documentary proof and expert evidence dominate; the court drives fact-finding more than in common-law systems, but party submissions frame it.
 - GDPR: accountability documentation (lawful basis, timeline, remediation) is both defence and mitigation before the supervisory authority.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: a statutory instruction (Belehrung), not Miranda.** Before first interrogation as an accused (Beschuldigter), police must instruct you on the charge, your right to remain silent, and your right to consult a defence lawyer at any time, including before interrogation; failure to instruct can bar use of the statement. Witnesses have different duties — establish which status you hold.
+- **ID check:** police may establish identity where a statutory basis exists (danger prevention or criminal investigation under federal/state police law); Germans must hold an ID card but need not carry it at all times, though identity can then be established by other means. Verify current law of the Land.
+- **Search:** home searches generally require a judicial order (Durchsuchungsbeschluss), with urgency exceptions; you may ask to see the order, note its scope, and demand a record/list of seized items. State objections for the record; do not physically resist.
+- **Script:** "Bin ich Beschuldigter oder Zeuge? Ich mache von meinem Schweigerecht Gebrauch und möchte einen Anwalt." ("Am I accused or a witness? I exercise my right to silence and want a lawyer.")

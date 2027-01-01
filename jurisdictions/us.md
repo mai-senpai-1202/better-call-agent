@@ -78,6 +78,50 @@
 | Consent search | Politeness under pressure | Script above, rehearsed |
 | Recorded jail calls | Venting to family | Assume every call is evidence |
 
+## Federal vs state procedure (deepening)
+
+- **Forum first.** Federal criminal cases run under the Federal Rules of Criminal Procedure and Federal Rules of Evidence; state cases run under that state's penal code and procedural rules. The same conduct can be prosecuted by both sovereigns (dual sovereignty) — never import federal sentencing ranges or rule numbers into a state case, or vice versa.
+- **How charges start differs.** Federal felonies ordinarily require a grand-jury indictment (Fifth Amendment). States vary: some allow a prosecutor's information, others require a grand jury for felonies. Ask which state before describing the charging step.
+- **State-difference checklist (directional only — every figure unverified until checked against current state law):** California — preliminary hearing practice and reclassification/parole context (e.g., Proposition 47/57); New York — CPL discovery duties and speedy-trial rules (CPL 30.30) after reform; Texas — grand-jury practice and frequent use of deferred adjudication; Florida — speedy-trial rule and stand-your-ground immunity hearings. Treat these as "check these four items" prompts, not as statements of current law.
+- **Evidence numbering does not travel.** Federal anchors include FRE 401/403 (relevance vs unfair prejudice), 404(b) (other acts), 801–807 (hearsay and exceptions), and Daubert expert gatekeeping. States often have counterparts with different numbering and exceptions (e.g., California Evidence Code) — never transplant a rule number across states.
+
+## Jury selection (voir dire)
+
+- The goal is not jurors who like you; it is removing jurors who cannot be fair. **For-cause challenges** (bias, relationship, fixed opinion of guilt) are unlimited in number but must persuade the judge. **Peremptory challenges** are limited; the count depends on federal/state forum and charge level — verify current law.
+- **Batson v. Kentucky:** peremptory strikes may not be exercised on the basis of race, and the protection has been extended to other protected characteristics such as sex. Once a prima facie showing is made, the striking party must give a neutral explanation — build the record contemporaneously.
+- **Question checklist:** media exposure, trust in law enforcement, preset views on witness credibility, attitudes to the charged conduct and to punishment, ability to apply the presumption of innocence and proof beyond a reasonable doubt. Record non-verbal answers too; never treat demographics as proof of bias.
+
+## Plea bargaining in depth
+
+- **Plea types:** guilty; no contest / nolo contendere (available only in some states, and in federal court only with court consent); Alford plea (pleading guilty while maintaining innocence — not accepted everywhere). Confirm availability in the forum before offering it as an option.
+- **Federal Rule 11:** the judge must confirm the plea is voluntary, knowing, and supported by a factual basis. Distinguish charge bargains, sentence bargains, and fact bargains; a Rule 11(c)(1)(C) agreement binds the sentence only if the court accepts it.
+- **Leverage order:** suppression-motion strength → charge downgrade (felony to misdemeanor) → sentencing range / probation / diversion → collateral consequences (immigration, licence, firearms, registration), checked item by item. Collateral consequences often hurt more than the custodial term; flag the need for local counsel on each.
+- **Hard lines:** never promise an outcome, never coach a false statement, never pressure a client with unverified sentencing figures.
+
+## Sentencing checklist
+
+1. **Forum first:** federal (advisory Sentencing Guidelines after Booker; 18 U.S.C. § 3553(a) factors) vs state (determinate/indeterminate schemes, state guidelines or mandatory ranges). Never import federal ranges into a state case.
+2. **Exposure math:** statutory minimum/maximum per count, consecutive vs concurrent, enhancements (weapon, loss amount, prior convictions, role), mandatory minimums and safety-valve eligibility where applicable — each figure sourced or marked **unverified**.
+3. **Federal guideline inputs:** offense level, criminal-history category, acceptance of responsibility, departures/variances. The presentence report (PSR) objection deadline is a hard calendar item — verify current law and local rules.
+4. **Alternatives:** probation, diversion/deferred adjudication (state-specific), drug/mental-health courts, restitution-first proposals, community service, home confinement — eligibility varies by state and charge.
+5. **Mitigation packet:** employment, treatment, caregiving, restitution already paid, specific (non-template) letters, rehabilitation timeline — assembled before sentencing, not at it.
+
+## Collateral consequences (check before every plea)
+
+- Immigration (deportability, inadmissibility, relief eligibility) requires immigration counsel; the Padilla warning is a floor, not advice.
+- Firearms rights, professional licences, security clearances, student aid, housing, sex-offense or other registries, driving privileges, voting, and expungement/sealing eligibility and waiting periods.
+- Rule: list each consequence as **confirmed / likely / unverified** with the source to check. A short sentence with a lifetime registry is not a win.
+
+## Worked example (fictional): state felony-theft downgrade
+
+Facts (invented): felony theft charged on a value just over the state threshold; blurry surveillance video; value includes disputed tax; no prior record. All state-law figures below are **unverified** until checked against the current statute of the named state.
+
+1. **Recompute value** (pre-tax price, discounts, returns) to attack the felony threshold and argue misdemeanor characterization.
+2. **Attack identification weight:** video quality, chain of custody, identification procedure.
+3. **Trade:** diversion or probation plus restitution in exchange for the downgrade; confirm collateral consequences in writing first.
+4. **If refused:** preserve preliminary-hearing cross-examination and any suppression issue (e.g., search dispute) as leverage.
+5. Output order: conclusion → value table → evidence scoring → negotiation script (prosecutor version and client version kept separate) → risks and deadlines → next step.
+
 ## Country Playbook Appendix
 
 ### Procedure map
@@ -103,3 +147,11 @@
 - Hearsay and its exceptions, expert gatekeeping (Daubert / state equivalent), privilege and waiver, and authentication of electronic records decide civil admissibility.
 - Discovery is broad and party-driven; preservation duties attach when litigation is reasonably anticipated — spoliation sanctions are real.
 - Precedent binds: check controlling circuit/state authority first, persuasive authority second, and whether a cited case is still good law (Shepardize/KeyCite).
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: yes — Miranda warnings.** Before custodial interrogation police must warn: you have the right to remain silent, anything you say can be used against you, you have the right to a lawyer (appointed if you cannot afford one). Unwarned custodial statements are generally suppressed; roadside questioning during an ordinary traffic stop is usually not "custody," so invoke rights out loud anyway.
+- **Traffic stop:** pull over safely, hands visible on the wheel, provide licence/registration/insurance as state law requires. You may ask the reason for the stop. Passengers' ID duties vary by state — verify current law. Do not consent to a vehicle search; consent removes the warrant fight.
+- **Street stop (Terry):** police need reasonable suspicion for a brief investigative detention and frisk. Ask: "Am I being detained, or am I free to leave?" If free, walk away calmly. Stop-and-identify duties vary by state — verify current law before refusing ID.
+- **Search:** home searches generally need a warrant; vehicles, search incident to arrest, plain view, and consent are key exceptions. Say clearly: "I do not consent to searches." Never physically resist; litigate later via suppression.
+- **Script:** "I am invoking my right to remain silent. I do not consent to searches. Am I free to leave? I want a lawyer." Then stop talking — including on recorded jail phones.

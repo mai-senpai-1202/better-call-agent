@@ -76,6 +76,24 @@
 | Disclosure not chased | CCTV overwritten | Written requests immediately |
 | Costs exposure (civil) | Rejecting Part 36 offers | Model costs before refusing |
 
+## Forum, charging, and plea credit (deepening)
+
+- **Venue is strategy (England & Wales):** Magistrates' Court for summary offences and first hearings; Crown Court for indictable-only offences and jury trial. Either-way offences go through allocation, and the defendant's election of Crown Court trial trades sentencing exposure against jury trial — model both before electing.
+- **Charging:** the CPS applies the Code for Crown Prosecutors two-stage test (evidential stage, then public-interest stage). Pre-charge representations attacking either stage are a real tool, especially on weak identification or disclosure gaps.
+- **Guilty-plea credit (verified):** under the Sentencing Council definitive guideline *Reduction in sentence for a guilty plea* (first hearing on or after 1 June 2017), the maximum reduction is **one-third**, and a one-third reduction should be made where the plea is indicated at the first stage of proceedings (subject to the guideline's exceptions); after the first stage the maximum is one-quarter, sliding to a maximum of one-tenth on the first day of trial. Source: https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017 — re-check for any newer guideline version before advising. Unlike US plea bargaining, the judge sentences; the prosecution does not sell a term.
+- **Juries:** Crown Court juries have 12 members, with majority-verdict rules (e.g., 10–2) and judicial directions. Scotland (15 jurors) and Northern Ireland are separate — never merge their rules into England & Wales advice.
+- **Scotland verdicts (verified):** the "not proven" verdict was abolished for all new criminal trials in Scotland from **1 January 2026** under the Victims, Witnesses, and Justice Reform (Scotland) Act 2025, leaving guilty / not guilty; from the same date conviction requires at least two-thirds of the 15 jurors (10 of 15). Source: https://www.gov.scot/news/abolition-of-not-proven-verdict/ — check transitional rules for trials that started before that date.
+- **Evidence anchors (England & Wales):** PACE 1984 and its Codes of Practice govern detention, interview, and identification; s.78 gives a fairness discretion to exclude evidence; Criminal Justice Act 2003 governs bad character (ss.98–113) and hearsay (ss.114–136). Silence and adverse-inference rules must be explained on current law before interview.
+
+## Disclosure checklist (England & Wales)
+
+1. **CPIA 1996:** prosecution initial disclosure; a defence statement then triggers further disclosure. Work the unused-material schedules (MG6C/D/E in practice): what is listed, what is withheld, and why.
+2. **Defence statement:** specific enough to trigger disclosure and consistent with instructions. Late or vague statements risk adverse comment — flag the risk; never draft a false defence.
+3. **Digital material:** phones, messages, CCTV retention windows — request early, before overwrite, and record every request and refusal with dates.
+4. **Third-party material:** medical, social-services, and school records — relevance and proportionality test, court application where needed.
+5. **PII (public interest immunity):** if material is withheld, note the application route and that the defence cannot see it; do not speculate about contents.
+6. **Scotland / Northern Ireland:** separate disclosure regimes — label the nation and do not copy England & Wales steps across.
+
 ## Country Playbook Appendix
 
 ### Procedure map
@@ -101,3 +119,11 @@
 - Disclosure: prosecution must disclose unused material undermining its case or assisting the defence (CPIA); chase CCTV and digital material in writing before it is overwritten.
 - Hearsay, bad character, and special measures each have statutory gateways; defence statement obligations and adverse-inference risks (silence, late facts) must be explained before interview.
 - Scotland: corroboration requirement and, for trials from 2026, two verdicts (guilty / not guilty) with a qualified majority — verify current law and transitional rules.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: a caution, not Miranda (England & Wales).** On arrest/charge the caution is: "You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence." Silence can therefore carry adverse-inference risk — decide comment vs no comment only with a solicitor. Scotland and Northern Ireland have their own caution wording and rules — verify current law for the nation.
+- **Stop and search (England & Wales):** most powers require reasonable grounds for suspicion (PACE Code A); some authorizations are suspicion-less in defined areas/times. Ask: "What power are you using, and what are the grounds?" You are entitled to a copy of the search record — ask for it.
+- **ID:** there is no general duty to carry ID. Specific duties arise in defined situations (e.g., driving documents, arrest, anti-social-behaviour powers) — verify current law before refusing.
+- **At the police station:** free legal advice from the duty solicitor is a right in England & Wales — use it before interview. Ask for the custody record details and note times of arrest, reviews, and advice requests.
+- **Script:** "What power and grounds are you using? I'd like a copy of the search record. I want the duty solicitor before any interview." Stay calm; do not obstruct.

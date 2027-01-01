@@ -95,3 +95,10 @@
 - Waivers of interpreter/lawyer rights signed unread are a recurring trap; refuse waivers until advised in a language the client understands.
 - Evidence gathered in another member state: challenge lawfulness at collection and admissibility at trial separately; ne bis in idem bars double prosecution for the same acts across the EU.
 - Data protection (GDPR): lawful basis, data-subject rights, and breach documentation are evidence in regulatory and civil proceedings alike.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: no single EU warning.** Rights on arrest are set by each member state's law, under the ECHR (Art. 6 fair trial, including silence/self-incrimination protections as interpreted by the ECtHR) and the EU Directive on the right to information in criminal proceedings, which requires suspects to be informed of rights such as silence, lawyer access, and interpretation, with a written Letter of Rights on arrest. The exact words and ID duties are national — load the member-state file.
+- **ID checks:** several member states require carrying ID or identifying yourself to police on demand; others do not. Never assume the rule from another country — verify current law of the state you are in.
+- **Search:** home searches generally require judicial authorization in most member states, with national exceptions; consent rules and recording duties differ. State non-consent calmly for the record and do not physically resist.
+- **Script (adapt to the member state):** "Please identify yourself and the legal basis for this check. I want a lawyer and an interpreter, and I exercise my right to silence until I have legal advice."

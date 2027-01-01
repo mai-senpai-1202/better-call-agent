@@ -108,3 +108,11 @@ Deadlines run from the warrant, detention order, judgment, or service document i
 - Hearsay restrictions, voluntariness of confessions, and consent/dispute positions on each prosecution exhibit （証拠意見） structure the trial.
 - Disclosure: request prosecutor-held evidence through the statutory disclosure system; unrequested material may never surface.
 - Kabarai-kin: transaction history and statutory recalculation decide the number; never promise a figure before the history arrives.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: a caution-like notice, weaker in practice.** On arrest, police must inform the suspect of the charges and the right to appoint counsel, and before interrogation must notify the right to remain silent against one's will (黙秘権). There is no US-style exclusionary practice of equal strength, and interrogation without counsel present remains common — verify current law and get a lawyer involved immediately.
+- **Street questioning (職務質問):** police may stop and question a person reasonably suspected of a crime or about to commit one, and may ask to inspect belongings; compulsion is limited and the line between voluntary cooperation and de facto detention is litigated. Ask whether you are free to leave and record the answer.
+- **ID:** Japanese nationals have no general ID-carry duty; foreign residents must carry their residence card and present it on demand — verify current law.
+- **Search:** searches generally require a warrant (令状), with exceptions such as search incident to arrest. Ask to see the warrant, note its scope, state objections for the record, do not physically resist.
+- **Script:** "Am I free to leave? I exercise my right to remain silent and I want a lawyer. Please show the warrant for any search." (Japanese terms: 黙秘権を行使します。弁護士を呼んでください。)

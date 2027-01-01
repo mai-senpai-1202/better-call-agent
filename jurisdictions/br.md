@@ -124,3 +124,10 @@ Deadlines run from citation, intimation, arrest, termination, or knowledge as th
 - Silence, counsel, and custody hearing before any statement; illicit evidence and derivatives are inadmissible — raise authorisation, scope, and custody flaws specifically.
 - Defence access to the inquérito (Súmula Vinculante 14), perícia quesitos/assistente técnico, and chain of custody decide criminal cases; CDC inversão do ônus da prova reshapes consumer proof.
 - LGPD accountability (legal basis, timeline, remediation) is both defence and mitigation before the ANPD.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: constitutional silence right, no Miranda formula.** The Constitution guarantees a detained person the right to remain silent, to family/lawyer notification, and to identification of those responsible for the arrest/interrogation. Invoke silence expressly and ask for a lawyer before any statement at the delegacia.
+- **Stop / ID (abordagem):** police may approach and frisk (busca pessoal) on founded suspicion; carrying ID is practically essential and failure to identify can lead to being taken to the station — verify current law. Ask the reason and whether you are free to leave; film from a safe distance where lawful, without obstructing.
+- **Search:** home entry generally requires a judicial warrant (mandado) or flagrante/emergency exceptions, with constitutional time limits; vehicle searches follow suspicion-based rules. Ask to see the warrant, note scope and officers, state objections for the record, do not physically resist.
+- **Script:** "Vou exercer meu direito ao silêncio e quero um advogado. Qual é o motivo da abordagem? Estou livre para ir?" ("I will exercise my right to silence and I want a lawyer. What is the reason for this stop? Am I free to leave?")

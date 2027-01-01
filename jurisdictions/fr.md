@@ -126,3 +126,10 @@ Deadlines run from signification, notification, or pronouncement as the code pro
 - Silence and avocat before statement; garde à vue and perquisition defects feed nullité — raise the breach specifically with procès-verbal timestamps.
 - Civil: written proof privileged, expertise judiciaire and the contradictoire dominate technical disputes; party conclusions frame what the judge decides.
 - GDPR: accountability documentation (lawful basis, timeline, remediation) is both defence and mitigation before the CNIL.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: rights notification in garde à vue, not Miranda.** A person placed in police custody (garde à vue) must be notified of rights including silence, lawyer assistance, medical examination, and informing a relative/employer; breaches can lead to nullity (nullité) of acts. The notification is in French — demand an interpreter if needed.
+- **ID check (contrôle d'identité):** police may check identity in defined circumstances and places; refusal can lead to being taken to the station for verification (vérification d'identité) within statutory limits — verify current law. Carry ID; ask the legal basis calmly.
+- **Search (perquisition):** home searches are tightly framed (judicial authorization and time-of-day limits, with exceptions); vehicle and person searches follow separate regimes. Ask to see the authorization, note the scope, state objections for the procès-verbal, do not physically resist.
+- **Script:** "Je souhaite garder le silence et être assisté par un avocat. Quel est le fondement légal de ce contrôle ?" ("I wish to remain silent and be assisted by a lawyer. What is the legal basis for this check?")

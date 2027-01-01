@@ -123,3 +123,10 @@ Deadlines run from charge, service, dismissal, discoverability, or the tribunal 
 - Silence, s. 10 counsel, and voluntariness before any statement; ss. 8/10/11(b) breaches feed s. 24 exclusion/stay — raise each breach specifically.
 - Stinchcombe disclosure, identification, hearsay, and expert gates decide criminal cases before trial; civil cases turn on documents and credibility.
 - Québec civil proof and privacy (Law 25) follow their own codes — do not transplant common-law or PIPEDA assumptions.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: Charter rights on detention/arrest.** Section 10(b) of the Charter gives the right to retain and instruct counsel without delay and to be informed of that right; police must also inform the person of the reasons for arrest/detention, and the right to silence is constitutionally protected. Duty counsel / legal-aid phone access is the practical route — ask for it immediately.
+- **Investigative detention:** police may briefly detain on reasonable suspicion; a protective pat-down needs its own justification. Ask: "Am I being detained, and for what? Am I free to leave?" ID duties are context-specific (driving, provincial statutes) — verify current law of the province.
+- **Search:** s.8 Charter protection against unreasonable search/seizure; home entry generally needs a warrant, with exceptions (consent, exigency, search incident to arrest). State non-consent clearly; do not physically resist.
+- **Script:** "I wish to exercise my right to silence and to speak to a lawyer now. I do not consent to any search. Am I free to leave?"

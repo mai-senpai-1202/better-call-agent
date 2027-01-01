@@ -125,3 +125,10 @@ Deadlines run from service, dismissal taking effect, or the court order as the s
 - Silence and legal advice before interview; impropriety in search/interview feeds exclusion — raise the breach specifically.
 - Brief of evidence disclosure, identification, hearsay, and expert gates decide criminal cases before trial; civil cases turn on contemporaneous documents.
 - Costs follow the event and Calderbank offers shift that risk — evidence strength and offer strategy are one decision.
+
+## Street rights: stops, ID checks, and searches
+
+- **Miranda equivalent: a caution, state by state.** Before questioning a suspect, police must caution that the person need not say or do anything and that anything said may be used in evidence (wording and recording duties vary by state/territory and for federal offences). There is no single national Miranda formula — verify current law of the state.
+- **Stop / ID:** police powers to stop, demand name/address, and search depend on state statute and circumstance (e.g., driving, reasonable suspicion of specified offences, move-on directions). Drivers must produce a licence. Ask: "Am I under arrest or free to leave? What power are you using?"
+- **Search:** person/vehicle/premises searches need a warrant or a statutory exception (arrest, reasonable suspicion categories, consent). Say "I do not consent" clearly, note officer name/station, do not physically resist.
+- **Script:** "I do not wish to answer questions until I have legal advice. Am I free to leave? I do not consent to a search."
