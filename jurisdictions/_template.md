@@ -4,7 +4,7 @@
 
 > Jurisdiction tag: `<CC>` or `<CC>-<SUB>` (replace with the real tag, e.g. `US-TX`, `GB-SCT`, `CA-QC`). State whether a sub-jurisdiction (state/province/region/forum) is required before analysis, and which matters are national/federal (`<CC>-FED`) versus subnational. A bare country tag is not enough where subnational law governs.
 
-> Copy this file to `jurisdictions/<country-code>.md`, fill every section from official sources, and add the country to the README supported list and the SKILL.md selection menu. No section may be left as a guess: verify it or label it **unverified**.
+> Copy this file to `jurisdictions/<country-code>.md`, fill every section from official sources, and add the country to the README dedicated-files list (family skeletons are reference only, not dedicated support) and the SKILL.md selection menu. No section may be left as a guess: verify it or label it **unverified**.
 
 ## System shape
 - Legal family (common law / civil law / Islamic law / mixed), court structure, who prosecutes, jury or judge-alone, plea/settlement culture.

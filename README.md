@@ -19,7 +19,7 @@ Most legal AI answers like a textbook. This one is designed to work with a defen
 1. **Intake first** — facts before conclusions. Who, what, when, what paper exists, what deadline is ticking.
 2. **Jurisdiction detection** — China, US, UK, EU, or another common-law / civil-law / Islamic-law / mixed-law system, confirmed down to state/province/region. The playbook changes with the forum.
 3. **Charge / claim downgrading** — attack the characterization first: is it really that offense, that claim, that amount?
-4. **The loophole audit** — nine hunts plus six precision passes (`playbooks/loophole-audit.md`), designed to run on each case, output as a ranked loophole list.
+4. **The loophole audit** — the nine hunts live in `playbooks/loophole-audit.md`; the six precision passes live in `SKILL.md` ("The precision engine" section). Both run at the depth the review tier calls for, output as a ranked loophole list.
 5. **Procedure & evidence holes** — Was the stop lawful? Was the evidence collected, stored, and disclosed properly? Who actually saw what?
 6. **Negotiation scripts** — what to say to police, prosecutors, insurers, and the other side — and what never to say.
 7. **Risk & deadlines** — every answer ends with exposure, deadlines, and the next concrete step.
@@ -37,7 +37,7 @@ Most legal AI answers like a textbook. This one is designed to work with a defen
 
 The skill starts by letting **you choose your country**. It then loads only that jurisdiction's file and official sources — no blending rules across borders. If you don't choose, it infers from the facts and states the assumption out loud. **There is no default jurisdiction** — not the US, not China, and not whatever country your language suggests; if the country (and state/province/region, where it matters) is unclear, the skill asks instead of guessing, and tags the matter (e.g. `US-TX`, `GB-SCT`, `CA-QC`, `DE` + `EU`) so rules from the wrong place never slip in.
 
-**Supported out of the box:**
+**Dedicated files — 10 countries plus the EU/ECHR framework (the only jurisdictions with their own file):**
 
 - 🇨🇳 China (mainland)
 - 🇺🇸 United States (state-by-state notes; always specify the state)
@@ -50,6 +50,9 @@ The skill starts by letting **you choose your country**. It then loads only that
 - 🇦🇺 Australia (state-by-state notes; always specify the state/territory)
 - 🇨🇦 Canada (province notes; Québec civil law flagged)
 - 🇧🇷 Brazil
+
+**Reference only — legal-family skeletons, not dedicated support.** The four family files (`jurisdictions/common-law.md`, `civil-law.md`, `islamic-law.md`, `mixed-law.md`) are starting templates for countries without a dedicated file: use them only to frame questions and find official sources, never as a statement of that country's law. Examples they may help orient:
+
 - 🌍 Other common-law countries (New Zealand, Singapore, Hong Kong, Ireland…)
 - 🌍 Other civil-law countries (Spain, Italy, Netherlands, Taiwan…)
 - 🌍 Islamic-law systems (Saudi Arabia, Iran, Pakistan, Malaysia, UAE, Egypt… — degree of application varies; confirm country, region, and forum)
@@ -59,7 +62,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Coverage
 
-**10 dedicated country files plus the EU/ECHR framework file (11 jurisdiction files; the EU file overlaps Germany/France and is not an 11th country), and 26 playbooks (18 matter playbooks + 2 always-loaded: loophole audit and citation gate + 6 engine playbooks: legal research, offensive strategy, burden of proof, conflict of laws, document security, deadline engine)** — one of the 20 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
+**10 dedicated country files plus the EU/ECHR framework file (11 jurisdiction files; the EU file overlaps Germany/France and is not an 11th country), and 26 playbooks (18 matter playbooks + 2 always-loaded: loophole audit and citation gate + 6 engine playbooks: legal research, offensive strategy, burden of proof, conflict of laws, document security, deadline engine)** — one of the 26 is the citation-verification gate (`playbooks/citation-verification.md`), designed to check cited statutes, cases, and deadlines against official sources before delivery where those sources are available, isolating anything unverified — plus 10 fictional regression cases in `evals/` to catch breakage after changes.
 
 | File | Scope |
 |---|---|
@@ -145,7 +148,10 @@ alwaysApply: false
 
 For any legal question, first read `.better-call-agent/SKILL.md` and follow it:
 ask the country/jurisdiction, then load only the matching file from
-`.better-call-agent/jurisdictions/`, the relevant matter playbook, and always `playbooks/loophole-audit.md` + `playbooks/citation-verification.md` from `.better-call-agent/playbooks/`.
+`.better-call-agent/jurisdictions/`, the relevant matter playbook from
+`.better-call-agent/playbooks/`, and always
+`.better-call-agent/playbooks/loophole-audit.md` +
+`.better-call-agent/playbooks/citation-verification.md`.
 ```
 
 ### ChatGPT Codex

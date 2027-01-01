@@ -53,9 +53,10 @@ alwaysApply: false
 
 For any legal question, first read `.better-call-agent/SKILL.md` and follow it:
 ask the country/jurisdiction, then load only the matching file from
-`.better-call-agent/jurisdictions/`, the relevant matter playbook, and always
-`playbooks/loophole-audit.md` + `playbooks/citation-verification.md` from
-`.better-call-agent/playbooks/`. This is legal information and preparation
+`.better-call-agent/jurisdictions/`, the relevant matter playbook from
+`.better-call-agent/playbooks/`, and always
+`.better-call-agent/playbooks/loophole-audit.md` +
+`.better-call-agent/playbooks/citation-verification.md`. This is legal information and preparation
 help, not a licensed lawyer.
 """
 

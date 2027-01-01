@@ -19,7 +19,7 @@ La mayoría de las IA jurídicas responden como un libro de texto. Este trabaja 
 1. **Primero la admisión del caso**: hechos antes que conclusiones. Quién, qué, cuándo, qué documentos existen, qué plazo apremia.
 2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil / derecho islámico / derecho mixto, confirmado hasta el estado/provincia/región. El plan de juego cambia con el foro.
 3. **Rebaja del cargo / la pretensión**: ataca primero la calificación jurídica: ¿es realmente ese delito, esa pretensión, esa cantidad?
-4. **La auditoría de resquicios**: nueve frentes de búsqueda más seis pasadas de precisión (`playbooks/loophole-audit.md`), diseñadas para ejecutarse en cada caso, con salida en forma de lista de resquicios ordenada.
+4. **La auditoría de resquicios**: los nueve frentes de búsqueda están en `playbooks/loophole-audit.md`; las seis pasadas de precisión, en `SKILL.md` (sección «The precision engine»). Ambos se ejecutan con la profundidad que pida el nivel de revisión, con salida en forma de lista de resquicios ordenada.
 5. **Agujeros de procedimiento y prueba**: ¿fue legal la detención? ¿La prueba se obtuvo, conservó y reveló correctamente? ¿Quién vio realmente qué?
 6. **Guiones de negociación**: qué decir a la policía, a los fiscales, a las aseguradoras y a la otra parte, y qué no decir jamás.
 7. **Riesgos y plazos**: cada respuesta termina con la exposición, los plazos y el siguiente paso concreto.
@@ -37,7 +37,7 @@ La mayoría de las IA jurídicas responden como un libro de texto. Este trabaja 
 
 La habilidad empieza dejándote **elegir tu país**. Después carga solo el archivo de esa jurisdicción y sus fuentes oficiales, sin mezclar reglas entre fronteras. Si no eliges, lo infiere de los hechos y enuncia la suposición en voz alta. **No hay jurisdicción por defecto** — ni Estados Unidos, ni China, ni el país que sugiera tu idioma; si el país (y el estado/provincia/región, cuando importa) no está claro, la habilidad pregunta en vez de adivinar, y etiqueta el asunto (p. ej. `US-TX`, `GB-SCT`, `CA-QC`, `DE` + `EU`) para que ninguna regla del lugar equivocado se cuele.
 
-**Compatibles de fábrica:**
+**Archivos dedicados: 10 países más el marco UE/CEDH (las únicas jurisdicciones con archivo propio):**
 
 - 🇨🇳 China (continental)
 - 🇺🇸 Estados Unidos (notas estado por estado; especifica siempre el estado)
@@ -50,6 +50,9 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 - 🇦🇺 Australia (notas estado por estado; especifica siempre el estado/territorio)
 - 🇨🇦 Canadá (notas por provincia; derecho civil de Quebec señalado)
 - 🇧🇷 Brasil
+
+**Solo como referencia: esqueletos de familias jurídicas, no compatibilidad dedicada.** Los cuatro archivos de familia (`jurisdictions/common-law.md`, `civil-law.md`, `islamic-law.md`, `mixed-law.md`) son plantillas de partida para países sin archivo dedicado: úsalos solo para plantear preguntas y encontrar fuentes oficiales, nunca como enunciado del derecho de ese país. Ejemplos que pueden ayudar a situar:
+
 - 🌍 Otros países de common law (Nueva Zelanda, Singapur, Hong Kong, Irlanda…)
 - 🌍 Otros países de derecho civil (España, Italia, Países Bajos, Taiwán…)
 - 🌍 Sistemas de derecho islámico (Arabia Saudita, Irán, Pakistán, Malasia, Emiratos Árabes Unidos, Egipto… — el grado de aplicación varía; confirma país, región y tribunal)
@@ -59,7 +62,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 ## Cobertura
 
-**10 archivos de país dedicados más el marco UE/CEDH (11 archivos de jurisdicción; la UE se solapa con Alemania/Francia y no es un undécimo país) y 26 playbooks (18 de materia + 2 permanentes: auditoría de resquicios y puerta de citas + 6 motores: investigación jurídica, estrategia ofensiva, carga de la prueba, conflicto de leyes, seguridad documental, motor de plazos)** — uno de los 20 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
+**10 archivos de país dedicados más el marco UE/CEDH (11 archivos de jurisdicción; la UE se solapa con Alemania/Francia y no es un undécimo país) y 26 playbooks (18 de materia + 2 permanentes: auditoría de resquicios y puerta de citas + 6 motores: investigación jurídica, estrategia ofensiva, carga de la prueba, conflicto de leyes, seguridad documental, motor de plazos)** — uno de los 26 es la puerta de verificación de citas (`playbooks/citation-verification.md`), diseñada para contrastar las normas, precedentes y plazos citados con fuentes oficiales antes de entregar cuando esas fuentes están disponibles, aislando todo lo no verificado — más 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
 | Archivo | Alcance |
 |---|---|
@@ -146,7 +149,9 @@ alwaysApply: false
 Ante cualquier pregunta legal, lee primero `.better-call-agent/SKILL.md` y síguelo:
 pregunta el país/la jurisdicción y carga solo el archivo correspondiente de
 `.better-call-agent/jurisdictions/` y el playbook pertinente de
-`.better-call-agent/playbooks/`.
+`.better-call-agent/playbooks/` y siempre
+`.better-call-agent/playbooks/loophole-audit.md` +
+`.better-call-agent/playbooks/citation-verification.md`.
 ```
 
 ### ChatGPT Codex

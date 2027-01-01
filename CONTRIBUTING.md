@@ -59,7 +59,7 @@ straight to a pull request.
 ## Adding a new country
 
 1. **Check it doesn't exist.** Look in `jurisdictions/` and in the
-   "Supported out of the box" list in `README.md`. If the country is
+   dedicated-files list (10 countries + EU) in `README.md`. If the country is
    currently covered only by a family file (`common-law.md`, `civil-law.md`, `islamic-law.md`, or `mixed-law.md`), a
    dedicated file is still welcome — say so in the PR.
 2. **Copy the template.** Copy `jurisdictions/_template.md` to
@@ -95,7 +95,7 @@ straight to a pull request.
    the file. A comparative aside is allowed only if labeled as such.
 6. **Register the country in both indexes** (same PR):
    - `README.md` and every translated `README.<language>.md`: add it to
-     "Supported out of the box" and add a row to the Coverage table in
+     dedicated-files list and add a row to the Coverage table in
      each. A translation that cannot be updated in the same PR must be
      flagged in the PR description as lagging, not silently left stale.
    - `SKILL.md`: add it to the Step 0 selection menu, with the

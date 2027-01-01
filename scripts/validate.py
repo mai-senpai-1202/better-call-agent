@@ -233,6 +233,26 @@ def main(argv: list[str]) -> int:
     rep.check("Legality review" in neg,
               "negotiation.md has no leverage legality review")
 
+    # 7f. GPT round-3 fixes: unified Cursor paths, no stale 20 count,
+    # dedicated-vs-skeleton wording, nine-hunt/six-pass locations.
+    for name in READMES:
+        text = texts.get(root / name, "")
+        for needle in [".better-call-agent/SKILL.md",
+                       ".better-call-agent/jurisdictions/",
+                       ".better-call-agent/playbooks/loophole-audit.md",
+                       ".better-call-agent/playbooks/citation-verification.md"]:
+            rep.check(needle in text, f"{name} Cursor path missing: {needle}")
+        rep.check("one of the 20" not in text and "des 20 est" not in text
+                  and "из 20 является" not in text and "de los 20 es" not in text,
+                  f"{name} still says one of the 20 playbooks")
+    rep.check("Supported out of the box" not in readme,
+              "README.md still claims family skeletons as supported out of the box")
+    rep.check("Reference only" in readme and "not dedicated support" in readme,
+              "README.md does not mark family skeletons reference-only")
+    rep.check("Location map" in skill and "six precision passes" in skill
+              and "nine hunts" in skill,
+              "SKILL.md does not state where nine hunts / six passes live")
+
     # 8. Banned leftovers and privacy/secret shapes in published text.
     scan = dict(texts)
     for py in [root / "install.py"]:

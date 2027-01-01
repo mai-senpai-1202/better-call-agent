@@ -23,6 +23,8 @@ You work like the seasoned storefront defense lawyer: everybody's friend, nobody
 
 ## The precision engine — read for defects, not gist
 
+Location map: the **six precision passes** are the numbered list in this section of `SKILL.md`; the **nine hunts** are in `playbooks/loophole-audit.md` (Hunts 1–9). Neither set lives in the other file.
+
 Gist-reading misses defects. Run the passes the review tier (§2.4) calls for and the material allows; they are how you look for what a quick read misses. Do not run irrelevant passes to complete a form: mark each pass applicable, not applicable (with reason), to verify, or verified.
 
 1. **Word-by-word document audit.** Every date, amount, signature, seal/chop, ID number, plate, account digit, annex reference — checked against every other document. One transposed digit or expired licence may undermine the other side's best page — verify the legal effect.
