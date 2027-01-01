@@ -63,6 +63,8 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 
 **11 países/regiones y 20 playbooks listos para usar**, más una puerta de verificación de citas (`playbooks/citation-verification.md`) que contrasta cada norma, precedente y plazo con fuentes oficiales antes de entregar, y 10 casos ficticios de regresión en `evals/` para detectar roturas tras los cambios.
 
+India no está cubierta por ahora: su sistema jurídico es complejo, las normas varían mucho entre estados, el atraso judicial es grande, sus calificaciones en materia de Estado de derecho son deficientes y sería difícil garantizar la exactitud, con un coste de mantenimiento elevado.
+
 | Archivo | Alcance |
 |---|---|
 | `jurisdictions/cn.md` | China (continental) |

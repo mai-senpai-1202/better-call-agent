@@ -62,6 +62,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 **11 countries/regions and 20 playbooks out of the box**, plus a citation-verification gate (`playbooks/citation-verification.md`) that checks every statute, case, and deadline against official sources before delivery, and 10 fictional regression cases in `evals/` to catch breakage after changes.
 
+India is not covered for now: its legal system is complex, rules vary widely by state, court backlogs are large, its rule-of-law ratings are poor, and accuracy would be hard to guarantee, so maintaining coverage would carry a high maintenance cost.
+
 | File | Scope |
 |---|---|
 | `jurisdictions/cn.md` | China (mainland) |

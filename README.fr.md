@@ -63,6 +63,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 **11 pays/régions et 20 playbooks prêts à l'emploi**, plus une porte de vérification des citations (`playbooks/citation-verification.md`) qui contrôle chaque texte, décision et délai par rapport aux sources officielles avant livraison, et 10 cas de régression fictifs dans `evals/` pour détecter les régressions après modification.
 
+L'Inde n'est pas couverte pour le moment : son système juridique est complexe, les règles varient fortement selon les États, l'arriéré judiciaire est important, ses évaluations en matière d'état de droit sont mauvaises et l'exactitude serait difficile à garantir, avec un coût de maintenance élevé.
+
 | Fichier | Portée |
 |---|---|
 | `jurisdictions/cn.md` | Chine (continentale) |
