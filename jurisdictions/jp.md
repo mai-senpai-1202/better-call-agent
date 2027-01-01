@@ -20,7 +20,7 @@
 - 法務省 Ministry of Justice: https://www.moj.go.jp
 - 検察庁 Public Prosecutors Office: https://www.kensatsu.go.jp ; 警察庁 National Police Agency: https://www.npa.go.jp
 - 法テラス Japan Legal Support Center: https://www.houterasu.or.jp (legal aid, duty lawyer routes)
-- 厚生労働省 MHLW: https://www.mhlw.go.jp (labour); 消費者庁 Consumer Affairs Agency: https://www.caa.go.jp (lending/consumer)
+- 厚生労働省 Ministry of Health, Labour and Welfare (MHLW): https://www.mhlw.go.jp (labour); 消費者庁 Consumer Affairs Agency: https://www.caa.go.jp (lending/consumer)
 
 ## Procedure stages & deadline concepts
 
@@ -78,7 +78,7 @@ Deadlines run from the warrant, detention order, judgment, or service document i
 | Risk | Trigger | Guardrail |
 |---|---|---|
 | Confession under custody pressure | Long daiyo kangoku detention, no counsel yet | Silence first, duty lawyer/counsel, check recording; sign nothing unread |
-| Jidan paid but not documented | Cash handed over, no 示談書 or victim statement | Written terms first, payment traceable, scope and wishes stated |
+| Jidan paid but not documented | Cash handed over, no 示談書 (jidan settlement agreement) or victim statement | Written terms first, payment traceable, scope and wishes stated |
 | Deadline missed | Short appeal, objection, or prescription windows (verify current day-count) | Calendar from the served document on day one, with buffer |
 | Saiban-in case underprepared | Concentrated trial, lay judges, oral proof | Sort issues and exhibits pre-trial; plain-language, visual presentation |
 | Kabarai-kin figure promised early | Estimate before transaction history/recalculation | History first, recalculate, verify prescription and lender status |

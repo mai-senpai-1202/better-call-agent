@@ -89,7 +89,7 @@ Use with the chosen jurisdiction file. Tax procedure is statutory and unforgivin
 - **US:** IRS exam → Appeals → Tax Court (prepayment) vs refund suit (pay first) is the core fork; accuracy and fraud penalties, reasonable-cause relief, offers in compromise, and collection due process hearings — verify current thresholds and rates.
 - **UK/EU:** HMRC enquiry / discovery assessment, appeal and postponement of tax, penalty suspension for careless errors; EU state-aid and VAT cross-border rules overlay national procedure. Interest harmonisation varies. Bottom line everywhere: no fabricated invoices, no destroyed records, no collusive testimony, no hidden accounts.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Assessment limitation: stale years and defective extensions can kill the adjustment outright.
 - Reconsideration-first + prepayment gate: the sequence itself is the trap — and the shield if used right.

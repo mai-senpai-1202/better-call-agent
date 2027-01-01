@@ -60,7 +60,7 @@ Use with the chosen jurisdiction file. Landlord–tenant law is intensely local:
 - **US:** state (sometimes city) law controls everything: eviction notice types/periods, deposit caps and return deadlines with possible multiple-damage penalties, habitability and retaliation rules — verify state and city. Some cities add rent control and just-cause eviction limits.
 - **UK:** assured shorthold tenancies historically split into no-fault (Section 21 concept) and fault-based (Section 8 concept) routes, with deposit protection in an authorized scheme and strict notice validity — this area has been under reform, so verify current law before relying on either route.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Notice validity: wrong form/period/service voids eviction notices in strict systems.
 - Deposit protection & deadlines: late protection/return triggers penalties in many jurisdictions.

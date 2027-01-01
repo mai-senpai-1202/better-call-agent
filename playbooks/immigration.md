@@ -85,7 +85,7 @@ Use with the chosen jurisdiction file. Immigration is the most jurisdiction-boun
 - **UK:** points-based work routes with licensed sponsors and salary thresholds; appeal rights mainly for protection and human-rights claims, administrative review for points-based refusals; family-route financial requirement and 10-year private-life route concepts — verify current figures.
 - **EU:** Schengen short-stay rules vs member-state long-stay competence; Dublin responsibility-allocation for asylum, EU family-reunification directive with national variations, Blue Card for highly skilled workers. The deciding state determines the procedure. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no sham marriages or employment.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Ignored evidence / wrong threshold: caseworking error is the fastest administrative-review win.
 - Suspensive vs non-suspensive appeal: whether you can stay while fighting changes everything.

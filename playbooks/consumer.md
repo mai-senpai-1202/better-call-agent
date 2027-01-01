@@ -67,7 +67,7 @@ Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing
 - Platform advance-compensation and seller-disclosure duties differ by platform terms and local e-commerce law.
 - Prepaid-card regulation (filing, fund custody, single-card limits) and criminal thresholds for absconding merchants vary; check the regulator's current rules. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no unlawful collection tactics.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Fraud-multiplier eligibility: 'fraud' vs mere breach — and the minor-labelling carve-out both ways.
 - Platform advance-compensation & seller disclosure: the platform's duties are a second pocket.

@@ -66,7 +66,7 @@ Use with the chosen jurisdiction file. Family law is intensely local: property r
 - Protection orders may sit in criminal, civil, or family courts with different standards of proof — verify route and duration.
 - Recognition of foreign marriages/divorces, and cross-border child removal rules, are specialist territory; get local advice before moving children or assets across borders.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Property characterization: pre-marital, gifted, inherited, commingled — tracing beats arguing.
 - Disclosure duties: incomplete financial disclosure can reopen settlements where rules allow.

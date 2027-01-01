@@ -63,7 +63,7 @@ Use with the chosen jurisdiction file. Limitation periods, interest rules, prese
 - Interest caps, penalty reduction, and guarantor protection rules are local; usury may void more than the excess.
 - Dishonest-debtor lists, travel/consumption restrictions, and wage-garnishment limits exist only in some systems — verify before citing them.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Assignment chain: debt buyers must prove every link and the balance build-up.
 - Limitation & restart events: last payment/acknowledgment dates decide life or death of the claim.

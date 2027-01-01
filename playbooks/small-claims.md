@@ -69,7 +69,7 @@ Use with the chosen jurisdiction file. Small-claims limits, filing fees, service
 - **US:** small claims is state/county-level: caps, lawyer bans or limits, mediation requirements, and appeal rights (sometimes a fresh trial in a higher court) all vary — verify. Collecting is the claimant's job: garnishment and levy rules are state-specific.
 - **UK:** the small claims track sits inside the county court (concept cap in the low five figures — verify), costs recovery is tightly limited, and mediation is actively encouraged/required in many cases — verify. Enforcement options include bailiffs, attachment of earnings, and charging orders — verify which fits the debtor.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Service defects: most default judgments die on bad service — check before paying.
 - Limitation & claim-splitting: stale or split claims get struck.

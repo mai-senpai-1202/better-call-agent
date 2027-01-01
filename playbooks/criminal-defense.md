@@ -54,7 +54,7 @@ Present, in writing: trial win probability drivers, plea offer terms, sentencing
 | Social media | Nothing about the case, ever |
 | Missed deadlines | Deadline calendar from day one, with reminders |
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Custody/speedy-trial clocks: every day of delay they caused is leverage, sometimes release.
 - Element audit: intent/knowledge is usually the thinnest element — make them prove the mind, not just the act.

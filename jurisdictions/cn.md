@@ -1,82 +1,82 @@
-# 中国（大陆）— China (mainland)
+# China (mainland) — 中国（大陆）
 
-> 加载条件：用户选择中国，或案情地点在中国大陆。只用中国法分析，不混入他国规则。
-> 条文必须查现行官方文本；本文件是工作框架，不是条文汇编。查不到标「未证实」。
+> Loading condition: the user selects China, or the facts are located in mainland China. Analyse using Chinese law only; do not mix in rules from other countries.
+> Statutory text must be checked against the current official text; this file is a working framework, not a compilation of provisions. Mark anything that cannot be found as 「未证实」 (unverified).
 
-## 法域特点
+## Characteristics of the Jurisdiction
 
-- 成文法体系：法律（全国人大/常委会）→ 行政法规（国务院）→ 部门规章 → 地方性法规/规章；司法解释（最高法、最高检）具有实际约束力，办案必查。
-- 刑事：侦查（公安/监察/检察自侦）→ 审查起诉（检察院）→ 审判（法院）三阶段；认罪认罚从宽是核心变量，量刑协商空间主要在这里。
-- 行政：行政处罚、行政复议、行政诉讼三条线；很多「小事」（交通、治安）走行政程序，先分清是刑事、治安还是纯行政，定性决定一切。
-- 民事：立案登记、诉前调解普遍；证据规则强调书证、电子数据原始载体；诉讼时效一般 3 年（民法典），特殊时效另查 (verify current day-count against the statute in force)。
-- 地方差异真实存在：治安/交通裁量基准、赔偿标准（人身损害按受诉法院所在地标准）、执行力度各地不同，先问清事发地与管辖地。
+- Codified-law system: laws （全国人大/常委会， National People's Congress / its Standing Committee) → administrative regulations （国务院， State Council) → departmental rules → local regulations/rules; judicial interpretations （最高法、最高检， Supreme People's Court, Supreme People's Procuratorate) have practical binding force — always check them when handling a case.
+- Criminal: investigation （公安/监察/检察自侦， public security / supervision / procuratorate's own investigation) → review for prosecution （审查起诉， procuratorate) → trial （法院， court), three stages; 认罪认罚从宽 (leniency for pleading guilty and accepting punishment) is the core variable, and room for sentencing negotiation lies mainly there.
+- Administrative: three tracks — 行政处罚 (administrative penalty), 行政复议 (administrative reconsideration), 行政诉讼 (administrative litigation); many "minor matters" (traffic, public order) go through administrative procedure — first distinguish criminal, public-order （治安）, or purely administrative; characterization （定性） decides everything.
+- Civil: case filing by registration （立案登记）, pre-litigation mediation （诉前调解） is common; evidence rules emphasize documentary evidence and the original carrier of electronic data; the limitation period for actions is generally 3 years （民法典， Civil Code), special limitation periods to be checked separately (verify current day-count against the statute in force).
+- Local differences are real: discretionary benchmarks for public-order/traffic matters, compensation standards (personal injury per the standards of the place where the court hearing the case sits), and enforcement intensity vary by place — first establish where the incident occurred and where jurisdiction lies.
 
-## 官方来源（查条文只认这些）
+## Official Sources (for statutory text, rely only on these)
 
-- 国家法律法规数据库：https://flk.npc.gov.cn
-- 中国政府网法规库：https://www.gov.cn/zhengce
-- 最高人民法院：https://www.court.gov.cn（司法解释、指导性案例）
-- 最高人民检察院：https://www.spp.gov.cn
-- 中国裁判文书网：https://wenshu.court.gov.cn（同类判例，先查本省）
-- 人民法院案例库：https://rmfyalk.court.gov.cn
-- 公安部/交管：https://www.mps.gov.cn ；交通违法处理以各地交警官方渠道为准
-- 地方规定：事发地省级人大、政府、公安厅、高院官网
+- National Laws and Regulations Database （国家法律法规数据库）: https://flk.npc.gov.cn
+- China Government Website regulations library （中国政府网法规库）: https://www.gov.cn/zhengce
+- Supreme People's Court （最高人民法院）: https://www.court.gov.cn (judicial interpretations, guiding cases)
+- Supreme People's Procuratorate （最高人民检察院）: https://www.spp.gov.cn
+- China Judgments Online （中国裁判文书网）: https://wenshu.court.gov.cn (comparable precedents; check the home province first)
+- People's Court Case Database （人民法院案例库）: https://rmfyalk.court.gov.cn
+- Ministry of Public Security / traffic management （公安部/交管）: https://www.mps.gov.cn ; handling of traffic violations follows local traffic-police official channels
+- Local rules: official websites of the provincial people's congress, government, public security department, and higher people's court where the incident occurred
 
-## 刑事程序阶段与期限概念
+## Criminal Procedure Stages and Time-Limit Concepts
 
-| 阶段 | 关键动作 | 期限概念（查现行法核对） (verify current day-count against the statute in force) |
+| Stage | Key actions | Time-limit concepts (check against current law) (verify current day-count against the statute in force) |
 |---|---|---|
-| 立案/传唤 | 传唤、拘传、讯问笔录 | 传唤持续时间有法定上限 (verify current day-count against the statute in force)；讯问同步录音录像范围查规定 |
-| 拘留 | 刑事拘留、家属通知 | 拘留后提请批捕有期限（一般情形与流窜/多次/结伙情形不同） (verify current day-count against the statute in force) |
-| 逮捕 | 检察院审查批捕 | 批捕审查期限短 (verify current day-count against the statute in force)，律师意见要抢在这个窗口递 |
-| 侦查羁押 | 延长侦查羁押、取保候审/监视居住申请 | 羁押期限分段延长 (verify current day-count against the statute in force)，每段有批准主体 |
-| 审查起诉 | 阅卷、认罪认罚具结、量刑建议协商 | 审查起诉期限可退回补充侦查（次数有限） (verify current day-count against the statute in force) |
-| 审判 | 庭前会议、法庭调查、辩论、最后陈述 | 一审审限、上诉期限（判决/裁定不同） (verify current day-count against the statute in force) |
-| 执行/申诉 | 上诉、申诉、减刑假释 | 上诉期短，判决书送达日起算 (verify current day-count against the statute in force) |
+| 立案/传唤 (case filing / summons) | 传唤 (summons), 拘传 (compelled appearance), 讯问笔录 (interrogation record) | Duration of a summons has a statutory cap (verify current day-count against the statute in force); check the rules on the scope of simultaneous audio-video recording of interrogations |
+| 拘留 (detention) | 刑事拘留 (criminal detention), notification of family | After detention, requesting approval of arrest is time-limited (ordinary cases differ from itinerant / repeat / gang cases) (verify current day-count against the statute in force) |
+| 逮捕 (arrest) | Procuratorate review for approval of arrest （审查批捕） | The arrest-approval review period is short (verify current day-count against the statute in force); counsel's opinion must be submitted within this window |
+| 侦查羁押 (investigative custody) | Extension of investigative custody, application for 取保候审 (release on bail pending trial) / 监视居住 (residential surveillance) | Custody periods are extended in segments (verify current day-count against the statute in force), each segment with its own approving authority |
+| 审查起诉 (review for prosecution) | Reviewing the case file （阅卷）, 认罪认罚具结 (signing the guilty-plea affidavit), negotiating the sentencing recommendation （量刑建议） | The review-for-prosecution period may involve return for supplementary investigation （退回补充侦查， limited number of times) (verify current day-count against the statute in force) |
+| 审判 (trial) | Pre-trial conference （庭前会议）, court investigation （法庭调查）, debate （辩论）, final statement （最后陈述） | First-instance trial time limit, appeal period (different for judgments / rulings) (verify current day-count against the statute in force) |
+| 执行/申诉 (enforcement / petition) | Appeal （上诉）, petition （申诉）, commutation and parole （减刑假释） | The appeal period is short, counted from service of the judgment (verify current day-count against the statute in force) |
 
-期限一律以送达回证、拘留证、逮捕证等文书日期为准，不凭记忆报天数 (verify current day-count against the statute in force)；报给用户时写清起算日与到期日，并注明已查/未证实。
+Time limits are always based on the dates on documents such as the service receipt （送达回证）, detention warrant （拘留证）, and arrest warrant （逮捕证）; never report day counts from memory (verify current day-count against the statute in force); when reporting to the user, state the start date and expiry date clearly, and note whether verified / 未证实 (unverified).
 
-## 证据要点与排除角度
+## Evidence Points and Exclusion Angles
 
-- 非法证据排除：以刑讯逼供等非法方法收集的供述、违反法定程序收集且严重影响司法公正的物证/书证，是排除申请的主战场。申请时要指出具体方法、时间、人员、伤情/录像线索。
-- 讯问笔录：核对讯问时间、地点、讯问人、同步录音录像是否完整；笔录与录像不一致处逐条挑。
-- 鉴定意见：鉴定机构/人员资质、检材来源与保管链、鉴定方法标准、是否超范围鉴定；伤情、血醇、毒物、价格鉴定都是高频争议点，可申请重新鉴定/补充鉴定。
-- 电子数据：原始载体、提取过程、哈希/完整性、是否完整提取（只截对己方有利片段是常见破绽）。
-- 证人证言：利害关系、感知条件（距离/光线/醉酒）、前后矛盾、是否被诱导；关键证人申请出庭。
-- 辨认、搜查、扣押：程序文书是否齐全、见证人、清单与实物是否一致。
-- 认罪认罚：自愿性、量刑建议是否明显不当、具结时律师是否在场；签之前把量刑区间谈清，签之后反悔成本高，先讲明。
+- 非法证据排除 (exclusion of illegally obtained evidence): confessions obtained by illegal methods such as torture to extract a confession （刑讯逼供）, and physical/documentary evidence collected in violation of statutory procedure that seriously affects judicial fairness, are the main battleground for exclusion applications. An application must identify the specific method, time, persons, and injury / video leads.
+- 讯问笔录 (interrogation record): check interrogation time, place, interrogators, and whether simultaneous audio-video recording is complete; pick out every inconsistency between the record and the recording.
+- 鉴定意见 (expert opinion): qualifications of the appraisal institution/personnel, source and chain of custody of samples, appraisal method standards, whether the appraisal exceeds its scope; injury, blood-alcohol, toxicology, and price appraisals are frequent points of dispute — a re-appraisal / supplementary appraisal may be requested.
+- 电子数据 (electronic data): original carrier, extraction process, hash / integrity, whether extraction was complete (extracting only fragments favourable to one's own side is a common flaw).
+- 证人证言 (witness testimony): interest relationships, perception conditions (distance / lighting / intoxication), inconsistencies, whether the witness was led; apply for key witnesses to appear in court.
+- 辨认、搜查、扣押 (identification, search, seizure): whether procedural documents are complete, witnesses present, and whether the inventory matches the physical items.
+- 认罪认罚 (pleading guilty and accepting punishment): voluntariness, whether the sentencing recommendation is clearly improper, whether counsel was present at signing （具结）; settle the sentencing range before signing — the cost of reneging after signing is high, so explain this first.
 
-## 常见辩护/降级角度清单
+## Checklist of Common Defence / Downgrading Angles
 
-1. 定性降级：故意↔过失、诈骗↔民事纠纷、寻衅滋事↔普通纠纷、危险驾驶的情节显著轻微、盗窃数额门槛、职务侵占↔挪用。
-2. 数额/情节重算：涉案金额、伤情等级、酒精含量、超速比例——逐项复核原始数据，门槛附近一分之差就是一档。
-3. 主从犯、未遂/中止、自首、坦白、立功、退赃退赔、谅解书、初犯偶犯、未成年/老年/怀孕——量刑情节逐个落实证据，不空喊。
-4. 程序违法：超期羁押、违法搜查扣押、讯问无同步录像、鉴定程序瑕疵——能排除的排除，不能排除的压证明力。
-5. 证据不足：孤证定案、言词证据互相矛盾、关键物证缺失——疑罪从无是原则，落到具体哪一环断链。
-6. 行政先行处理已处罚的，刑事/行政衔接与折抵问题。
-7. 治安案件：处罚幅度裁量、听证权利（较大数额罚款等）、复议诉讼期限 (verify current day-count against the statute in force)、暂缓执行申请。
+1. Downgrading characterization （定性降级）: intent ↔ negligence （故意↔过失）, fraud ↔ civil dispute （诈骗↔民事纠纷）, picking quarrels and provoking trouble ↔ ordinary dispute （寻衅滋事↔普通纠纷）, clearly minor circumstances in dangerous driving （危险驾驶）, theft amount thresholds （盗窃数额门槛）, embezzlement by an employee ↔ misappropriation （职务侵占↔挪用）.
+2. Recalculating amounts / circumstances: amount involved, injury grade, alcohol content, speeding ratio — recheck the raw data item by item; near a threshold, a hair's difference is a whole tier.
+3. Principal vs. accomplice （主从犯）, attempt / discontinuation （未遂/中止）, voluntary surrender （自首）, truthful confession （坦白）, meritorious service （立功）, returning illicit gains / compensation （退赃退赔）, letter of forgiveness （谅解书）, first-time / incidental offender （初犯偶犯）, minor / elderly / pregnant — evidence each sentencing circumstance one by one; do not just shout slogans.
+4. Procedural violations: overdue custody （超期羁押）, illegal search and seizure, interrogation without simultaneous recording, defects in appraisal procedure — exclude what can be excluded; where exclusion fails, attack probative weight.
+5. Insufficient evidence: conviction on a lone piece of evidence （孤证定案）, mutually contradictory verbal evidence, missing key physical evidence — 疑罪从无 (in dubio pro reo; doubt favours the accused) is the principle; pinpoint exactly which link in the chain breaks.
+6. Where administrative handling has already imposed a penalty first, the interface between criminal / administrative liability and crediting （折抵） of penalties already served.
+7. Public-order cases （治安案件）: discretion in penalty range, right to a hearing （听证， e.g. for larger fines), reconsideration and litigation deadlines (verify current day-count against the statute in force), application for suspension of enforcement （暂缓执行）.
 
-## 话术示例
+## Example Wording
 
-- 被传唤/讯问时：「我配合调查。如实陈述我知道的事实，不清楚的我不会猜。笔录我看完再签，有出入请当场更正。」
-- 不签认罪认罚具结前：「量刑建议的依据和区间请书面说明，我需要和律师/家人商量后再决定是否具结。」
-- 对交警/行政执法：「请出示执法证件和处罚依据。我对事实/程序有异议，要求记录在案，并告知我复议和诉讼的权利与期限。」 (verify current day-count against the statute in force)
-- 谈赔偿谅解：「赔偿我们愿意谈，但金额要按法定项目逐项算，谅解书在款项付清/分期协议签完后出具，一次写清不留尾巴。」
-- 永远不说：猜测性供述、替别人揽责、「私了别报警」式串供安排、任何与事实不符的陈述。
+- When summoned / interrogated: "I will cooperate with the investigation. I will state truthfully the facts I know; I will not guess at what I do not know. I will read the record before signing, and please correct any discrepancies on the spot." （「我配合调查。如实陈述我知道的事实，不清楚的我不会猜。笔录我看完再签，有出入请当场更正。」)
+- Before signing the 认罪认罚具结 (guilty-plea affidavit): "Please explain in writing the basis and range of the sentencing recommendation; I need to discuss it with my lawyer / family before deciding whether to sign." （「量刑建议的依据和区间请书面说明，我需要和律师/家人商量后再决定是否具结。」)
+- To traffic police / administrative law enforcement: "Please show your enforcement credentials and the basis for the penalty. I object to the facts / procedure and ask that this be recorded, and that you inform me of my rights and deadlines for reconsideration and litigation." （「请出示执法证件和处罚依据。我对事实/程序有异议，要求记录在案，并告知我复议和诉讼的权利与期限。」) (verify current day-count against the statute in force)
+- Negotiating compensation and forgiveness: "We are willing to discuss compensation, but the amount must be calculated item by item under the statutory heads; the 谅解书 (letter of forgiveness) will be issued after payment in full / after the instalment agreement is signed — settle it all at once, leaving no loose ends." （「赔偿我们愿意谈，但金额要按法定项目逐项算，谅解书在款项付清/分期协议签完后出具，一次写清不留尾巴。」)
+- Never say: speculative confessions, taking the blame for others, "settle privately, don't call the police" （「私了别报警」) style collusion arrangements, or any statement inconsistent with the facts.
 
-## 文书结构
+## Document Structures
 
-- 取保候审申请书：申请人与关系→涉嫌罪名与阶段→不符合逮捕条件/可取保理由（情节、证据固定、无社会危险性、保证人/保证金）→请求事项→附件（身份、病历、谅解等）。
-- 法律意见书（批捕/起诉阶段）：案情简述→定性意见→证据问题清单→量刑情节→处理建议（不批捕/不起诉/缓刑等）。
-- 行政复议申请书：申请人/被申请人→复议请求→事实与理由（事实不清/程序违法/适用依据错误/裁量不当）→证据目录→期限内提交证明 (verify current day-count against the statute in force)。
-- 民事答辩状：对诉请逐项回应→事实抗辩→时效抗辩 (verify current day-count against the statute in force)→证据质证意见→反诉与否。
+- 取保候审申请书 (application for release on bail pending trial): applicant and relationship → suspected offence and stage → reasons the arrest conditions are not met / bail is available (circumstances, evidence already fixed, no social danger, guarantor / bail money) → relief requested → attachments (identity, medical records, letter of forgiveness, etc.).
+- 法律意见书 (legal opinion letter, arrest-approval / prosecution stage): brief case summary → opinion on characterization → list of evidence problems → sentencing circumstances → recommended disposition (no arrest approval / non-prosecution / suspended sentence, etc.).
+- 行政复议申请书 (application for administrative reconsideration): applicant / respondent → reconsideration requests → facts and grounds (unclear facts / procedural violation / wrong basis applied / improper discretion) → evidence catalogue → proof of filing within the deadline (verify current day-count against the statute in force).
+- 民事答辩状 (civil statement of defence): respond to each claim item by item → factual defences → limitation-period defence (verify current day-count against the statute in force) → opinions on cross-examination of evidence → whether to counterclaim.
 
-## 风险表
+## Risk Table
 
-| 风险 | 触发点 | 防范 |
+| Risk | Trigger | Prevention |
 |---|---|---|
-| 认罪认罚签早了 | 量刑区间没谈清就具结 | 先阅卷/听取量刑建议依据，再决定 |
-| 笔录签字不看 | 讯问笔录与口述出入 | 逐页看、改、捺印确认更正 |
-| 期限错过 | 上诉、复议、诉讼期限短 (verify current day-count against the statute in force) | 文书送达日当天记入日历，留提前量 |
-| 谅解书先出款未清 | 对方拿谅解不付款/反悔 | 款清或协议公证后再出具 |
-| 地方裁量误判 | 用外地标准估本地处罚 | 查事发地裁量基准与同类判例 |
+| Signing 认罪认罚 (guilty plea) too early | Signing the affidavit before the sentencing range is settled | First review the file / hear the basis for the sentencing recommendation, then decide |
+| Signing the record without reading it | Discrepancies between the interrogation record and what was said | Read page by page, amend, and fingerprint-confirm （捺印） the corrections |
+| Missing a deadline | Appeal, reconsideration, and litigation deadlines are short (verify current day-count against the statute in force) | Enter the document service date in the calendar that same day, leaving a buffer |
+| Letter of forgiveness issued before payment is complete | The other side takes the 谅解书 (letter of forgiveness) and does not pay / reneges | Issue it only after payment in full or notarization of the agreement |
+| Misjudging local discretion | Estimating a local penalty using another place's standards | Check the discretionary benchmarks and comparable precedents where the incident occurred |

@@ -2,37 +2,37 @@
 
 > All persons and facts are fictional. Numbers are illustrative; in real use, verify current rules from official sources.
 
-**User:** 我在高速上被拍超速，说限速100我开到132，要罚款扣分。我觉得当时那段路限速牌不清楚，能申诉吗？
+**User:** I was photographed speeding on the expressway. They say the speed limit was 100 and I was driving at 132, and I face a fine and demerit points. I think the speed-limit signs on that stretch were unclear. Can I appeal?
 
 **Agent:**
-先定法域：你选的是中国，我按中国法、加载交通 playbook。提醒一句：我不是执业律师，这是帮你理清思路和准备材料，处罚决定书上的复议/诉讼期限以文书为准，别错过。
+First, let us fix the jurisdiction: you have chosen China, so I will apply Chinese law and load the traffic playbook. A reminder: I am not a practising lawyer; this is to help you clarify your thinking and prepare materials. The deadlines for 复议 (fùyì, administrative reconsideration) and 诉讼 (sùsòng, administrative litigation) are as stated on the 处罚决定书 (chǔfá juédìngshū, penalty decision notice) — do not miss them.
 
-一句话判断：超速 32% 这一档，申诉空间不在「开得不快」，在三件事——限速是否有效设立、测速是否规范、文书程序是否合法。先把事实钉死，我需要：
+One-sentence assessment: at 32% over the limit, the room for appeal does not lie in "I wasn't driving fast", but in three things — whether the speed limit was validly established, whether the speed measurement was compliant, and whether the documentary procedure was lawful. First, let us pin down the facts. I need:
 
-1. 处罚决定书/违法处理通知的照片：违法时间、地点（高速名称+桩号）、记录方式（区间测速还是定点）、拟处罚内容。
-2. 那段路你记得的限速标志情况：有没有施工、临时限速、标志被遮挡？行车记录仪视频还在不在？先导出保存，别被循环覆盖。
-3. 车是不是你本人开的？驾驶证当前记分多少？
+1. A photo of the penalty decision notice / 违法处理通知 (wéifǎ chǔlǐ tōngzhī, notice for handling a traffic violation): the time and place of the violation (expressway name + 桩号 (zhuānghào, kilometre marker / stake number)), the recording method (区间测速 (qūjiān cèsù, section speed enforcement, i.e. average-speed enforcement over a stretch) or 定点测速 (dìngdiǎn cèsù, fixed-point speed measurement)), and the proposed penalty.
+2. What you remember about the speed-limit signs on that stretch: was there construction, a temporary speed limit, or an obscured sign? Is the dashcam video still available? Export and save it first, before it is overwritten by loop recording.
+3. Were you the driver yourself? How many demerit points are currently on your 驾驶证 (jiàshǐzhèng, driving licence)?
 
-**User:** 是区间测速，通知上写的。行车记录仪视频还在，好像有个施工牌。驾照现在0分。
+**User:** It was section speed enforcement, as stated on the notice. The dashcam video is still there, and there seems to be a construction sign. My licence currently has 0 points.
 
 **Agent:**
-好，区间测速的打法和定点不一样：它算的是区间平均速度，你中途停没停、区间起止点标志是否齐全、设备检定是否在有效期，都是核查点。
+Good — the approach for section speed enforcement differs from fixed-point measurement: it calculates the average speed over the section, so whether you stopped midway, whether the signs at the start and end of the section were complete, and whether the equipment calibration was within its validity period are all points to check.
 
-角度按顺序来：
+Take the angles in order:
 
-1. **先核数据**：要求查看违法记录的原始信息——区间起止时间、里程、计算出的平均速度。平均 132 意味着全程都快；如果记录仪显示你中途在服务区停过，数据对不上就是硬伤。
-2. **限速设立**：施工路段临时限速要有相应的审批和标志设置；标志缺失、被遮挡、与通知所写限速不一致，拍下来留证（注意安全，别在高速上停车拍照，事后用记录仪帧图+地图街景佐证）。
-3. **设备检定**：测速设备须经检定合格并在有效期内，你有权要求查看检定信息；拿不到或过期，证据效力打折。
-4. **程序**：通知送达是否及时、告知权利是否完整。
+1. **Check the data first**: ask to see the original information for the violation record — the start and end times for the section, the distance, and the calculated average speed. An average of 132 means you were fast the whole way; if the dashcam shows you stopped at a service area midway, a mismatch in the data is a hard flaw.
+2. **Establishment of the speed limit**: a temporary speed limit on a construction stretch requires the corresponding approval and sign placement; if signs were missing, obscured, or inconsistent with the limit stated on the notice, photograph them as evidence (mind safety — do not stop on the expressway to take photos; afterwards, corroborate with dashcam frames plus map street-view imagery).
+3. **Equipment calibration**: speed-measurement equipment must have passed 检定 (jiǎndìng, metrological verification / calibration) and be within its validity period, and you have the right to ask to see the calibration information; if it cannot be produced or has expired, the evidential weight is reduced.
+4. **Procedure**: whether the notice was served in a timely manner and whether notification of your rights was complete.
 
-话术（去交警队处理窗口或线上申诉时）：
-> 「我对这条违法记录有异议，申请核查：请提供区间测速的起止时间、里程和原始记录，以及设备检定合格证明。当时该路段有施工标志，限速标志设置情况请一并核查。核查结果请书面告知。」
+Wording (at the traffic-police processing window or when appealing online):
+> "I object to this violation record and apply for a check: please provide the start and end times, distance, and original record for the section speed enforcement, as well as the equipment's certificate of calibration. There was a construction sign on that stretch at the time; please also check the placement of the speed-limit signs. Please inform me of the result of the check in writing."
 
-不要说：「我平时开车很稳」「赶时间才快」——这些是自认，没用还添堵。
+Do not say: "I usually drive very steadily" or "I was in a hurry, that's why I was fast" — these are admissions; they are useless and only add trouble.
 
-风险与期限：
-- 最好结果：记录撤销，不罚款不记分。
-- 常见结果：核查无误，维持处罚；0 分在身，记分后果可控，但别拖到逾期产生滞纳金/影响年检（具体规则查当地规定，未证实前别引用数字）。
-- 期限：陈述申辩、复议、诉讼的期限以决定书载明为准，今天就把到期日写进日历，提前 3 天动手。
+Risks and deadlines:
+- Best outcome: the record is cancelled, with no fine and no demerit points.
+- Common outcome: the check finds no error and the penalty stands; with 0 points currently, the consequences of the points are manageable, but do not drag it out until it becomes overdue and generates 滞纳金 (zhìnàjīn, late-payment surcharge) or affects the 年检 (niánjiǎn, annual vehicle inspection) (check the specific local rules; do not cite figures before verifying them).
+- Deadlines: the deadlines for 陈述申辩 (chénshù shēnbiàn, statement and defence, i.e. the right to be heard before a penalty), administrative reconsideration, and litigation are as stated on the decision notice. Put the due date in your calendar today and start three days early.
 
-下一步：先把通知照片和记录仪视频导出发我，我帮你逐项对数据，再写申诉材料提纲。
+Next step: first export and send me a photo of the notice and the dashcam video. I will help you check the data item by item, then draft an outline for the appeal materials.

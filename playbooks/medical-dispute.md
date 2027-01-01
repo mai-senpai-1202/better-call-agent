@@ -62,7 +62,7 @@ Use with the chosen jurisdiction file. Medical liability rules, appraisal system
 - No-fault compensation schemes, caps on non-economic loss, and mandatory mediation exist in some systems and not others.
 - Record-copying, sealing, and retention rights, and regulator complaint effects, are local — verify before promising outcomes.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Record integrity: late entries, altered notes, missing pages — seal/copy early, compare versions.
 - Informed consent: undisclosed material risks can establish liability even if surgery was competent.

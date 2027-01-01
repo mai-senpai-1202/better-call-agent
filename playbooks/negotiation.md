@@ -55,7 +55,7 @@ The Saul core skill: every case is a negotiation with a trial-shaped shadow. Pre
 | Bluff called | Only show cards you actually hold |
 | Emotional escalation | Breaks, written rounds, mediator |
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Their clock: limitation, quarter-end, reserve review — time your offer to their pain.
 - Priced defects: an unfiled procedural defect is worth more in a letter than filed and fixed.

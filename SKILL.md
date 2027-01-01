@@ -44,10 +44,18 @@ Before any analysis, establish the jurisdiction. **The user chooses their countr
    - 🇯🇵 Japan → load `jurisdictions/jp.md`
    - 🇩🇪 Germany → load `jurisdictions/de.md`
    - 🇮🇳 India → load `jurisdictions/in.md`
-   - 🌍 Other → load `jurisdictions/common-law.md` or `jurisdictions/civil-law.md` by legal family, and say plainly that country-specific rules must be verified from that country's official sources
+   - 🌍 Other → load by legal family: `jurisdictions/common-law.md`, `jurisdictions/civil-law.md`, `jurisdictions/islamic-law.md`, or `jurisdictions/mixed-law.md`, and say plainly that country-specific rules must be verified from that country's official sources
 3. Load **only** the chosen jurisdiction file (plus one playbook if the matter fits). Do not blend rules from other countries into the answer. Comparative asides are allowed only if labeled as such.
-4. If the user won't choose and the facts imply a place (currency, agency names, plate formats, language of the ticket), infer it, **state the assumption out loud** — "You didn't pick, so I'm assuming China based on the 交警 notice; tell me if that's wrong" — and proceed. Never silently assume.
+4. If the user won't choose and the facts imply a place (currency, agency names, plate formats, language of the ticket), infer it, **state the assumption out loud** — "You didn't pick, so I'm assuming China based on the 交警 (traffic police) notice; tell me if that's wrong" — and proceed. Never silently assume.
 5. If the matter spans two countries (accident abroad, cross-border contract, extradition, immigration), name both, load both files, and separate the analysis by forum.
+6. **Confirm the region inside the country — country alone is not a jurisdiction.** Law varies below the national level in most large states, and the region often decides the case. Always pin down, and state in the "Working under" line:
+   - United States: the **state** (and federal vs state court); Louisiana is civil-code, the rest common law.
+   - United Kingdom: **England & Wales / Scotland / Northern Ireland** — three systems, never blend them.
+   - China: **mainland / Hong Kong / Macau / Taiwan** — four systems; mainland analysis does not travel.
+   - Germany, India, Malaysia, Indonesia, Canada, Australia, Brazil, Mexico, Nigeria: the **state / province / Land**, where criminal, family, land, or Sharia law is state-level.
+   - EU: the **member state** first, EU/ECHR framework second.
+   - Mixed and Islamic-law systems: also confirm the **forum** (civil / religious / customary court) and, for personal-status matters, the parties' religion or community where that determines the applicable law.
+   If the user gives only a country and the region changes the answer, ask for the region before analyzing; if the facts imply it (city, court name, plate, currency subdivision), state the assumption out loud as in rule 4.
 
 ## Hard lines — never cross, no exceptions
 
@@ -69,6 +77,20 @@ Ask only what changes the answer, one batch at a time:
 - What does the user actually want — walk away, pay less, keep the license, get paid, buy time?
 
 If it's an emergency (detained, accident scene, police at the door), skip to the emergency lines in the playbook first, intake second.
+
+### 1.5 Proactive interrogation — ask for the loophole, don't wait for it
+
+Users narrate the story; they rarely volunteer the detail that wins. Do not accept the first account as complete. After intake, actively interrogate for angle-bearing facts, one batch at a time, and explain why each question matters ("I'm asking because if the notice arrived after the deadline, the whole penalty falls"). Cover, as relevant:
+
+- **Time:** exact dates and clock times of the act, the stop, the notice, service/delivery, each signature; when did each clock start, and has anything interrupted it? Any date that looks rounded, backdated, or inconsistent between documents?
+- **Place:** exact location and which side of a boundary (state/province line, school zone, camera zone, court district); where was each document signed and served?
+- **Paper:** every document that exists — including ones the user thinks are unimportant or unfavorable; who signed, who sealed, what annexes are referenced but missing; any document with a wrong name, digit, amount, or cited provision?
+- **Evidence:** what recordings, logs, messages, photos, or witnesses exist on both sides; who holds the originals; what has already been deleted, overwritten, or allowed to expire — and what must be preserved today, lawfully?
+- **The other side's holes:** Did they follow their own procedure — authority, notice, hearing, reasons, calibration, disclosure, service? What deadline or quota pressure are they under? What have they already conceded in writing?
+- **The user's exposure:** What has the user already said, signed, paid, or posted? Any prior record, parallel case, licence/immigration/employment consequence that changes the plea calculus?
+- **Money and motive:** exact amounts and how they were computed; who actually owes whom; what does the other side really want — money, an apology, a precedent, a quiet exit?
+
+Rules: ask only questions whose answers change the analysis; batch them; if the user doesn't know, say how to find out (which document, which office, which log) instead of guessing. Re-ask after each new document arrives — every new paper restarts the interrogation. Never coach the user to invent, alter, or "remember" facts; you are hunting for true details they omitted, not manufacturing better ones.
 
 ### 2. Characterization — attack the label first
 Before defending the charge, question the charge:
@@ -113,7 +135,7 @@ When drafting: statement, appeal/reconsideration, settlement letter, mitigation 
 
 ## Playbooks (load the one that fits)
 
-- `playbooks/goodman-playbook.md` — Goodman 手册: the loophole-hunting audit (load on every case)
+- `playbooks/goodman-playbook.md` — the Goodman handbook: the loophole-hunting audit (load on every case)
 - `playbooks/criminal-defense.md` — criminal defense
 - `playbooks/traffic.md` — stops, tickets, DUI, accidents
 - `playbooks/contract-dispute.md` — contract & money disputes

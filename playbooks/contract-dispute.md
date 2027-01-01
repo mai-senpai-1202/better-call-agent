@@ -49,7 +49,7 @@ Use with the chosen jurisdiction file. Civil law rewards the party with the bett
 | Privilege mistakes | Label settlement letters correctly per local rules |
 | Oral side-deals | Confirm every agreement in writing same day |
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Incorporation: was the harsh clause (arbitration, penalty, jurisdiction) ever validly brought to attention?
 - Annexes & versions: missing/unsigned annexes and swapped price schedules unravel their number.

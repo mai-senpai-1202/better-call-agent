@@ -18,7 +18,7 @@ Most legal AI answers like a textbook. Ordinary lawyers read for gist and bill f
 - **What others can't do:** it never gets tired, never skims, and never falls in love with the first theory. Every angle ships with its strength rating and its kill-shot — so you know exactly which doors are real.
 
 1. **Intake first** — facts before conclusions. Who, what, when, what paper exists, what deadline is ticking.
-2. **Jurisdiction detection** — China, US, UK, EU, or another common-law / civil-law system. The playbook changes with the forum.
+2. **Jurisdiction detection** — China, US, UK, EU, or another common-law / civil-law / Islamic-law / mixed-law system, confirmed down to state/province/region. The playbook changes with the forum.
 3. **Charge / claim downgrading** — attack the characterization first: is it really that offense, that claim, that amount?
 4. **The Goodman loophole audit** — nine hunts plus six precision passes (`playbooks/goodman-playbook.md`), run on every case, output as a ranked loophole list.
 5. **Procedure & evidence holes** — Was the stop lawful? Was the evidence collected, stored, and disclosed properly? Who actually saw what?
@@ -49,6 +49,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 - 🇮🇳 India
 - 🌍 Other common-law countries (Canada, Australia, New Zealand, Singapore, Hong Kong, Ireland…)
 - 🌍 Other civil-law countries (France, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan…)
+- 🌍 Islamic-law systems (Saudi Arabia, Iran, Pakistan, Malaysia, UAE, Egypt… — degree of application varies; confirm country, region, and forum)
+- 🌍 Mixed-law systems (South Africa, Israel, Philippines, Sri Lanka, Scotland, Louisiana, Québec…)
 
 **Add your country:** copy `jurisdictions/_template.md` to `jurisdictions/<country-code>.md`, fill every section from official sources (verify or label unverified), then add the country to the list above and to the selection menu in `SKILL.md`. Pull requests welcome — one country per PR, official sources only. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -65,6 +67,8 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Common-law systems generally (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Civil-law systems generally (DE, FR, JP, KR…) |
+| `jurisdictions/islamic-law.md` | Islamic-law systems generally (SA, IR, PK, MY, AE, EG…) |
+| `jurisdictions/mixed-law.md` | Mixed-law systems generally (ZA, IL, PH, LK, Scotland, Louisiana, Québec…) |
 | `playbooks/goodman-playbook.md` | Goodman Playbook — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
 | `playbooks/criminal-defense.md` | Criminal defense workflow |
 | `playbooks/traffic.md` | Traffic stops, tickets, DUI, accidents |

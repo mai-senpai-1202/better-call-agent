@@ -2,45 +2,45 @@
 
 > All persons and facts are fictional. Amounts, rates, and deadlines are illustrative concepts; in real use, verify the current interest-rate cap, limitation period, and filing rules from official sources. Do not fabricate, alter, or backdate any IOU, transfer record, or chat log.
 
-**User:** 朋友李明（虚构）三年前向我借了20万，说周转一下。借条是他手写的，只写了小写金额，签名看着像他签的。当时我转了17万到他卡上，另外3万给的现金。现在他不还了，还说只借了17万。我能告吗？
+**User:** My friend Li Ming (李明, fictional) borrowed 200,000 yuan from me three years ago, saying he needed it for short-term cash flow. The IOU was handwritten by him, with the amount written only in Arabic numerals, and the signature looks like his. At the time I transferred 170,000 yuan to his bank card and gave him the other 30,000 yuan in cash. Now he refuses to repay and says he only borrowed 170,000 yuan. Can I sue?
 
 **Agent:**
-先定法域：你选的是中国，我按中国法、加载合同 playbook。提醒一句：我不是执业律师，这是帮你理清证据和攻防，起诉期限、利息上限这类数字以现行官方规定为准，未核实前不引用具体条文编号和倍数。
+First, let us fix the jurisdiction: you have chosen China, so I will apply Chinese law and load the contract playbook. A reminder: I am not a practising lawyer; this is to help you clarify the evidence and the attack and defence. For figures such as the filing deadline and the interest cap, the current official rules prevail, and I will not cite specific article numbers or multiples before verifying them.
 
-一句话判断：这案子能不能打，不看借条写得多漂亮，看三条链能不能闭合——借款合意（借条）、实际交付（钱真的到了他手里）、未还清（还款记录对得上）。你现在 17 万转账是硬证据，3 万现金是软肋，对方大概率就咬住现金那部分。
+One-sentence assessment: whether this case can be fought does not depend on how nicely the 借条 (jiètiáo, IOU / loan note) is written, but on whether three chains can be closed — the agreement to lend (the IOU), actual delivery (the money really reached him), and non-repayment in full (the repayment records add up). Your 170,000-yuan transfer is hard evidence; the 30,000 yuan in cash is the weak point, and the other side will most likely latch onto the cash portion.
 
-先把事实钉死，我需要：
+First, let us pin down the facts. I need:
 
-1. 借条原件照片：大小写金额、借款人签名、落款日期、还款期限、利息约定、身份证号有没有写。
-2. 17 万转账凭证：银行流水或转账回单，备注写了什么（「借款」还是空白还是别的）。
-3. 3 万现金的任何痕迹：取款记录、当时在场的人、之后聊天里提没提过这 3 万。
-4. 这三年你催过没有：聊天记录、电话录音、他有没有还过一部分或承认过欠款。
+1. A photo of the original IOU: the amount in both 大写 (dàxiě, formal uppercase Chinese numerals used to prevent alteration) and 小写 (xiǎoxiě, Arabic numerals), the borrower's signature, the date, the repayment term, any interest agreement, and whether an ID number is written on it.
+2. Proof of the 170,000-yuan transfer: the bank statement or transfer receipt, and what the 备注 (bèizhù, transfer memo / remarks field) said ("loan", blank, or something else).
+3. Any trace of the 30,000 yuan in cash: a withdrawal record, anyone present at the time, and whether later chats mentioned this 30,000 yuan.
+4. Whether you have chased repayment over these three years: chat records, call recordings, and whether he repaid part of it or admitted the debt.
 
-**User:** 借条只有小写「200000」，没大写，签名是他签的，没写利息和还款日期。转账备注空白。现金是我从银行取的，有取款记录，没人证。去年微信里他说过「那20万我年底想办法」，但年底没还。
+**User:** The IOU only has the Arabic numerals "200000", with no formal uppercase amount. The signature is his, and no interest or repayment date was written. The transfer memo was blank. The cash was withdrawn by me from the bank; I have the withdrawal record, but no witness. Last year on WeChat he said, "I'll figure out that 200,000 by year-end," but he did not repay at year-end.
 
 **Agent:**
-好，这几样拼起来比你想的强。逐项攻防：
+Good — put together, these pieces are stronger than you think. Attack and defence, item by item:
 
-1. **借条瑕疵**：只有小写、没大写，不是借条就废了——金额以能相互印证的证据认定。对方若否认签名，举证和笔迹鉴定怎么走，verify 现行规则；原件千万保管好，只交复印件，原件开庭带去。没写利息、没写还款日期也不致命：利息怎么算、催告后从何时起算，按概念处理、具体标准 verify，别自己在诉状里编一个利率。
-2. **交付凭证**：17 万转账流水是交付的直接证据，备注空白只是少了个佐证，不推翻流水本身。3 万现金：取款记录只能证明你取了钱，不能单独证明给了他——要靠组合证据：取款时间与借条日期是否贴合、金额是否吻合、他那句微信「那20万我年底想办法」。这句自认是关键拼图，把聊天记录完整导出保存（带时间戳、别只截一张图、别删改上下文），原始载体别换机丢失。
-3. **砍头息核查**：先自查——20 万是不是足额交付，有没有预先扣掉利息或费用、实际到手少于借条金额。若有预扣，本金通常按实际交付金额认定（概念，具体规则 verify），诉请里主动按实际交付算，比被对方当庭揭穿强。你的情况是 17 万转账加 3 万现金，先把交付总额的证据链做实。
-4. **诉讼时效**：没写还款日期的，时效起算和催告的关系要核；他去年微信承认欠款并承诺年底还，这类承认/承诺可能构成时效中断的证据（概念，期限长度与中断情形 verify）。把每次催收、每次承认、每次部分还款都按时间排成表，时效这条线先算清再决定何时起诉，别拖过头。
-5. **利息上限**：约定利率有司法保护上限，超过部分通常不受保护（上限数值 verify 现行规定，不引用未核实的倍数）。没约定利息的，逾期利息主张也有规则口径；诉请把本金、利息分开列，超限部分别写进去，写了也会被砍，还显得不专业。
+1. **Defects in the IOU**: having only Arabic numerals and no formal uppercase amount does not make the IOU void — the amount is determined from evidence that corroborates each other. If the other side denies the signature, verify the current rules on how the burden of proof and 笔迹鉴定 (bǐjì jiàndìng, handwriting appraisal) proceed; keep the original safe at all costs, submit only a copy, and bring the original to the hearing. The absence of interest and a repayment date is not fatal either: how interest is calculated and from when it runs after a demand should be handled as concepts, with the specific standard to be verified — do not invent an interest rate in the 诉状 (sùzhuàng, statement of claim / complaint).
+2. **Proof of delivery**: the 170,000-yuan transfer statement is direct evidence of delivery; a blank memo merely means one piece of corroboration is missing, and does not overturn the statement itself. For the 30,000 yuan in cash: a withdrawal record only proves you withdrew the money, not by itself that you gave it to him — you need a combination of evidence: whether the withdrawal time fits the IOU date, whether the amounts match, and his WeChat message, "I'll figure out that 200,000 by year-end." That 自认 (zìrèn, admission against interest) is the key piece of the puzzle. Export and preserve the chat record in full (with timestamps; do not just screenshot one image and do not delete or alter the context), and do not lose the original carrier by changing phones.
+3. **Checking for 砍头息 (kǎntóuxī, upfront interest deduction, where interest is deducted from the principal before disbursement)**: check yourself first — was the 200,000 yuan delivered in full, or was interest or a fee deducted in advance so that the amount actually received was less than the amount on the IOU? If there was a prior deduction, the principal is usually determined by the amount actually delivered (concept; verify the specific rule). Claiming on the basis of actual delivery in your pleading is stronger than being exposed by the other side in court. In your case it is 170,000 yuan by transfer plus 30,000 yuan in cash, so first make the evidence chain for the total amount delivered solid.
+4. **诉讼时效 (sùsòng shíxiào, limitation period for civil claims)**: where no repayment date was written, the relationship between when the limitation period starts and a demand for repayment needs to be checked; his WeChat admission last year and promise to repay by year-end may constitute evidence of 时效中断 (shíxiào zhōngduàn, interruption / restarting of the limitation period) (concept; verify the length of the period and the circumstances that interrupt it). Arrange every demand, every admission, and every partial repayment in a table by date, work out the limitation timeline first, and only then decide when to sue — do not drag it out too long.
+5. **Interest cap**: an agreed interest rate is subject to a judicial-protection cap, and the excess is usually not protected (verify the cap figure under the current rules; do not cite unverified multiples). Where no interest was agreed, a claim for 逾期利息 (yúqī lìxī, overdue / default interest) also follows a regulatory standard; list principal and interest separately in the claim, and do not include any amount above the cap — if you do, it will be cut anyway and will look unprofessional.
 
-话术（起诉前最后一次正式催告，留痕发送）：
-> 「李明，关于你借款20万元一事（借条日期、转账17万元、现金3万元），请于收到本通知后合理期限内还款或提出书面还款计划。逾期我将依法起诉，利息及费用按法律规定主张。」
+Wording (the final formal demand before suing, sent in a way that leaves a record):
+> "Li Ming, regarding your borrowing of 200,000 yuan (IOU date, 170,000 yuan by transfer, 30,000 yuan in cash), please repay within a reasonable period after receiving this notice or propose a written repayment plan. If overdue, I will sue in accordance with the law and claim interest and costs as provided by law."
 
-不要说：「不还我就找人堵你」「我把借条改一下补个大写」——前者是违法催收，后者是造假，两条都是红线，一碰案子性质就变了。
+Do not say: "If you don't repay, I'll get people to block you" or "I'll alter the IOU to add the formal uppercase amount" — the former is unlawful debt collection, the latter is fabrication; both are red lines, and crossing either changes the nature of the case.
 
-和解结构（能谈先谈，谈成的写成书面协议）：
-- 本金确认数额写死（20 万还是双方认可的其他数），分期期数、每期金额、到期日列明。
-- 逾期一期未付，剩余全部提前到期并可直接起诉（条款效力 verify）。
-- 利息/违约金约定在上限以内，超限部分自愿放弃写清楚，免得整条被打掉。
-- 担保或保证人有就加上，签名捺印、身份证复印件附后；协议一式两份，原借条如何处理写明（结清前不交还原件）。
+Settlement structure (negotiate first if you can; put any agreement in writing):
+- Fix the confirmed principal amount in writing (200,000 yuan or another figure both sides accept), and list the number of instalments, the amount of each instalment, and the due dates.
+- If one instalment is overdue and unpaid, the entire remaining balance becomes due early and suit may be filed directly (verify the validity of such a clause).
+- Agree interest / 违约金 (wéiyuējīn, liquidated damages for breach) within the cap, and state clearly that any excess is voluntarily waived, so the whole clause is not struck down.
+- Add any 担保 (dānbǎo, security / guarantee) or 保证人 (bǎozhèngrén, guarantor) if available, with signature and fingerprint and a copy of the ID card attached; make the agreement in duplicate, and state how the original IOU is to be handled (do not return the original before settlement in full).
 
-风险与期限：
-- 最好结果：20 万本金全支持，利息按规则口径判，执行到位。
-- 常见结果：17 万转账部分稳，3 万现金靠微信自认加取款记录组合认定，成败看证据完整度；对方无财产时胜诉也可能执行难，起诉前先摸清他名下财产线索，保全是否值得做另行评估（费用与担保要求 verify）。
-- 最坏结果：现金部分不被认定，或时效抗辩成立——所以时效表先算、证据先保全，再谈起诉时机。
+Risks and deadlines:
+- Best outcome: the full 200,000-yuan principal is upheld, interest is awarded under the regulatory standard, and enforcement succeeds.
+- Common outcome: the 170,000-yuan transfer portion is solid; the 30,000 yuan in cash depends on the combination of the WeChat admission and the withdrawal record, and success turns on how complete the evidence is. If the other side has no assets, even winning may lead to 执行难 (zhíxíng nán, difficulty of enforcement), so before suing, first find out what assets he has, and separately assess whether 保全 (bǎquán, preservation measures / attachment of assets) is worthwhile (verify the fees and security requirements).
+- Worst outcome: the cash portion is not recognised, or a limitation-period defence succeeds — so calculate the limitation table first and preserve the evidence first, then discuss the timing of suit.
 
-下一步：把借条原件照片、17 万流水、取款记录、那段微信完整记录发我，我帮你排证据时间线和时效表，再定诉请金额与和解底线。
+Next step: send me a photo of the original IOU, the 170,000-yuan statement, the withdrawal record, and that complete WeChat record. I will help you arrange an evidence timeline and a limitation table, and then settle the amount to claim and your settlement bottom line.

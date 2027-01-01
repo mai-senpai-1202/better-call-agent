@@ -66,7 +66,7 @@ Use with the chosen jurisdiction file. Hearing triggers, filing windows, stay ru
 - Hearing triggers, request windows, reconsideration and litigation deadlines, and mandatory-first-step categories are statutory and local — verify current figures for the specific agency.
 - Discretion benchmarks are often published per agency/sector — obtain the current table. Stay criteria, security forms, surcharge rates, and instalment rules vary; confirm in writing. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no obstructing lawful enforcement.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Hearing rights: failure to offer a required hearing annuls penalties outright.
 - Notice & reasons defects: wrong provision, no reasons, unsigned decision — procedural kill shots.

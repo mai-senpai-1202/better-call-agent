@@ -82,7 +82,7 @@ Use with the chosen jurisdiction file. Registration systems, infringement tests,
 - **US:** trademark rights arise from use, registration adds presumptions; copyright statutory damages and fees usually require timely registration; fair use is open-ended and factor-based; patent post-grant review and fee-shifting for exceptional cases — verify.
 - **UK/EU:** registered rights dominate; EU-wide unitary rights vs national rights and Brexit-era UK clones need checking; fair dealing is category-based; groundless-threats liability and loser-pays costs change settlement math. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no false takedowns.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Non-use / abandonment: an unused registration is a cancellation target, not a weapon.
 - Descriptive & nominative fair use: naming or describing is not always infringing.

@@ -65,7 +65,7 @@ Use with the chosen jurisdiction file. Labor law is intensely local: forums, lim
 - Union/collective routes, legal aid, and fee-shifting differ; check cost exposure before filing.
 - Cross-border or platform/gig work: employment status is the threshold fight; verify classification tests locally.
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Employment-status fight: label vs reality — control, integration, exclusivity decide coverage.
 - Unwritten-contract penalties & overtime proof: payroll gaps and missing records cut against the employer in many systems.

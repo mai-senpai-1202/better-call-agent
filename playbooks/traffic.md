@@ -56,7 +56,7 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 | Insurer recorded statement unprepared | Written questions, prepared answers |
 | Nomination deadlines (camera tickets) | Calendar on receipt |
 
-## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `goodman-playbook.md`)
 
 - Device calibration & operator certification records: expired paper, dead reading.
 - Observation/operator procedure: skipped steps (observation period, signage, road markings) void tickets.

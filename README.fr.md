@@ -48,6 +48,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 - 🇯🇵 Japon
 - 🌍 Autres pays de common law (Canada, Australie, Nouvelle-Zélande, Singapour, Hong Kong, Inde, Irlande…)
 - 🌍 Autres pays de droit civil (Allemagne, France, Corée du Sud, Espagne, Italie, Pays-Bas, Brésil, Taïwan…)
+- 🌍 Systèmes de droit islamique (Arabie saoudite, Iran, Pakistan, Malaisie, Émirats arabes unis, Égypte… — degré d'application variable ; confirmer le pays, la région et la juridiction)
+- 🌍 Systèmes de droit mixte (Afrique du Sud, Israël, Philippines, Sri Lanka, Écosse, Louisiane, Québec…)
 
 **Ajoutez votre pays :** copiez `jurisdictions/_template.md` en `jurisdictions/<code-pays>.md`, remplissez chaque section à partir de sources officielles (vérifiez ou étiquetez non vérifié), puis ajoutez le pays à la liste ci-dessus et au menu de sélection dans `SKILL.md`. Pull requests bienvenues — un pays par PR, sources officielles uniquement.
 
@@ -64,6 +66,8 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `jurisdictions/in.md` | India |
 | `jurisdictions/common-law.md` | Systèmes de common law en général (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Systèmes de droit civil en général (DE, FR, JP, KR…) |
+| `jurisdictions/islamic-law.md` | Systèmes de droit islamique en général (SA, IR, PK, MY, AE, EG…) |
+| `jurisdictions/mixed-law.md` | Systèmes de droit mixte en général (ZA, IL, PH, LK, Écosse, Louisiane, Québec…) |
 | `playbooks/goodman-playbook.md` | Goodman 手册 — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
 | `playbooks/criminal-defense.md` | Flux de défense pénale |
 | `playbooks/traffic.md` | Contrôles routiers, contraventions, conduite en état d'ivresse, accidents |
