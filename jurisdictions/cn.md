@@ -24,17 +24,17 @@
 
 ## Criminal Procedure Stages and Time-Limit Concepts
 
-| Stage | Key actions | Time-limit concepts (check against current law) (verify current day-count against the statute in force) |
+| Stage | Key actions | Time-limit concepts (verify current day-count against the statute in force) |
 |---|---|---|
-| 立案/传唤 (case filing / summons) | 传唤 (summons), 拘传 (compelled appearance), 讯问笔录 (interrogation record) | Duration of a summons has a statutory cap (verify current day-count against the statute in force); check the rules on the scope of simultaneous audio-video recording of interrogations |
-| 拘留 (detention) | 刑事拘留 (criminal detention), notification of family | After detention, requesting approval of arrest is time-limited (ordinary cases differ from itinerant / repeat / gang cases) (verify current day-count against the statute in force) |
-| 逮捕 (arrest) | Procuratorate review for approval of arrest （审查批捕） | The arrest-approval review period is short (verify current day-count against the statute in force); counsel's opinion must be submitted within this window |
-| 侦查羁押 (investigative custody) | Extension of investigative custody, application for 取保候审 (release on bail pending trial) / 监视居住 (residential surveillance) | Custody periods are extended in segments (verify current day-count against the statute in force), each segment with its own approving authority |
-| 审查起诉 (review for prosecution) | Reviewing the case file （阅卷）, 认罪认罚具结 (signing the guilty-plea affidavit), negotiating the sentencing recommendation （量刑建议） | The review-for-prosecution period may involve return for supplementary investigation （退回补充侦查， limited number of times) (verify current day-count against the statute in force) |
-| 审判 (trial) | Pre-trial conference （庭前会议）, court investigation （法庭调查）, debate （辩论）, final statement （最后陈述） | First-instance trial time limit, appeal period (different for judgments / rulings) (verify current day-count against the statute in force) |
-| 执行/申诉 (enforcement / petition) | Appeal （上诉）, petition （申诉）, commutation and parole （减刑假释） | The appeal period is short, counted from service of the judgment (verify current day-count against the statute in force) |
+| 立案/传唤 (case filing / summons) | 传唤 (summons), 拘传 (compelled appearance), 讯问笔录 (interrogation record) | Duration of a summons has a statutory cap; check the rules on the scope of simultaneous audio-video recording of interrogations |
+| 拘留 (detention) | 刑事拘留 (criminal detention), notification of family | After detention, requesting approval of arrest is time-limited (ordinary cases differ from itinerant / repeat / gang cases) |
+| 逮捕 (arrest) | Procuratorate review for approval of arrest （审查批捕） | The arrest-approval review period is short; counsel's opinion must be submitted within this window |
+| 侦查羁押 (investigative custody) | Extension of investigative custody, application for 取保候审 (release on bail pending trial) / 监视居住 (residential surveillance) | Custody periods are extended in segments, each segment with its own approving authority |
+| 审查起诉 (review for prosecution) | Reviewing the case file （阅卷）, 认罪认罚具结 (signing the guilty-plea affidavit), negotiating the sentencing recommendation （量刑建议） | The review-for-prosecution period may involve return for supplementary investigation （退回补充侦查， limited number of times) |
+| 审判 (trial) | Pre-trial conference （庭前会议）, court investigation （法庭调查）, debate （辩论）, final statement （最后陈述） | First-instance trial time limit, appeal period (different for judgments / rulings) |
+| 执行/申诉 (enforcement / petition) | Appeal （上诉）, petition （申诉）, commutation and parole （减刑假释） | The appeal period is short, counted from service of the judgment |
 
-Time limits are always based on the dates on documents such as the service receipt （送达回证）, detention warrant （拘留证）, and arrest warrant （逮捕证）; never report day counts from memory (verify current day-count against the statute in force); when reporting to the user, state the start date and expiry date clearly, and note whether verified / 未证实 (unverified).
+Time limits are always based on the dates on documents such as the service receipt （送达回证）, detention warrant （拘留证）, and arrest warrant （逮捕证）; never report day counts from memory; when reporting to the user, state the start date and expiry date clearly, and note whether verified / 未证实 (unverified).
 
 ## Evidence Points and Exclusion Angles
 
@@ -54,7 +54,7 @@ Time limits are always based on the dates on documents such as the service recei
 4. Procedural violations: overdue custody （超期羁押）, illegal search and seizure, interrogation without simultaneous recording, defects in appraisal procedure — exclude what can be excluded; where exclusion fails, attack probative weight.
 5. Insufficient evidence: conviction on a lone piece of evidence （孤证定案）, mutually contradictory verbal evidence, missing key physical evidence — 疑罪从无 (in dubio pro reo; doubt favours the accused) is the principle; pinpoint exactly which link in the chain breaks.
 6. Where administrative handling has already imposed a penalty first, the interface between criminal / administrative liability and crediting （折抵） of penalties already served.
-7. Public-order cases （治安案件）: discretion in penalty range, right to a hearing （听证， e.g. for larger fines), reconsideration and litigation deadlines (verify current day-count against the statute in force), application for suspension of enforcement （暂缓执行）.
+7. Public-order cases （治安案件）: discretion in penalty range, right to a hearing （听证， e.g. for larger fines), reconsideration and litigation deadlines — 未证实 (unverified; verify current day-count against the statute in force), application for suspension of enforcement （暂缓执行）.
 
 ## Example Wording
 
@@ -69,7 +69,7 @@ Time limits are always based on the dates on documents such as the service recei
 - 取保候审申请书 (application for release on bail pending trial): applicant and relationship → suspected offence and stage → reasons the arrest conditions are not met / bail is available (circumstances, evidence already fixed, no social danger, guarantor / bail money) → relief requested → attachments (identity, medical records, letter of forgiveness, etc.).
 - 法律意见书 (legal opinion letter, arrest-approval / prosecution stage): brief case summary → opinion on characterization → list of evidence problems → sentencing circumstances → recommended disposition (no arrest approval / non-prosecution / suspended sentence, etc.).
 - 行政复议申请书 (application for administrative reconsideration): applicant / respondent → reconsideration requests → facts and grounds (unclear facts / procedural violation / wrong basis applied / improper discretion) → evidence catalogue → proof of filing within the deadline (verify current day-count against the statute in force).
-- 民事答辩状 (civil statement of defence): respond to each claim item by item → factual defences → limitation-period defence (verify current day-count against the statute in force) → opinions on cross-examination of evidence → whether to counterclaim.
+- 民事答辩状 (civil statement of defence): respond to each claim item by item → factual defences → limitation-period defence → opinions on cross-examination of evidence → whether to counterclaim.
 
 ## Risk Table
 
@@ -91,8 +91,8 @@ Time limits are always based on the dates on documents such as the service recei
 
 ### Deadlines (verify current law)
 - Calendar every clock from the service date on the document, not from when the client read it; keep the envelope/receipt.
-- Criminal appeal, civil appeal, reconsideration, administrative litigation, arbitration limitation, civil limitation, and enforcement application each have their own window — verify the current day-count and start rule in the statute in force before stating a number.
-- Detention, arrest-approval, and prosecution-review periods are stage clocks for the authorities; track them to press for release or non-prosecution when a period expires without the required decision (verify current law).
+- Criminal appeal, civil appeal, reconsideration, administrative litigation, arbitration limitation, civil limitation, and enforcement application each have their own window — check the current day-count and start rule in the statute in force before stating a number.
+- Detention, arrest-approval, and prosecution-review periods are stage clocks for the authorities; track them to press for release or non-prosecution when a period expires without the required decision.
 
 ### Court hierarchy
 - Basic people's court → intermediate people's court → high people's court → Supreme People's Court; specialised courts (intellectual property, maritime, financial, internet) and tribunals may take specific cases.
@@ -115,7 +115,7 @@ Time limits are always based on the dates on documents such as the service recei
 
 - **Miranda equivalent: none.** China has no general right to silence in criminal investigation; a suspect must answer investigators' questions truthfully, while retaining the right to refuse questions unrelated to the case (verify current Criminal Procedure Law text). Do not import a US-style silence script.
 - **ID check / street questioning:** you may politely ask the officer to show their police ID and state the legal basis for the check; carry ID and cooperate with a lawful check — do not physically resist. Note time, place, officer/unit, and what was asked.
-- **Search:** a search of a person, home, or belongings normally requires a search warrant/certificate shown to you, subject to statutory exceptions (e.g., emergency or search incident to detention — verify current law). Ask to see the document, ask what is being sought, and ask for the search record/inventory to be signed and a copy kept.
-- **Summons / compelled attendance:** ask which document authorizes it (summons, detention, arrest) and the stated reason; family/employer notification and lawyer-access rights attach at defined stages — verify current law and assert them in writing where possible.
+- **Search:** a search of a person, home, or belongings normally requires a search warrant/certificate shown to you, subject to statutory exceptions (e.g., emergency or search incident to detention). Ask to see the document, ask what is being sought, and ask for the search record/inventory to be signed and a copy kept.
+- **Summons / compelled attendance:** ask which document authorizes it (summons, detention, arrest) and the stated reason; family/employer notification and lawyer-access rights attach at defined stages; assert them in writing where possible.
 - **Phone and records:** do not volunteer passwords or consent beyond what the document shown requires; state objections calmly for the record ("I do not consent beyond the scope of the document shown; please record my objection") without obstructing.
 - **Script:** "Please show your police ID and the document authorizing this. I will cooperate with lawful procedures. Please record my objection to anything beyond its scope, and I want to contact a lawyer and my family."
