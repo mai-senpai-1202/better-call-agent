@@ -135,10 +135,10 @@ Clone the repo into your project and add a rule that points Cursor at the skill:
 
 ```bash
 git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
-mkdir -p .muse/rules
+mkdir -p .cursor/rules
 ```
 
-Create `.muse/rules/better-call-agent.mdc` with:
+Create `.cursor/rules/better-call-agent.mdc` with:
 
 ```markdown
 ---

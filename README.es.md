@@ -135,10 +135,10 @@ Clona el repositorio en tu proyecto y añade una regla que apunte a la habilidad
 
 ```bash
 git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
-mkdir -p .muse/rules
+mkdir -p .cursor/rules
 ```
 
-Crea `.muse/rules/better-call-agent.mdc`:
+Crea `.cursor/rules/better-call-agent.mdc`:
 
 ```markdown
 ---

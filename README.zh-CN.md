@@ -135,10 +135,10 @@ git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/ski
 
 ```bash
 git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
-mkdir -p .muse/rules
+mkdir -p .cursor/rules
 ```
 
-新建 `.muse/rules/better-call-agent.mdc`，内容：
+新建 `.cursor/rules/better-call-agent.mdc`，内容：
 
 ```markdown
 ---

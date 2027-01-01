@@ -135,10 +135,10 @@ Clonez le dépôt dans votre projet et ajoutez une règle qui pointe vers la com
 
 ```bash
 git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
-mkdir -p .muse/rules
+mkdir -p .cursor/rules
 ```
 
-Créez `.muse/rules/better-call-agent.mdc` :
+Créez `.cursor/rules/better-call-agent.mdc` :
 
 ```markdown
 ---
