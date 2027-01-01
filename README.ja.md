@@ -80,13 +80,65 @@
 
 ## インストール
 
-これは Agent Skill である。エージェントが読む Markdown のフォルダだ。
+これは Agent Skill である。エージェントが読む Markdown のフォルダだ。APIキー不要、サーバー不要、依存関係なし。プラットフォームに合わせて選ぶ：
+
+### Claude Code
+
+個人スキルディレクトリにクローンし、Claude Code を再起動する（または新しいセッションを開始）：
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-その後、エージェントにそのフォルダを指定するか、`SKILL.md` と必要な法域／プレイブックのファイルをエージェントのスキルディレクトリにコピーする。Markdown スキルを読めるエージェント（Claude Code、Codex、Cursor、OpenClaw など）ならどれでも使える。APIキー不要、サーバー不要、依存関係なし。
+あとは法律の質問をするだけ。話題が合えば Claude が自動でスキルを読み込む。更新は `cd ~/.claude/skills/better-call-agent && git pull`。
+
+### Cursor
+
+リポジトリをプロジェクトにクローンし、スキルを指すルールを追加する：
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+`.muse/rules/better-call-agent.mdc` を作成：
+
+```markdown
+---
+description: Better Call Agent 弁護士スキル、まず法域を選ぶ
+alwaysApply: false
+---
+
+法律の質問では、まず `.better-call-agent/SKILL.md` を読んで従うこと：
+国／法域を確認し、`.better-call-agent/jurisdictions/` の該当ファイルと
+`.better-call-agent/playbooks/` の関連プレイブックだけを読み込む。
+```
+
+### ChatGPT Codex
+
+リポジトリをプロジェクトにクローンし、プロジェクトの `AGENTS.md` からスキルを参照する：
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+プロジェクトルートの `AGENTS.md` に次の一行を追加：
+
+```markdown
+法律の質問ではまず `better-call-agent/SKILL.md` を読んで従うこと：国／法域を確認し、`better-call-agent/jurisdictions/` の該当ファイルと `better-call-agent/playbooks/` の関連プレイブックだけを読み込む。
+```
+
+一度きりの利用なら、Codex に「`better-call-agent/SKILL.md` を読んで、この事件ではその弁護士として振る舞って」と言うだけでもよい。
+
+### Muse / その他のエージェント
+
+インストール不要。リポジトリをダウンロードまたはクローンし、`SKILL.md` と必要な法域ファイル・プレイブックをエージェントに渡して、「このスキルに従って。私の国は___。事件は：___」と言う。
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+Markdown を読めるエージェント（Muse、Codex、Cursor、OpenClaw、ファイルアップロード可能な通常のチャット）ならどれでも使える。
 
 ## 使い方
 

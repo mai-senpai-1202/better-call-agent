@@ -80,13 +80,66 @@
 
 ## Установка
 
-Это Agent Skill: папка с Markdown, которую читает ваш агент.
+Это Agent Skill: папка с Markdown, которую читает ваш агент. Без ключа API, без сервера, без зависимостей. Выберите свою платформу:
+
+### Claude Code
+
+Клонируйте в личный каталог навыков и перезапустите Claude Code (или откройте новую сессию):
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-Затем укажите агенту на эту папку или скопируйте `SKILL.md` и нужные файлы юрисдикций/плейбуков в каталог навыков вашего агента. Любой агент, умеющий читать Markdown-навыки (Claude Code, Codex, Cursor, OpenClaw и т. д.), сможет им пользоваться. Без ключа API, без сервера, без зависимостей.
+Дальше просто задайте юридический вопрос — Claude подгрузит навык, когда тема совпадёт. Обновление: `cd ~/.claude/skills/better-call-agent && git pull`.
+
+### Cursor
+
+Клонируйте репозиторий в проект и добавьте правило, указывающее на навык:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+Создайте `.muse/rules/better-call-agent.mdc`:
+
+```markdown
+---
+description: Better Call Agent — навык адвоката, сначала выбрать юрисдикцию
+alwaysApply: false
+---
+
+По любому юридическому вопросу сначала прочитай `.better-call-agent/SKILL.md` и следуй ему:
+уточни страну/юрисдикцию, затем загрузи только соответствующий файл из
+`.better-call-agent/jurisdictions/` и нужный плейбук из
+`.better-call-agent/playbooks/`.
+```
+
+### ChatGPT Codex
+
+Клонируйте репозиторий в проект и сошлитесь на навык из `AGENTS.md` проекта:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+Добавьте строку в `AGENTS.md` в корне проекта:
+
+```markdown
+По юридическим вопросам сначала читай `better-call-agent/SKILL.md` и следуй ему: уточни страну/юрисдикцию, затем загрузи только соответствующий файл из `better-call-agent/jurisdictions/` и нужный плейбук из `better-call-agent/playbooks/`.
+```
+
+Для разового использования просто скажите Codex: «Прочитай `better-call-agent/SKILL.md` и веди это дело как тот адвокат».
+
+### Muse / любой другой агент
+
+Установка не нужна. Скачайте или клонируйте репозиторий, дайте агенту `SKILL.md` плюс нужный файл юрисдикции и плейбук и скажите: «Следуй этому навыку. Моя страна — ___. Моё дело: ___»
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+Подойдёт любой агент, умеющий читать Markdown (Muse, Codex, Cursor, OpenClaw или обычное окно чата с загрузкой файлов).
 
 ## Как пользоваться
 

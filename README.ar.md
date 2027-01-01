@@ -82,13 +82,66 @@
 
 ## التثبيت
 
-هذه مهارة وكيل (Agent Skill): مجلد من ملفات Markdown يقرأه وكيلك.
+هذه مهارة وكيل (Agent Skill): مجلد من ملفات Markdown يقرأه وكيلك. لا مفتاح API، ولا خادم، ولا تبعيات. اختر منصتك:
+
+### Claude Code
+
+انسخها إلى مجلد مهاراتك الشخصي ثم أعد تشغيل Claude Code (أو افتح جلسة جديدة):
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-ثم وجّه وكيلك إلى المجلد، أو انسخ `SKILL.md` وملفات الولاية القضائية / خطط اللعب التي تحتاجها إلى مجلد مهارات وكيلك. أي وكيل يستطيع قراءة مهارات Markdown (Claude Code، Codex، Cursor، OpenClaw، إلخ) يمكنه استخدامها. لا مفتاح API، ولا خادم، ولا تبعيات.
+بعدها اسأل سؤالك القانوني مباشرة — سيحمّل Claude المهارة عند تطابق الموضوع. للتحديث: `cd ~/.claude/skills/better-call-agent && git pull`.
+
+### Cursor
+
+انسخ المستودع إلى مشروعك وأضف قاعدة تشير إلى المهارة:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+أنشئ `.muse/rules/better-call-agent.mdc`:
+
+```markdown
+---
+description: Better Call Agent — مهارة محامٍ، اختر الولاية القضائية أولًا
+alwaysApply: false
+---
+
+لأي سؤال قانوني، اقرأ أولًا `.better-call-agent/SKILL.md` واتبعه:
+اسأل عن البلد/الولاية القضائية، ثم حمّل فقط الملف المقابل من
+`.better-call-agent/jurisdictions/` وخطة اللعب المناسبة من
+`.better-call-agent/playbooks/`.
+```
+
+### ChatGPT Codex
+
+انسخ المستودع إلى مشروعك، ثم أشِر إلى المهارة من ملف `AGENTS.md` في المشروع:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+أضف هذا السطر إلى `AGENTS.md` في جذر المشروع:
+
+```markdown
+للأسئلة القانونية، اقرأ أولًا `better-call-agent/SKILL.md` واتبعه: تأكد من البلد/الولاية القضائية، ثم حمّل فقط الملف المقابل من `better-call-agent/jurisdictions/` وخطة اللعب المناسبة من `better-call-agent/playbooks/`.
+```
+
+للاستخدام مرة واحدة، قل لـ Codex: «اقرأ `better-call-agent/SKILL.md` وتصرّف كذلك المحامي في هذه القضية».
+
+### Muse / أي وكيل آخر
+
+لا حاجة للتثبيت. نزّل المستودع أو انسخه، ثم أعطِ وكيلك `SKILL.md` مع ملف الولاية القضائية وخطة اللعب التي تحتاجها، وقل: «اتبع هذه المهارة. بلدي ___. قضيتي: ___»
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+أي وكيل يقرأ Markdown (Muse، Codex، Cursor، OpenClaw، أو نافذة محادثة عادية مع رفع ملفات) يمكنه استخدامها.
 
 ## كيفية الاستخدام
 

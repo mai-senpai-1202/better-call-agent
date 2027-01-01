@@ -80,13 +80,66 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 
 ## Installation
 
-C'est une Agent Skill : un dossier de Markdown que lit votre agent.
+C'est une Agent Skill : un dossier de Markdown que lit votre agent. Pas de clé API, pas de serveur, aucune dépendance. Choisissez votre plateforme :
+
+### Claude Code
+
+Clonez-la dans votre répertoire personnel de compétences, puis redémarrez Claude Code (ou ouvrez une nouvelle session) :
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-Pointez ensuite votre agent vers le dossier, ou copiez `SKILL.md` ainsi que les fichiers de juridiction/playbook qu'il vous faut dans le répertoire de compétences de votre agent. Tout agent capable de lire des compétences Markdown (Claude Code, Codex, Cursor, OpenClaw, etc.) peut l'utiliser. Pas de clé API, pas de serveur, aucune dépendance.
+Posez ensuite votre question juridique : Claude charge la compétence quand le sujet correspond. Mise à jour : `cd ~/.claude/skills/better-call-agent && git pull`.
+
+### Cursor
+
+Clonez le dépôt dans votre projet et ajoutez une règle qui pointe vers la compétence :
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+Créez `.muse/rules/better-call-agent.mdc` :
+
+```markdown
+---
+description: Better Call Agent — compétence d'avocat, choisir d'abord la juridiction
+alwaysApply: false
+---
+
+Pour toute question juridique, lisez d'abord `.better-call-agent/SKILL.md` et suivez-le :
+demandez le pays/la juridiction, puis ne chargez que le fichier correspondant de
+`.better-call-agent/jurisdictions/` et le playbook pertinent de
+`.better-call-agent/playbooks/`.
+```
+
+### ChatGPT Codex
+
+Clonez le dépôt dans votre projet, puis référencez la compétence depuis le `AGENTS.md` du projet :
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+Ajoutez cette ligne au `AGENTS.md` à la racine du projet :
+
+```markdown
+Pour les questions juridiques, lisez d'abord `better-call-agent/SKILL.md` et suivez-le : confirmez le pays/la juridiction, puis ne chargez que le fichier correspondant de `better-call-agent/jurisdictions/` et le playbook pertinent de `better-call-agent/playbooks/`.
+```
+
+Pour un usage ponctuel, dites simplement à Codex : « Lis `better-call-agent/SKILL.md` et agis comme cet avocat pour cette affaire. »
+
+### Muse / tout autre agent
+
+Aucune installation. Téléchargez ou clonez le dépôt, donnez à votre agent `SKILL.md` plus le fichier de juridiction et le playbook qu'il vous faut, et dites : « Suis cette compétence. Mon pays est ___. Voici mon affaire : ___ »
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+Tout agent capable de lire du Markdown (Muse, Codex, Cursor, OpenClaw, ou une simple fenêtre de chat avec envoi de fichiers) peut l'utiliser.
 
 ## Comment l'utiliser
 

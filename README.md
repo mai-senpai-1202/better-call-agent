@@ -79,13 +79,66 @@ The skill starts by letting **you choose your country**. It then loads only that
 
 ## Install
 
-This is an Agent Skill: a folder of Markdown your agent reads.
+This is an Agent Skill: a folder of Markdown your agent reads. No API key, no server, no dependencies. Pick your platform:
+
+### Claude Code
+
+Clone it into your personal skills directory, then restart Claude Code (or start a new session):
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-Then point your agent at the folder, or copy `SKILL.md` plus the jurisdiction/playbook files you need into your agent's skills directory. Any agent that can read Markdown skills (Claude Code, Codex, Cursor, OpenClaw, etc.) can use it. No API key, no server, no dependencies.
+Then just ask a legal question — Claude loads the skill when the topic matches. To update later: `cd ~/.claude/skills/better-call-agent && git pull`.
+
+### Cursor
+
+Clone the repo into your project and add a rule that points Cursor at the skill:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+Create `.muse/rules/better-call-agent.mdc` with:
+
+```markdown
+---
+description: Better Call Agent — lawyer skill, pick jurisdiction first
+alwaysApply: false
+---
+
+For any legal question, first read `.better-call-agent/SKILL.md` and follow it:
+ask the country/jurisdiction, then load only the matching file from
+`.better-call-agent/jurisdictions/` and the relevant playbook from
+`.better-call-agent/playbooks/`.
+```
+
+### ChatGPT Codex
+
+Clone the repo into your project, then reference the skill from your project's `AGENTS.md`:
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+Add this line to `AGENTS.md` in your project root:
+
+```markdown
+For legal questions, read `better-call-agent/SKILL.md` first and follow it: confirm the country/jurisdiction, then load only the matching file from `better-call-agent/jurisdictions/` and the relevant playbook from `better-call-agent/playbooks/`.
+```
+
+Or, for a one-off session, just tell Codex: "Read `better-call-agent/SKILL.md` and act as that lawyer for this case."
+
+### Muse / any other agent
+
+No install needed. Download or clone the repo, then feed your agent `SKILL.md` plus the one jurisdiction file and playbook you need, and say: "Follow this skill. My country is ___. Here is my case: ___"
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+Any agent that can read Markdown (Muse, Codex, Cursor, OpenClaw, a plain chat window with file upload) can use it.
 
 ## How to use
 

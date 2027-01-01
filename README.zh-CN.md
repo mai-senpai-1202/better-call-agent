@@ -80,13 +80,65 @@
 
 ## 安装
 
-这是一个 Agent Skill：一文件夹 Markdown，供你的智能体读取。
+这是一个 Agent Skill：一文件夹 Markdown，供你的智能体读取。无需 API 密钥、无需服务器、零依赖。按你的平台选一种：
+
+### Claude Code
+
+克隆到个人技能目录，然后重启 Claude Code（或新开一个会话）：
 
 ```bash
-git clone https://github.com/<owner>/better-call-agent.git
+git clone https://github.com/mai-senpai-1202/better-call-agent.git ~/.claude/skills/better-call-agent
 ```
 
-然后让智能体指向该文件夹，或把 `SKILL.md` 以及你需要的法域／打法文件复制进智能体的技能目录。任何能读 Markdown 技能的智能体（Claude Code、Codex、Cursor、OpenClaw 等）都能用。无需 API 密钥、无需服务器、零依赖。
+之后直接问法律问题即可，话题匹配时 Claude 会自动加载这个技能。以后更新：`cd ~/.claude/skills/better-call-agent && git pull`。
+
+### Cursor
+
+把仓库克隆进你的项目，再加一条规则指向这个技能：
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git .better-call-agent
+mkdir -p .muse/rules
+```
+
+新建 `.muse/rules/better-call-agent.mdc`，内容：
+
+```markdown
+---
+description: Better Call Agent 律师技能，先选法域
+alwaysApply: false
+---
+
+遇到任何法律问题，先读 `.better-call-agent/SKILL.md` 并照着做：
+先问国家/法域，再只加载 `.better-call-agent/jurisdictions/` 里对应的文件，
+和 `.better-call-agent/playbooks/` 里相关的打法手册。
+```
+
+### ChatGPT Codex
+
+把仓库克隆进项目，再在项目的 `AGENTS.md` 里引用这个技能：
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git better-call-agent
+```
+
+在项目根目录的 `AGENTS.md` 里加一行：
+
+```markdown
+法律问题先读 `better-call-agent/SKILL.md` 并照着做：先确认国家/法域，再只加载 `better-call-agent/jurisdictions/` 里对应的文件和 `better-call-agent/playbooks/` 里相关的打法手册。
+```
+
+临时用一次的话，直接对 Codex 说：「读 `better-call-agent/SKILL.md`，这个案子你就按那个律师来。」
+
+### Muse / 其他智能体
+
+不用装。下载或克隆仓库，把 `SKILL.md` 加上你需要的那一份法域文件和打法手册喂给智能体，然后说：「按这个技能来。我的国家是___。我的案子是：___」
+
+```bash
+git clone https://github.com/mai-senpai-1202/better-call-agent.git
+```
+
+任何能读 Markdown 的智能体（Muse、Codex、Cursor、OpenClaw，或能上传文件的普通聊天窗口）都能用。
 
 ## 怎么用
 
