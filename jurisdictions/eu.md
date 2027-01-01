@@ -69,3 +69,29 @@
 | Waiving interpreter/lawyer | Signing forms unread | Refuse waivers until advised |
 | EAW consent rushed | Wanting it over with | Advice in both states before consent |
 | Double jeopardy missed | Prior case in another member state | Check ne bis in idem early |
+
+## Country Playbook Appendix
+
+### Procedure map
+- There is no single EU criminal or civil procedure: member-state law governs the case, EU law supplies rights floors, cross-border instruments, and market/consumer rules. Identify the member state first, then the EU layer.
+- Cross-border tools: European Arrest Warrant (surrender), European Investigation Order (evidence), European Small Claims / Payment Order procedures, Brussels Ia jurisdiction and enforcement of civil judgments.
+- Rights floor: EU directives on interpretation/translation, information, access to a lawyer, presumption of innocence, and legal aid; ECHR fair-trial rights (Art. 6) apply in every member state via the Council of Europe.
+
+### Deadlines (verify current law)
+- Objection windows for penal orders, detention-review intervals, EAW surrender clocks, ECtHR application period from the final domestic decision, and GDPR breach-notification window are all short and state-specific — verify current law before stating a number.
+- Service dates across borders (translation, postal service abroad) often start the clock; keep proof of actual receipt.
+
+### Court hierarchy
+- National courts decide; the Court of Justice of the EU (CJEU) rules on EU-law interpretation via preliminary references from national courts — individuals do not sue in the CJEU directly for most disputes.
+- The European Court of Human Rights (ECtHR, Strasbourg) is not an EU court: it reviews Convention violations after domestic remedies are exhausted.
+- Confirm the member state's own hierarchy and whether an EU-law point justifies a preliminary-reference request.
+
+### Negotiation habits
+- Penal-order and prosecutor-disposal systems (e.g. discontinuance with conditions) reward early, documented mitigation and compensation.
+- Consumer and data disputes: regulators and ombudsman/ADR schemes often resolve faster than courts; a regulator complaint is leverage, not a substitute for a claim.
+- Cross-border settlement: choose governing law, forum, and language expressly; check enforceability where the assets are.
+
+### Evidence rules
+- Waivers of interpreter/lawyer rights signed unread are a recurring trap; refuse waivers until advised in a language the client understands.
+- Evidence gathered in another member state: challenge lawfulness at collection and admissibility at trial separately; ne bis in idem bars double prosecution for the same acts across the EU.
+- Data protection (GDPR): lawful basis, data-subject rights, and breach documentation are evidence in regulatory and civil proceedings alike.

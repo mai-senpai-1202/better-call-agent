@@ -77,3 +77,29 @@
 | Missed motion/appeal deadline | Calendar not set at intake | Deadline list on day one |
 | Consent search | Politeness under pressure | Script above, rehearsed |
 | Recorded jail calls | Venting to family | Assume every call is evidence |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal: arrest/booking → initial appearance and bail → preliminary hearing or grand-jury indictment → arraignment → discovery and motions → plea or jury/bench trial → sentencing → appeal. Federal and state tracks differ; identify the sovereign first.
+- Civil: complaint → service → motion to dismiss / answer → discovery → summary judgment → trial → post-trial motions → appeal → enforcement of judgment.
+- Administrative/regulatory: agency notice → hearing → agency decision → judicial review; exhaustion of administrative remedies is often required.
+
+### Deadlines (verify current law)
+- Statute of limitations (criminal and civil), speedy-trial clocks, motion cut-offs, notice-of-appeal windows, and removal/diversity periods are jurisdiction- and claim-specific — verify current law for the exact state/federal court before stating a number.
+- Calendar from the triggering event the rule specifies (service, entry of judgment, arrest), and check weekend/holiday computation rules.
+
+### Court hierarchy
+- State: trial court of general jurisdiction → intermediate appellate court → state supreme court. Federal: district court → circuit court of appeals → U.S. Supreme Court (certiorari discretionary).
+- Confirm subject-matter jurisdiction, personal jurisdiction, and venue separately; removal to federal court and forum-selection clauses are early levers.
+
+### Negotiation habits
+- Plea bargaining is the default criminal resolution: charge bargaining, sentence bargaining, and fact bargaining; get offers in writing with an expiration date.
+- Civil settlement runs on demand letters, mediation (often court-ordered), and policy-limits demands against insurers; confidentiality and tax allocation are negotiated terms.
+- Collateral consequences (immigration, licence, firearms, employment) are part of the deal, checked before signing — see the plea types and Rule 11 colloquy in the main file.
+
+### Evidence rules
+- Constitutional exclusion: Fourth Amendment (search/seizure), Fifth Amendment (silence, Miranda), Sixth Amendment (counsel, confrontation); suppression motions are the main criminal lever.
+- Hearsay and its exceptions, expert gatekeeping (Daubert / state equivalent), privilege and waiver, and authentication of electronic records decide civil admissibility.
+- Discovery is broad and party-driven; preservation duties attach when litigation is reasonably anticipated — spoliation sanctions are real.
+- Precedent binds: check controlling circuit/state authority first, persuasive authority second, and whether a cited case is still good law (Shepardize/KeyCite).

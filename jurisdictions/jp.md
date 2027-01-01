@@ -82,3 +82,29 @@ Deadlines run from the warrant, detention order, judgment, or service document i
 | Deadline missed | Short appeal, objection, or prescription windows (verify current day-count) | Calendar from the served document on day one, with buffer |
 | Saiban-in case underprepared | Concentrated trial, lay judges, oral proof | Sort issues and exhibits pre-trial; plain-language, visual presentation |
 | Kabarai-kin figure promised early | Estimate before transaction history/recalculation | History first, recalculate, verify prescription and lender status |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal: arrest → detention request （勾留） → prosecutor investigation → indictment or non-indictment （不起訴） → trial (saiban-in lay-judge trial for serious cases) → appeal. Pre-indictment bail does not exist; release strategy runs through detention challenges.
+- Civil: complaint → preparatory proceedings → evidence examination → judgment → appeal; small-claims and summary-court tracks for lower amounts (verify current thresholds).
+- Labour: labour tribunal （労働審判）, mediation （調停）, or court; administrative: objection/review requests then litigation, with exhaustion rules for some acts (verify current law).
+
+### Deadlines (verify current law)
+- Detention periods, indictment decision timing, appeal windows, prescription （時効） for civil claims and kabarai-kin （過払い金） recovery, and labour-tribunal scheduling are all clock-driven — verify current law before stating a number.
+- Calendar from service of the judgment/order; postal and holiday rules affect computation.
+
+### Court hierarchy
+- Summary court → district court （地方裁判所） → high court （高等裁判所） → Supreme Court （最高裁判所）; family court handles family and juvenile matters.
+- Confirm subject-matter and territorial jurisdiction; transfer and consolidation are early procedural levers.
+
+### Negotiation habits
+- 示談 (jidan, settlement with the victim) is the central criminal-mitigation move: apology, itemised compensation, and the victim's stated wishes on punishment, documented in a 示談書 before payment is treated as complete.
+- Civil/labour: court mediation and labour-tribunal proposals carry strong settlement pressure; prepare records (time, pay, contract) before the first session.
+- Written apology and restitution sequencing matter; never let cash move without written scope and finality terms.
+
+### Evidence rules
+- 黙秘権 (right to silence) exists; custody in daiyo kangoku (substitute prison) pressures confession — silence first, counsel early, check interrogation recordings where available.
+- Hearsay restrictions, voluntariness of confessions, and consent/dispute positions on each prosecution exhibit （証拠意見） structure the trial.
+- Disclosure: request prosecutor-held evidence through the statutory disclosure system; unrequested material may never surface.
+- Kabarai-kin: transaction history and statutory recalculation decide the number; never promise a figure before the history arrives.

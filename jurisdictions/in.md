@@ -99,3 +99,29 @@ Deadlines run from the FIR, remand order, judgment, dishonour memo, notice servi
 | Consumer limitation/jurisdiction error | Wrong commission or late complaint (verify amounts/day-count) | Pecuniary value by consideration paid; condonation grounds documented |
 | Settlement paid, case not closed | Cash paid, no compounding/quashing filed | Written deed, joint petition on clearance, default clause |
 | Labour code assumed in force | New codes commenced unevenly by state | Verify commencement in the Gazette/state rules before advising |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal: FIR → investigation → arrest/bail (regular or anticipatory) → chargesheet → cognizance and framing of charges → trial → appeal/revision. New codes BNS/BNSS/BSA apply by offence date; check which code governs before citing sections.
+- Civil: plaint → written statement → issues → evidence → arguments → judgment → appeal; interim relief (injunction/stay) turns on prima facie case, balance of convenience, irreparable injury.
+- Special forums: consumer commissions, labour courts/tribunals, debt recovery tribunals, and cheque-dishonour complaints under NI Act § 138 each have their own track.
+
+### Deadlines (verify current law)
+- NI Act § 138 notice and complaint windows, default-bail date from first remand, limitation for suits/appeals/consumer complaints, and labour-code commencement by state — verify current law before stating a number.
+- Diary every clock from its statutory trigger (dishonour memo, notice service, remand date), not from client instructions.
+
+### Court hierarchy
+- District/subordinate courts → High Court of the state → Supreme Court of India; tribunals and commissions sit outside the ordinary hierarchy with their own appellate routes.
+- Confirm territorial, pecuniary, and subject-matter jurisdiction; consumer pecuniary jurisdiction follows consideration paid (verify current thresholds).
+
+### Negotiation habits
+- Settlement plus compounding/quashing: many offences compound with court permission; a settlement deed should tie payment clearance to joint quashing/compounding petitions, with a default/revival clause.
+- Mediation (court-referred and pre-litigation commercial mediation) is increasingly mandatory or expected; refusing without reason costs credibility.
+- Legal notice first in civil/labour/cheque matters: quantified demand, documents, and only threats that will actually be filed.
+
+### Evidence rules
+- BSA governs electronic records and certificates; preserve originals, metadata, and device continuity for chats, recordings, and CCTV.
+- Burden and presumptions: NI Act presumptions favour the holder — the defence must rebut on preponderance with documents, not bare denial.
+- FIR delay, interested witnesses, and recovery procedure are standard credibility attacks; anticipatory-bail and quashing petitions live or die on annexed documents.
+- Blank signed cheques/papers are a recurring trap: never sign blank; fill, copy, and record purpose in writing.

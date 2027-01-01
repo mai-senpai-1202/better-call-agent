@@ -101,3 +101,29 @@ Deadlines run from the served document (Zustellungsurkunde, yellow envelope date
 | Statement before counsel/file access | "Just explain it" at the station | Silence, lawyer, Akteneinsicht, then written submission |
 | Aufhebungsvertrag signed at the table | Employer pressure, severance bait | Sperrzeit and tax check before signing anything |
 | GDPR breach clock missed | Incident discovered, notification delayed | Document timeline, notify within the statutory window (verify), remediate visibly |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal: investigation （Ermittlungsverfahren） → prosecutor decision (charge, penal order Strafbefehl, or discontinuance §§ 153/153a StPO) → main hearing → appeal （Berufung/Revision). File access （Akteneinsicht） through counsel comes before any statement.
+- Civil: Mahnverfahren (court payment-order procedure) or ordinary action → written preliminary procedure → hearing → judgment → Berufung/Revision; enforcement via Gerichtsvollzieher and attachment.
+- Labour: Kündigungsschutzklage in the labour court, conciliation hearing （Güteverhandlung） first; administrative: Widerspruch (objection) then Klage in the administrative court where required.
+
+### Deadlines (verify current law)
+- Einspruch against Strafbefehl/Bußgeldbescheid, Widerspruch against Mahnbescheid, Kündigungsschutzklage after dismissal, appeal windows, and GDPR breach notification are short and service-triggered — verify current law before stating a number.
+- The yellow envelope (formal service) starts clocks; keep it, note the service date, and prove timely dispatch/receipt of objections.
+
+### Court hierarchy
+- Amtsgericht → Landgericht → Oberlandesgericht → Bundesgerichtshof (civil/criminal); specialised branches for labour (Arbeitsgericht → LAG → BAG), administrative, social, tax, and constitutional matters (Bundesverfassungsgericht).
+- Confirm branch and level jurisdiction separately; wrong-branch filing wastes the deadline even if forwarded.
+
+### Negotiation habits
+- §§ 153/153a discontinuance and Täter-Opfer-Ausgleich (victim-offender mediation) trade compensation and conditions for no conviction; propose terms in a written submission after file access.
+- Abmahnung (warning letter): never sign the pre-drafted Unterlassungserklärung as-is; a modified declaration narrows conduct and penalty exposure, costs handled separately.
+- Employment exits: Aufhebungsvertrag severance （Abfindung） must be checked against unemployment-benefit Sperrzeit and tax before signing; the Güteverhandlung is the settlement venue.
+- Tenancy: strong tenant protection; hardship objection （Widerspruch） and payment record are the negotiation core.
+
+### Evidence rules
+- Silence and counsel before statement; evidence obtained in breach of instruction duties （Belehrung） may be excluded — raise the breach specifically.
+- Civil: documentary proof and expert evidence dominate; the court drives fact-finding more than in common-law systems, but party submissions frame it.
+- GDPR: accountability documentation (lawful basis, timeline, remediation) is both defence and mitigation before the supervisory authority.

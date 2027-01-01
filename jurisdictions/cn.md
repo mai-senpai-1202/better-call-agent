@@ -80,3 +80,33 @@ Time limits are always based on the dates on documents such as the service recei
 | Missing a deadline | Appeal, reconsideration, and litigation deadlines are short (verify current day-count against the statute in force) | Enter the document service date in the calendar that same day, leaving a buffer |
 | Letter of forgiveness issued before payment is complete | The other side takes the 谅解书 (letter of forgiveness) and does not pay / reneges | Issue it only after payment in full or notarization of the agreement |
 | Misjudging local discretion | Estimating a local penalty using another place's standards | Check the discretionary benchmarks and comparable precedents where the incident occurred |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal: report/investigation （侦查） → procuratorate review for arrest and prosecution （审查逮捕/审查起诉） → court trial → appeal （上诉/抗诉） → retrial petition （申诉/再审）. Map the exact stage before advising; leverage differs at each gate.
+- Civil: filing and case acceptance （立案） → service → evidence-exchange period → hearing → judgment → appeal → enforcement （执行）. Check pre-suit preservation （诉前保全） when assets may move.
+- Administrative: penalty or decision → administrative reconsideration （行政复议） and/or administrative litigation （行政诉讼）; confirm whether reconsideration is a statutory prerequisite for that act.
+- Labour: arbitration first in most disputes （劳动仲裁前置）, then court; some wage claims have direct-enforcement or payment-order routes (verify current law).
+
+### Deadlines (verify current law)
+- Calendar every clock from the service date on the document, not from when the client read it; keep the envelope/receipt.
+- Criminal appeal, civil appeal, reconsideration, administrative litigation, arbitration limitation, civil limitation, and enforcement application each have their own window — verify the current day-count and start rule in the statute in force before stating a number.
+- Detention, arrest-approval, and prosecution-review periods are stage clocks for the authorities; track them to press for release or non-prosecution when a period expires without the required decision (verify current law).
+
+### Court hierarchy
+- Basic people's court → intermediate people's court → high people's court → Supreme People's Court; specialised courts (intellectual property, maritime, financial, internet) and tribunals may take specific cases.
+- Confirm level jurisdiction （级别管辖） and territorial jurisdiction （地域管辖） separately; jurisdictional objection is an early, cheap lever.
+
+### Negotiation habits
+- Mediation （调解） is institutionally favoured: court mediation, people's mediation, and industry mediation; a mediated settlement recorded by the court is enforceable.
+- Compensation plus 谅解书 (letter of forgiveness) is the standard criminal-mitigation package; sequence payment before the letter, in writing.
+- 认罪认罚从宽 (plea leniency): negotiate the sentencing recommendation before signing; the signed affidavit anchors the court unless an exception applies.
+- Expect relationship and face considerations; put every number itemised under statutory heads so the other side can justify accepting.
+
+### Evidence rules
+- No general silence right in criminal interrogation: answer truthfully, but correct the record page by page and refuse to sign a record that does not match what was said.
+- 非法证据排除 (exclusion of illegally obtained evidence): confessions by torture/coercion and seriously unlawful physical/documentary evidence are attackable; file the exclusion application with specific clues, early.
+- Civil: who asserts, proves （谁主张谁举证）, with burden reversals in specific categories; evidence submitted after the court-set period may be rejected or sanctioned.
+- Electronic data: preserve originals, metadata, and platform records; notarised preservation （公证保全） strengthens screenshots and chat logs.
+- Guiding cases （指导性案例） and local discretionary benchmarks matter in practice even though statutes govern; check both.

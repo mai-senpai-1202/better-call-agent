@@ -75,3 +75,29 @@
 | Caution accepted blindly | "It's just a caution" | Check record/DBS/immigration effects |
 | Disclosure not chased | CCTV overwritten | Written requests immediately |
 | Costs exposure (civil) | Rejecting Part 36 offers | Model costs before refusing |
+
+## Country Playbook Appendix
+
+### Procedure map
+- Criminal (England & Wales): arrest and PACE interview → CPS charging decision → magistrates' court first hearing → allocation (summary / either-way / indictable-only) → Crown Court trial where applicable → sentence → appeal. Scotland and Northern Ireland run separate systems; confirm the nation first.
+- Civil: pre-action protocol letter → claim form → defence → allocation and case management → disclosure → witness statements/experts → trial → costs. Part 36 offers can shift costs risk at any stage.
+- Administrative/public law: internal review/appeal routes first where provided, then judicial review of public-body decisions (permission stage, short window — verify current law).
+
+### Deadlines (verify current law)
+- Custody time limits, charge and plea-credit points, appeal windows, judicial-review and limitation periods (personal injury, contract, defamation all differ) — verify current law for the nation and claim type before stating a number.
+- Early guilty plea earns the largest sentence credit; diary the first-hearing point from day one.
+
+### Court hierarchy
+- England & Wales: magistrates' court → Crown Court / County Court → High Court → Court of Appeal → Supreme Court. Scotland: sheriff court / Justice of the Peace court → High Court of Justiciary (criminal) and Court of Session (civil) → Supreme Court (civil and devolution). Northern Ireland has its own court structure.
+- Confirm which nation's law and courts apply before citing any rule; do not transplant England & Wales procedure into Scotland.
+
+### Negotiation habits
+- CPS representations: attack the evidential stage first, public interest second; propose a lesser charge or out-of-court disposal with documents.
+- Civil: pre-action protocols and ADR are expected; unreasonable refusal of ADR or a Part 36 offer carries costs consequences — model costs before refusing.
+- Sentencing: guideline category, plea credit, and personal mitigation with documents are the negotiation currency.
+
+### Evidence rules
+- PACE codes govern detention, interview, identification, and search; breaches feed exclusion applications (s.78 fairness discretion) and abuse-of-process arguments.
+- Disclosure: prosecution must disclose unused material undermining its case or assisting the defence (CPIA); chase CCTV and digital material in writing before it is overwritten.
+- Hearsay, bad character, and special measures each have statutory gateways; defence statement obligations and adverse-inference risks (silence, late facts) must be explained before interview.
+- Scotland: corroboration requirement and, for trials from 2026, two verdicts (guilty / not guilty) with a qualified majority — verify current law and transitional rules.
