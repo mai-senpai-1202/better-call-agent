@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Traffic law is intensely local: limits, points, bans, and procedures differ by country and often by state/province/city. Verify every number.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## At the stop
 
 1. Pull over safely, hands visible, documents ready. Polite and boring wins roadside encounters.
@@ -35,7 +39,7 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 
 ## Scripts
 
-- Roadside: "Here's my licence and registration. I don't consent to searches. Am I being detained, or am I free to leave?"
+- Roadside (**jurisdiction-dependent — check the jurisdiction file's Street rights section first**): where silence/refusal rights exist: "Here's my licence and registration. I don't consent to searches. Am I being detained, or am I free to leave?" Where they do not — e.g. China, which has no general right to silence and requires truthful answers to police questioning — do **not** recite that script: produce documents, answer truthfully, note the officer/reason, and reserve objections for the written procedure.
 - Ticket dispute letter: "I dispute liability because [measurement/procedure/identity ground]. Please disclose [calibration record / photographs / device logs] and confirm the limitation date."
 - Insurer: "Send questions in writing. Liability is not admitted. Here's the claim reference and the documents requested."
 - Other driver: exchange required details, photograph everything, debate nothing.
@@ -56,13 +60,17 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 | Insurer recorded statement unprepared | Written questions, prepared answers |
 | Nomination deadlines (camera tickets) | Calendar on receipt |
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Device calibration & operator certification records: expired paper, dead reading.
 - Observation/operator procedure: skipped steps (observation period, signage, road markings) may invalidate the ticket — verify which defects are fatal in current local law.
 - Camera-ticket nomination & service deadlines: defective service may defeat default liability — verify service rules and cure provisions.
 - Speed margin & measurement tolerance: recount against the threshold that triggers points/ban.
 - Paying = admitting in many systems: check points/record effect before any payment.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -85,6 +93,10 @@ Use with the chosen jurisdiction file. Traffic law is intensely local: limits, p
 - [ ] Fault admitted at the scene or in an unprepared recorded insurer statement.
 
 ### Pre-delivery QA
+
+- [ ] Jurisdiction applicability checked: every script line (especially silence/refusal) matches the chosen jurisdiction\'s Street rights section — no imported silence script where no such right exists.
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Speed/alcohol figures recounted against the threshold that triggers points or ban, margin checked.
 - [ ] Points and ban arithmetic recomputed from the current record, hardship evidence documented.

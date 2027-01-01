@@ -45,4 +45,10 @@ Risks & deadlines:
 - Worst case: default or judgment for the full amount plus interest and costs, with garnishment/lien exposure depending on state exemptions (verify) — which is why the answer deadline outranks everything else.
 - Deadlines: answer date from the summons, any vacatur window if judgment entered, discovery and motion dates once you're in.
 
+> **Before sending anything:** redact account numbers, SSNs, full addresses, and third parties' personal data from the summons/complaint photos — the analysis needs dates, amounts, parties, and attachments, not identifiers. Never send passwords or one-time codes.
+
 Next step: photograph the summons, complaint, and every attachment, note exactly how and when the papers reached you, and pull any records showing your last payment date. I'll build the timeline and the document-demand list; then a local consumer-defense lawyer reviews before you file.
+
+## Sources & verification
+
+- Official sources to verify against: the forum state's legislature and judiciary sites (statutes, court rules, limitation periods) and, for federal claims, https://www.law.cornell.edu is a mirror — confirm in the official U.S. Code/CFR. The six-year figure in the prompt is the fictional user's uncertain recollection, not a stated limitation period — verify current law; anything not checked is **unverified**.

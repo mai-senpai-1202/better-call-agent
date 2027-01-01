@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Labor law is intensely local: forums, limitation periods, compensation formulas, and filing steps differ by country and often by region. Verify every number and deadline.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phased approach
 
 1. **Stabilize and preserve:** do not resign in anger, sign blank forms, or delete chats. Export payslips, rosters, and messages lawfully from devices/accounts you are entitled to access. Never fabricate, backdate, destroy evidence, or coach witnesses.
@@ -65,13 +69,17 @@ Use with the chosen jurisdiction file. Labor law is intensely local: forums, lim
 - Union/collective routes, legal aid, and fee-shifting differ; check cost exposure before filing.
 - Cross-border or platform/gig work: employment status is the threshold fight; verify classification tests locally.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Employment-status fight: label vs reality — control, integration, exclusivity decide coverage.
 - Unwritten-contract penalties & overtime proof: payroll gaps and missing records cut against the employer in many systems.
 - Dismissal procedure: skipped warnings/hearings can make a 'fair' dismissal unlawful.
 - Non-compete scope & compensation: overbroad or unpaid restraints often fail.
 - Arbitration-first traps: filing in the wrong forum can burn the limitation period.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -94,6 +102,8 @@ Use with the chosen jurisdiction file. Labor law is intensely local: forums, lim
 - [ ] Competing work started while non-compete validity is still unassessed.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Each head recomputed from wage base and records; formula and multiplier labelled verify current law.
 - [ ] Chronology, evidence index, and limitation explanation consistent across demand and claim.

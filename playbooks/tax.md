@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Tax procedure is statutory and unforgiving: assessment windows, prepayment rules, penalty rates, and appeal routes differ by jurisdiction and by tax type. Verify every number, rate, and deadline before relying on it.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phase 1: On audit / assessment notice — protect the clocks and the file
 
 1. Record service date and method; identify exactly what the document is: audit notice, information request, proposed adjustment, formal assessment / tax decision, penalty decision, or collection notice. Each starts different clocks.
@@ -89,13 +93,17 @@ Use with the chosen jurisdiction file. Tax procedure is statutory and unforgivin
 - **US:** IRS exam → Appeals → Tax Court (generally no prepayment of the disputed deficiency) vs refund suit (pay first, then sue for a refund) is the core fork — verify current jurisdictional and payment rules; accuracy and fraud penalties, reasonable-cause relief, offers in compromise, and collection due process hearings — verify current thresholds and rates.
 - **UK/EU:** HMRC enquiry / discovery assessment, appeal and postponement of tax, penalty suspension for careless errors; EU state-aid and VAT cross-border rules overlay national procedure. Interest harmonisation varies. Bottom line everywhere: no fabricated invoices, no destroyed records, no collusive testimony, no hidden accounts.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Assessment limitation: stale years and defective extensions may defeat the adjustment — verify the limitation rule, extension validity, and exceptions in current law.
 - Reconsideration-first + prepayment gate: the sequence itself is the trap — and the shield if used right.
 - Penalty benchmarks: first-time, minor, voluntarily disclosed errors often price at zero.
 - Computation audit: credits, prepayments, and loss carryforwards the assessment forgot.
 - Treaty / credit procedure: protective claims preserve relief the merits already earned.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -118,6 +126,8 @@ Use with the chosen jurisdiction file. Tax procedure is statutory and unforgivin
 - [ ] Penalty imposed without required prior notice/hearing, or mitigation benchmarks never invoked.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Computation schedules recomputed: rate, credits, prepaid tax, loss carryforwards, late-fee base.
 - [ ] Grounds ordered limitation, procedure, facts, characterisation, computation, penalty — each evidenced.

@@ -16,7 +16,7 @@
 - Federal courts & rules: https://www.uscourts.gov
 - Supreme Court opinions: https://www.supremecourt.gov
 - State law: each state legislature's official site (search "<state> legislature statutes"); state court rules on the state judiciary site
-- Case law (free): https://scholar.google.com (case law), https://www.courtlistener.com
+- Case law (free, **non-official mirrors** — verify against the official reporter/court site before citing): https://scholar.google.com , https://www.courtlistener.com
 - Verify current text before citing any section number or penalty — label unverified if you can't.
 
 ## Criminal procedure stages & deadline concepts

@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Small-claims limits, filing fees, service rules, and enforcement tools differ by country and often by state/province/city. Verify every number and deadline.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Before filing: cost–benefit and settlement
 
 1. Confirm the amount fits the local small-claims cap (concept: a low five-figure ceiling in many systems — verify) and the claim is inside the limitation period — verify.
@@ -69,13 +73,17 @@ Use with the chosen jurisdiction file. Small-claims limits, filing fees, service
 - **US:** small claims is state/county-level: caps, lawyer bans or limits, mediation requirements, and appeal rights (sometimes a fresh trial in a higher court) all vary — verify. Collecting is the claimant's job: garnishment and levy rules are state-specific.
 - **UK:** the small claims track sits inside the county court (concept cap in the low five figures — verify), costs recovery is tightly limited, and mediation is actively encouraged/required in many cases — verify. Enforcement options include bailiffs, attachment of earnings, and charging orders — verify which fits the debtor.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Service defects: most default judgments die on bad service — check before paying.
 - Limitation & claim-splitting: stale or split claims get struck.
 - Counterclaim leverage: a real counterclaim changes settlement math instantly.
 - Costs caps: small-claims cost limits change who can afford to fight.
 - Enforcement reality: exempt income/assets and instalment orders cap collection.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -98,6 +106,8 @@ Use with the chosen jurisdiction file. Small-claims limits, filing fees, service
 - [ ] Judgment chased against exempt income/assets while enforcement costs mount.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Amount table foots exactly; interest and costs claimed only where the local rules allow them.
 - [ ] Parties, venue, and cap checked against current local rules before filing, not assumed.

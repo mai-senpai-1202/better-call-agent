@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing windows, and regulator powers differ by jurisdiction and product category. Verify every number and deadline before relying on it.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phase 1: Classify the claim before demanding anything
 
 1. **Ordinary breach/defect:** refund, repair, replacement, price reduction, actual losses. No multiplier without a specific statutory basis.
@@ -20,7 +24,7 @@ Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing
 
 1. Seller in writing with a deadline and a specific remedy; keep the ticket/reference number.
 2. Platform complaint within the platform's dispute window (verify length): ask for escrow/fund freeze, seller identity disclosure, and **advance compensation** where the platform promised it or cannot identify the seller — platform liability rules vary, verify.
-3. Regulator / consumer association complaint: good for pressure, inspection, and a paper trail; usually cannot award you money directly.
+3. Regulator / consumer association complaint: good for inspection and a paper trail; usually cannot award you money directly. File it because the conduct warrants it and state only true facts — never threaten a complaint (or its withdrawal) in exchange for payment; that can cross into extortion.
 4. Mediation, then court (small-claims track where available). Calendar limitation from discovery of the defect/fraud, not just purchase — verify.
 
 ## Prepaid cards and merchant collapse
@@ -67,13 +71,17 @@ Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing
 - Platform advance-compensation and seller-disclosure duties differ by platform terms and local e-commerce law.
 - Prepaid-card regulation (filing, fund custody, single-card limits) and criminal thresholds for absconding merchants vary; check the regulator's current rules. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no unlawful collection tactics.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Fraud-multiplier eligibility: 'fraud' vs mere breach — and the minor-labelling carve-out both ways.
 - Platform advance-compensation & seller disclosure: the platform's duties are a second pocket.
 - Prepaid-card regulation: filing/custody breaches give regulator leverage over the merchant.
 - Evidence of the pitch: ads, livestream claims, chat promises — preserve before they edit.
 - Minimum awards & small-claims cost rules: tiny claims can still be worth filing.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -96,6 +104,8 @@ Use with the chosen jurisdiction file. Multipliers, minimum awards, caps, filing
 - [ ] Arbitration clause, consumer-status defence, or prompt-correction defence left unexamined.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Representation quoted exactly from the captured listing/chat, with URL and capture date preserved.
 - [ ] Refund, multiplier base (price actually paid after discounts/refunds), and losses recomputed line by line.

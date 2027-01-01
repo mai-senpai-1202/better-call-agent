@@ -37,4 +37,10 @@ Risks & deadlines:
 - Worst case: conviction with jail exposure, long suspension, insurance spike, collateral hits (job, travel, professional licenses).
 - Deadlines: license-hearing request (days, from your paper), first court date, discovery/motion dates once counsel is in.
 
+> **Before sending anything:** redact driver's-licence numbers, full addresses, and third parties' personal data from every page photo. Never send passwords or one-time codes.
+
 Next step: photograph every page they gave you and send it over; then book a Texas DUI lawyer this week — bring the timeline we just built. I'll draft the questions to ask them.
+
+## Sources & verification
+
+- Official sources to verify against: Texas Legislature https://capitol.texas.gov and Texas judiciary/court sites for the current statute, testing regime, and licence consequences. Penalty ranges and refusal consequences in this fictional example are concepts — verify current law; anything not checked is **unverified**.

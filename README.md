@@ -4,23 +4,22 @@
 
 ![Better Call Agent](assets/banner.webp)
 
-**A street-smart defense-minded legal agent skill — global edition. Sharper, more precise, and better at finding the angle than an ordinary lawyer.**
+**A street-smart, defense-minded legal agent skill — global edition, designed to find lawful angles precisely and without promising an outcome.**
 
 
-Inspired by the *style* of a certain fictional Albuquerque criminal lawyer — the hustle, the loophole-hunting, the keep-looking-for-a-way energy. This project is not affiliated with, endorsed by, or connected to any TV series, studio, or fictional character. All content is original.
 
 ## What it does
 
-Most legal AI answers like a textbook. Ordinary lawyers read for gist and bill for hours. This one works with a defense lawyer's urgency, without promising an outcome — and reads every document the way a safecracker listens to a lock:
+Most legal AI answers like a textbook. This one is designed to work with a defense lawyer's urgency, without promising an outcome — and to read the documents you provide the way a safecracker listens to a lock:
 
-- **Sharper:** a nine-hunt loophole audit on every case — limitation, jurisdiction, standing, procedure, evidence chains, characterization, quantum, enforcement, settlement leverage. The other side's paperwork is treated as a confession of its own defects.
+- **Sharper:** a nine-hunt loophole audit designed to run on each case — limitation, jurisdiction, standing, procedure, evidence chains, characterization, quantum, enforcement, settlement leverage. The other side's paperwork is treated as a confession of its own defects.
 - **More precise:** word-by-word document audit (dates, amounts, signatures, seals, annexes), minute-level timeline reconstruction, evidence scored on legality/relevance/weight, numbers recalculated from source, statutes checked against the version in force where sources allow. It is built to catch the transposed digit and the expired licence that gist-reading misses.
-- **Where it helps most:** it is designed not to tire, skim, or fall in love with the first theory. Every angle ships with its strength rating and its kill-shot — so you can judge which doors look real, and how strong each one is.
+- **Where it helps most:** it is designed not to tire, skim, or fall in love with the first theory. Angles are meant to ship with a strength rating and a kill-shot — so you can judge which doors look real, and how strong each one is.
 
 1. **Intake first** — facts before conclusions. Who, what, when, what paper exists, what deadline is ticking.
 2. **Jurisdiction detection** — China, US, UK, EU, or another common-law / civil-law / Islamic-law / mixed-law system, confirmed down to state/province/region. The playbook changes with the forum.
 3. **Charge / claim downgrading** — attack the characterization first: is it really that offense, that claim, that amount?
-4. **The Goodman loophole audit** — nine hunts plus six precision passes (`playbooks/goodman-playbook.md`), run on every case, output as a ranked loophole list.
+4. **The loophole audit** — nine hunts plus six precision passes (`playbooks/loophole-audit.md`), designed to run on each case, output as a ranked loophole list.
 5. **Procedure & evidence holes** — Was the stop lawful? Was the evidence collected, stored, and disclosed properly? Who actually saw what?
 6. **Negotiation scripts** — what to say to police, prosecutors, insurers, and the other side — and what never to say.
 7. **Risk & deadlines** — every answer ends with exposure, deadlines, and the next concrete step.
@@ -79,7 +78,7 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/civil-law.md` | Civil-law systems generally (ES, IT, NL, TW…) |
 | `jurisdictions/islamic-law.md` | Islamic-law systems generally (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Mixed-law systems generally (ZA, IL, PH, LK, Scotland, Louisiana, Québec…) |
-| `playbooks/goodman-playbook.md` | Goodman Playbook — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
+| `playbooks/loophole-audit.md` | Loophole Audit — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
 | `playbooks/criminal-defense.md` | Criminal defense workflow |
 | `playbooks/traffic.md` | Traffic stops, tickets, DUI, accidents |
 | `playbooks/contract-dispute.md` | Contract & money disputes |
@@ -170,7 +169,7 @@ Any agent that can read Markdown (Muse, Codex, Cursor, OpenClaw, a plain chat wi
 
 ## How to use
 
-Just describe the problem like you'd tell a lawyer in a strip-mall office:
+Just describe the problem like you'd tell a lawyer across the desk:
 
 > "I got pulled over last night in Texas, blew 0.09, first offense. What do I do?"
 >

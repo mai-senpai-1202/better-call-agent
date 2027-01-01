@@ -3,7 +3,7 @@
 > Copy this file to `jurisdictions/<country-code>.md`, fill every section from official sources, and add the country to the README supported list and the SKILL.md selection menu. No section may be left as a guess: verify it or label it **unverified**.
 
 ## System shape
-- Legal family (common law / civil law / mixed), court structure, who prosecutes, jury or judge-alone, plea/settlement culture.
+- Legal family (common law / civil law / Islamic law / mixed), court structure, who prosecutes, jury or judge-alone, plea/settlement culture.
 
 ## Official sources
 - Legislation portal, court rules, prosecution guidance, sentencing guidance, case-law database. Official URLs only.
@@ -17,6 +17,9 @@
 | Trial |  |  |
 | Sentencing |  |  |
 | Appeal |  |  |
+| Civil claim |  |  |
+| Administrative challenge |  |  |
+| Labor / family (where separate forums exist) |  |  |
 
 ## Evidence & exclusion angles
 - Search/seizure, questioning/silence, identification, expert/forensic, hearsay, disclosure duties, illegally obtained evidence test.

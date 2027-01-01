@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Limitation periods, interest rules, preservation measures, and enforcement tools differ by jurisdiction — verify every number, rate, and deadline before acting.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Core principle
 
 - Win twice: first on liability, then on collectability. A judgment against an empty pocket is paper.
@@ -63,13 +67,17 @@ Use with the chosen jurisdiction file. Limitation periods, interest rules, prese
 - Interest caps, penalty reduction, and guarantor protection rules are local; usury may void more than the excess.
 - Dishonest-debtor lists, travel/consumption restrictions, and wage-garnishment limits exist only in some systems — verify before citing them.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Assignment chain: debt buyers must prove every link and the balance build-up.
 - Limitation & restart events: last payment/acknowledgment dates decide life or death of the claim.
 - Interest & fees stacking: caps, compounding bans, penalty reduction — recount the ledger.
 - Guarantor defences: guarantee period expiry and creditor's own delay release guarantors.
 - Exemptions & instalments: protected income/assets convert lump sums into schedules.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -92,6 +100,8 @@ Use with the chosen jurisdiction file. Limitation periods, interest rules, prese
 - [ ] Assignment chain broken — debt buyer cannot prove every link or the balance build-up.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Ledger recomputed from transfer and repayment records; interest recalculated to the lawful maximum.
 - [ ] IOU checked for borrower identity, amount in figures and words, date, and signature consistency.

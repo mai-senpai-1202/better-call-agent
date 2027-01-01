@@ -35,4 +35,10 @@ Risks and deadlines:
 - Common outcome: the check finds no error and the penalty stands; with 0 points currently, the consequences of the points are manageable, but do not drag it out until it becomes overdue and generates 滞纳金 (zhìnàjīn, late-payment surcharge) or affects the 年检 (niánjiǎn, annual vehicle inspection) (check the specific local rules; do not cite figures before verifying them).
 - Deadlines: the deadlines for 陈述申辩 (chénshù shēnbiàn, statement and defence, i.e. the right to be heard before a penalty), administrative reconsideration, and litigation are as stated on the decision notice. Put the due date in your calendar today and start three days early.
 
+> **Before sending anything:** redact ID numbers, plate numbers beyond what the analysis needs, and third parties' personal data from the notice photo and dashcam frames. Never send passwords or one-time codes.
+
 Next step: first export and send me a photo of the notice and the dashcam video. I will help you check the data item by item, then draft an outline for the appeal materials.
+
+## Sources & verification
+
+- Official sources to verify against: National Laws and Regulations Database https://flk.npc.gov.cn and the deciding authority's own notice (deadlines run from what the notice states). Reconsideration/litigation windows and measurement-tolerance rules here are concepts — verify current law; anything not checked is **unverified**.

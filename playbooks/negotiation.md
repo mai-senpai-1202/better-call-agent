@@ -1,6 +1,6 @@
 # Playbook: Negotiation & settlement
 
-The Goodman core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
+The core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
 
 > **Verify first:** statutes, deadlines, amounts, and procedure in this playbook are a working frame, not current law. Check every cited rule against the chosen jurisdiction's current official text before relying on it; label anything unchecked **unverified** and never state another jurisdiction's number as local law.
 
@@ -36,11 +36,11 @@ The Goodman core skill: every case is a negotiation with a trial-shaped shadow. 
 
 ## Scripts
 
-- Open: "We can resolve this today at [X] with [structure]. That reflects [risk/cost/time] for both sides. After [date], our instructions change."
+- Open: "We can resolve this today at [X] with [structure]. That reflects [risk/cost/time] for both sides." Add a deadline line only if it is true: "After [date], our instructions change" may be said **only** if the instructions genuinely change on that date; an invented deadline or invented instruction change is a false statement, not a tactic.
 - Counter: "I can't sell that to my client. What I can sell is [Y] if you move on [term]."
 - Deadlock: "Let's park [issue], bank what we've agreed in writing, and take instructions on the rest by [time]."
 - Close: "Confirming: [terms]. I'll circulate the draft within the hour; signature by [date] or the offer lapses."
-- Never: ultimatums you won't enforce, invented competing offers, threats of unlawful exposure (extortion is a crime, not a tactic).
+- Never: ultimatums you won't enforce, invented competing offers, invented deadlines or instruction changes, threats of unlawful exposure (extortion is a crime, not a tactic). A "we will file" line requires a genuine, current intention and authority to file.
 
 ## Document structures
 
@@ -57,13 +57,17 @@ The Goodman core skill: every case is a negotiation with a trial-shaped shadow. 
 | Bluff called | Only show cards you actually hold |
 | Emotional escalation | Breaks, written rounds, mediator |
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Their clock: limitation, quarter-end, reserve review — time your offer to their pain.
 - Priced defects: an unfiled procedural defect is worth more in a letter than filed and fixed.
 - Cost-shifting offers: where offer rules exist, a reasonable rejected offer moves their costs.
 - Decision-maker mapping: sell the approver the document they need to say yes.
 - Deadline-anchored offers: tie expiry to a real filing/hearing date, and mean it.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -86,6 +90,8 @@ The Goodman core skill: every case is a negotiation with a trial-shaped shadow. 
 - [ ] Ultimatum or deadline issued that will not be enforced when it passes.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Numbers in the offer recomputed from the file; payment structure, security, and default terms explicit.
 - [ ] Privilege/costs label checked against local rules before the letter is sent (verify current law).

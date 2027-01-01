@@ -51,13 +51,17 @@ Use with the chosen jurisdiction file. Civil law rewards the party with the bett
 | Privilege mistakes | Label settlement letters correctly per local rules |
 | Oral side-deals | Confirm every agreement in writing same day |
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Incorporation: was the harsh clause (arbitration, penalty, jurisdiction) ever validly brought to attention?
 - Annexes & versions: missing/unsigned annexes and swapped price schedules unravel their number.
 - Limitation & acknowledgment: partial payment or written admission may restart — or its absence may kill — the claim.
 - Penalty reduction: liquidated damages grossly above actual loss get cut in many systems.
 - Set-off & counterclaim: their own breach, priced, often settles the case.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -80,6 +84,8 @@ Use with the chosen jurisdiction file. Civil law rewards the party with the bett
 - [ ] Claim filed in court despite a binding arbitration or mandatory mediation step (verify current law).
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Every clause cited checked against the signed version actually held, annexes included.
 - [ ] Loss, interest, and set-off figures recomputed from invoices and payment records, currency stated.

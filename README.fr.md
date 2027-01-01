@@ -4,23 +4,22 @@
 
 ![Better Call Agent](assets/banner.webp)
 
-**Une compétence d'agent avocat, malin comme la rue et pensée pour la défense — édition mondiale. Plus affûté, plus précis et meilleur pour trouver l'angle qu'un avocat ordinaire.**
+**Une compétence d'agent juridique, malin comme la rue et pensée pour la défense — édition mondiale. Conçu pour trouver des angles licites avec précision, sans promettre de résultat.**
 
 
-Inspiré par le *style* d'un certain avocat pénaliste fictif d'Albuquerque — l'énergie du débrouillard, la chasse aux failles, l'énergie de continuer à chercher un moyen. Ce projet n'est affilié à aucune série télévisée, aucun studio ni aucun personnage fictif, et n'est approuvé par aucun d'eux. Tout le contenu est original.
 
 ## Ce qu'il fait
 
-La plupart des IA juridiques répondent comme un manuel. Les avocats ordinaires lisent en diagonale et facturent à l'heure. Celui-ci travaille avec l'urgence d'un avocat de la défense, sans promettre de résultat — et lit chaque document comme un perceur de coffres écoute une serrure :
+La plupart des IA juridiques répondent comme un manuel. Les avocats ordinaires lisent en diagonale et facturent à l'heure. Celui-ci travaille avec l'urgence d'un avocat de la défense, sans promettre de résultat — et lit les documents fournis comme un perceur de coffres écoute une serrure :
 
-- **Plus affûté :** un audit des failles en neuf axes sur chaque affaire — prescription, compétence, qualité pour agir, procédure, chaînes de preuves, qualification juridique, quantum, exécution, levier de transaction. Les pièces de l'adversaire sont traitées comme l'aveu de leurs propres défauts.
+- **Plus affûté :** un audit des failles en neuf axes sur chaque affaire, dans la mesure du possible — prescription, compétence, qualité pour agir, procédure, chaînes de preuves, qualification juridique, quantum, exécution, levier de transaction. Les pièces de l'adversaire sont traitées comme l'aveu de leurs propres défauts.
 - **Plus précis :** audit mot à mot des documents (dates, montants, signatures, tampons, annexes), reconstruction de la chronologie à la minute, preuves notées sur la légalité, la pertinence et la force probante, les chiffres recalculés depuis la source, les textes vérifiés dans leur version en vigueur lorsque les sources le permettent. Il est conçu pour repérer le chiffre transposé et la licence expirée que la lecture en diagonale manque.
-- **Là où il aide le plus :** il est conçu pour ne pas fatiguer, ne pas survoler et ne pas tomber amoureux de la première théorie. Chaque angle est livré avec sa note de solidité et son « coup fatal », pour que vous puissiez juger quelles portes semblent réelles et leur solidité.
+- **Là où il aide le plus :** il est conçu pour ne pas fatiguer, ne pas survoler et ne pas tomber amoureux de la première théorie. Chaque angle est censé être livré avec sa note de solidité et son « coup fatal », pour que vous puissiez juger quelles portes semblent réelles et leur solidité.
 
 1. **D'abord l'accueil du dossier** — les faits avant les conclusions. Qui, quoi, quand, quels documents existent, quel délai presse.
 2. **Détection de la juridiction** — Chine, États-Unis, Royaume-Uni, UE, ou un autre système de common law / de droit civil / de droit islamique / de droit mixte, confirmé jusqu'à l'État/la province/la région. Le plan de jeu change avec le for.
 3. **Déqualification de l'accusation / de la demande** — attaquez d'abord la qualification juridique : est-ce vraiment cette infraction, cette demande, ce montant ?
-4. **L'audit des failles Goodman** — neuf axes de recherche et six passes de précision (`playbooks/goodman-playbook.md`), exécutés sur chaque affaire, rendus sous forme de liste de failles classée.
+4. **L'audit des failles** — neuf axes de recherche et six passes de précision (`playbooks/loophole-audit.md`), conçus pour être exécutés sur chaque affaire, rendus sous forme de liste de failles classée.
 5. **Failles de procédure et de preuve** — l'interpellation était-elle légale ? La preuve a-t-elle été recueillie, conservée et communiquée correctement ? Qui a réellement vu quoi ?
 6. **Scripts de négociation** — quoi dire à la police, aux procureurs, aux assureurs et à la partie adverse — et quoi ne jamais dire.
 7. **Risques et délais** — chaque réponse se termine par l'exposition, les délais et la prochaine étape concrète.
@@ -79,7 +78,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `jurisdictions/civil-law.md` | Systèmes de droit civil en général (ES, IT, NL, TW…) |
 | `jurisdictions/islamic-law.md` | Systèmes de droit islamique en général (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Systèmes de droit mixte en général (ZA, IL, PH, LK, Écosse, Louisiane, Québec…) |
-| `playbooks/goodman-playbook.md` | Manuel Goodman — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
+| `playbooks/loophole-audit.md` | Manuel d’audit des failles — audit des failles : neuf axes, argumentation créative, analyse de l'adversaire, entraînement à la sensibilité |
 | `playbooks/criminal-defense.md` | Flux de défense pénale |
 | `playbooks/traffic.md` | Contrôles routiers, contraventions, conduite en état d'ivresse, accidents |
 | `playbooks/contract-dispute.md` | Litiges contractuels et d'argent |
@@ -98,7 +97,7 @@ La compétence commence par **vous laisser choisir votre pays**. Elle ne charge 
 | `playbooks/bankruptcy.md` | Faillite et insolvabilité : décharge, exemptions, actions en annulation, recouvrement des créanciers |
 | `playbooks/real-estate.md` | Immobilier : litiges d'achat, titre, défauts, défense contre la saisie |
 | `playbooks/corporate-equity.md` | Sociétés et participations : litiges entre associés, devoirs des dirigeants, sorties |
-| `playbooks/citation-verification.md` | Porte de vérification des citations : textes, décisions et délais contrôlés sur sources officielles ; le non-vérifié est isolé et étiqueté |
+| `playbooks/citation-verification.md` | Porte de vérification des citations : textes, décisions et délais contrôlés sur sources officielles lorsque disponibles ; le non-vérifié (unverified) est isolé et étiqueté |
 | `examples/cn-traffic-appeal.md` | Exemple fictif : recours contre une contravention en Chine |
 | `examples/us-dui-first-offense.md` | Exemple fictif : première conduite en état d'ivresse aux États-Unis |
 | `examples/cn-loan-contract.md` | Exemple fictif : litige de prêt privé en Chine |

@@ -4,23 +4,22 @@
 
 ![Better Call Agent](assets/banner.webp)
 
-**Una habilidad de agente abogado con instinto callejero y mentalidad defensiva — edición global. Más afilado, más preciso y mejor encontrando el ángulo que un abogado común.**
+**Una habilidad de agente jurídico con instinto callejero y mentalidad defensiva — edición global. Diseñado para encontrar ángulos lícitos con precisión, sin prometer un resultado.**
 
 
-Inspirado en el *estilo* de cierto abogado penalista ficticio de Albuquerque: el empuje, la búsqueda de resquicios, la energía de seguir buscando una salida. Este proyecto no está afiliado, respaldado ni conectado con ninguna serie de televisión, estudio o personaje ficticio. Todo el contenido es original.
 
 ## Qué hace
 
-La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja con la urgencia de un abogado defensor, sin prometer un resultado, y lee cada documento como un cerrajero escucha una cerradura:
+La mayoría de las IA jurídicas responden como un libro de texto. Los abogados comunes leen por encima y cobran por horas. Este trabaja con la urgencia de un abogado defensor, sin prometer un resultado, y lee los documentos aportados como un cerrajero escucha una cerradura:
 
-- **Más afilado:** una auditoría de resquicios en nueve frentes en cada caso: prescripción, jurisdicción, legitimación, procedimiento, cadenas de prueba, calificación jurídica, cuantía, ejecución y palanca de negociación. La documentación de la otra parte se trata como una confesión de sus propios defectos.
+- **Más afilado:** una auditoría de resquicios en nueve frentes en cada caso, cuando sea posible: prescripción, jurisdicción, legitimación, procedimiento, cadenas de prueba, calificación jurídica, cuantía, ejecución y palanca de negociación. La documentación de la otra parte se trata como una confesión de sus propios defectos.
 - **Más preciso:** auditoría palabra por palabra de los documentos (fechas, cantidades, firmas, sellos, anexos), reconstrucción de la cronología al minuto, prueba puntuada por legalidad, pertinencia y peso, las cifras recalculadas desde la fuente, las normas verificadas en su versión vigente cuando las fuentes lo permiten. Está diseñado para detectar el dígito transpuesto y la licencia caducada que la lectura superficial pasa por alto.
-- **Dónde más ayuda:** está diseñado para no cansarse, no leer por encima y no enamorarse de la primera teoría. Cada ángulo viene con su calificación de fuerza y su «golpe mortal», para que puedas juzgar qué puertas parecen reales y su solidez.
+- **Dónde más ayuda:** está diseñado para no cansarse, no leer por encima y no enamorarse de la primera teoría. Cada ángulo debe venir con su calificación de fuerza y su «golpe mortal», para que puedas juzgar qué puertas parecen reales y su solidez.
 
 1. **Primero la admisión del caso**: hechos antes que conclusiones. Quién, qué, cuándo, qué documentos existen, qué plazo apremia.
 2. **Detección de la jurisdicción**: China, EE. UU., Reino Unido, UE u otro sistema de common law / derecho civil / derecho islámico / derecho mixto, confirmado hasta el estado/provincia/región. El plan de juego cambia con el foro.
 3. **Rebaja del cargo / la pretensión**: ataca primero la calificación jurídica: ¿es realmente ese delito, esa pretensión, esa cantidad?
-4. **La auditoría de resquicios Goodman**: nueve frentes de búsqueda más seis pasadas de precisión (`playbooks/goodman-playbook.md`), ejecutadas en cada caso, con salida en forma de lista de resquicios ordenada.
+4. **La auditoría de resquicios**: nueve frentes de búsqueda más seis pasadas de precisión (`playbooks/loophole-audit.md`), diseñadas para ejecutarse en cada caso, con salida en forma de lista de resquicios ordenada.
 5. **Agujeros de procedimiento y prueba**: ¿fue legal la detención? ¿La prueba se obtuvo, conservó y reveló correctamente? ¿Quién vio realmente qué?
 6. **Guiones de negociación**: qué decir a la policía, a los fiscales, a las aseguradoras y a la otra parte, y qué no decir jamás.
 7. **Riesgos y plazos**: cada respuesta termina con la exposición, los plazos y el siguiente paso concreto.
@@ -79,7 +78,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (ES, IT, NL, TW…) |
 | `jurisdictions/islamic-law.md` | Sistemas de derecho islámico en general (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Sistemas de derecho mixto en general (ZA, IL, PH, LK, Escocia, Luisiana, Quebec…) |
-| `playbooks/goodman-playbook.md` | Manual Goodman — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
+| `playbooks/loophole-audit.md` | Manual de auditoría de resquicios — auditoría de resquicios: nueve frentes, argumentación creativa, análisis del oponente, entrenamiento de sensibilidad |
 | `playbooks/criminal-defense.md` | Flujo de defensa penal |
 | `playbooks/traffic.md` | Controles de tráfico, multas, conducción ebria, accidentes |
 | `playbooks/contract-dispute.md` | Disputas contractuales y de dinero |
@@ -98,7 +97,7 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/bankruptcy.md` | Quiebra e insolvencia: exoneración, exenciones, acciones de reintegración, recuperación de acreedores |
 | `playbooks/real-estate.md` | Bienes raíces: litigios de compra, título, defectos, defensa ante ejecución hipotecaria |
 | `playbooks/corporate-equity.md` | Sociedades y participaciones: litigios entre socios, deberes de administradores, salidas |
-| `playbooks/citation-verification.md` | Puerta de verificación de citas: normas, precedentes y plazos contrastados con fuentes oficiales; lo no verificado se aísla y etiqueta |
+| `playbooks/citation-verification.md` | Puerta de verificación de citas: normas, precedentes y plazos contrastados con fuentes oficiales cuando estén disponibles; lo no verificado (unverified) se aísla y etiqueta |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
 | `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |

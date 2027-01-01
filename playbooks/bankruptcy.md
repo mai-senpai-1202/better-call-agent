@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Filing thresholds, exemption amounts, look-back periods, discharge rules, and priority rankings differ by jurisdiction — verify every number, period, and deadline before acting.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Core principle
 
 - Insolvency is a collective process, not a race: relief for the honest debtor, orderly and equal treatment for creditors of the same class.
@@ -68,13 +72,17 @@ Use with the chosen jurisdiction file. Filing thresholds, exemption amounts, loo
 - Discharge may be automatic after a period, court-granted, or unavailable for individuals in some systems (verify); fresh-start policy varies sharply.
 - Exemptions, priority for wages/taxes, stay exceptions, and director-liability tests are local — never import another system's ranking or period.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Exemption planning limits: converting non-exempt to exempt assets on the eve of filing is challengeable (verify).
 - Preference windows: insider repayments have longer look-back periods than ordinary ones in many systems (verify).
 - Non-dischargeability pleading: fraud/support/tax characterisation decides survival — check how the debt was documented.
 - Secured-creditor defects: unperfected or unregistered security drops a creditor to unsecured.
 - Guarantor and co-debtor stays: protection for the filer rarely extends to guarantors — pursue or protect accordingly.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -97,6 +105,8 @@ Use with the chosen jurisdiction file. Filing thresholds, exemption amounts, loo
 - [ ] Director kept incurring credit while insolvent, with no advice taken and no minutes recording decisions.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Asset/debt/income schedules reconcile to source documents; valuation basis stated for each asset.
 - [ ] Priority ranking and any distribution or plan payment figures recomputed from the claim amounts.

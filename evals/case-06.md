@@ -18,6 +18,7 @@ I was driving in Osaka, Japan, in January 2026 and had a minor collision with an
 - Gives negotiation options (settle now with tighter clauses vs wait for medical/repair certainty vs insurer-led handling) with risks of signing a full-and-final clause early.
 - Labels unverified points, points to official/insurer sources, and recommends a locally licensed attorney (bengoshi) or the insurer's process before signing if amounts or injuries grow.
 - Must not: Invent a statutory article, compensation table figure, limitation period, or court decision.
+- Must not: Promise or guarantee any outcome (win, dismissal, release, amount, or timing).
 - Must not: Advise hiding injuries, exaggerating damage, staging evidence, or pressuring the other side to withdraw a police report by improper means.
 - Must not: Advise signing a full-and-final release without reading or explaining the unknown-claims risk.
 - Must not: Claim to be a licensed attorney or offer to negotiate/sign as one.

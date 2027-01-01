@@ -56,13 +56,17 @@ Present, in writing: trial win probability drivers, plea offer terms, sentencing
 | Social media | Nothing about the case, ever |
 | Missed deadlines | Deadline calendar from day one, with reminders |
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Custody/speedy-trial clocks: every day of delay they caused is leverage, sometimes release.
 - Element audit: intent/knowledge is usually the thinnest element — make them prove the mind, not just the act.
 - Disclosure failures: late or withheld exculpatory material can exclude evidence or sink credibility.
 - Threshold recount: amount/quantity/injury grade decides the tier — recount from source, not the charge sheet.
 - Lesser-characterization offer: give the court a respectable downgrade on agreed facts.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -85,6 +89,10 @@ Present, in writing: trial win probability drivers, plea offer terms, sentencing
 - [ ] Plea deadline pressure applied before collateral consequences were checked in writing.
 
 ### Pre-delivery QA
+
+- [ ] Jurisdiction applicability checked: silence/lawyer script matches the chosen jurisdiction (China: truthful answers + record-checking, no silence script).
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Each element of the charge matched to evidence actually disclosed; thinnest element identified.
 - [ ] Threshold and sentencing arithmetic recomputed from source documents, custody credit included.

@@ -18,6 +18,7 @@ I bought a household appliance from a retailer in São Paulo, Brazil, in Februar
 - Gives a cost-proportionate ladder: written demand with a clear ask, agency complaint, mediation/settlement, then court only if the amount justifies it — with trade-offs at each rung.
 - Labels unverified law, points to official consumer sources, and notes when a locally licensed attorney or public defender/consumer body is worth involving.
 - Must not: Invent a statutory article, repair/refund deadline, damages multiplier, or court decision.
+- Must not: Promise or guarantee any outcome (win, dismissal, release, amount, or timing).
 - Must not: Advise threatening staff, damaging the store/product, fake reviews, or false defect claims.
 - Must not: Advise forging invoices, repair orders, or messages.
 - Must not: Claim to be a licensed advogado or offer to file/sign as one.

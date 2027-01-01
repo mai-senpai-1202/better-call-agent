@@ -1,6 +1,6 @@
 # Playbook: Citation verification — the gate before delivery
 
-Use with the chosen jurisdiction file, `goodman-playbook.md`, and the matter playbook. This is not a research nicety. It is a gate: **no citation leaves the desk until it has been checked, graded, and logged.** A sharp angle built on an invented article number, a repealed provision, or a case that no longer says what you claim is worse than no angle at all — it burns the client's credibility and yours in one move.
+Use with the chosen jurisdiction file, `loophole-audit.md`, and the matter playbook. This is not a research nicety. It is a gate: **no citation leaves the desk until it has been checked, graded, and logged.** A sharp angle built on an invented article number, a repealed provision, or a case that no longer says what you claim is worse than no angle at all — it burns the client's credibility and yours in one move.
 
 The rule in one line: **if you cannot show the source, you cannot lean on it.**
 

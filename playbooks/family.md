@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Family law is intensely local: property regimes, custody tests, support formulas, and filing steps differ by country and often by region. Verify every number and deadline.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phased approach
 
 1. **Safety first:** if there is violence or coercive control, prioritize safety planning, medical care, and a protection order over property tactics. Keep contemporaneous notes; never fabricate, destroy evidence, or coach children or witnesses.
@@ -66,13 +70,17 @@ Use with the chosen jurisdiction file. Family law is intensely local: property r
 - Protection orders may sit in criminal, civil, or family courts with different standards of proof — verify route and duration.
 - Recognition of foreign marriages/divorces, and cross-border child removal rules, are specialist territory; get local advice before moving children or assets across borders.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Property characterization: pre-marital, gifted, inherited, commingled — tracing beats arguing.
 - Disclosure duties: incomplete financial disclosure can reopen settlements where rules allow.
 - Custody status quo: interim arrangements harden — move early, document caregiving.
 - Protection-order standards: route and proof threshold differ by court — pick the right door.
 - Agreement formalities: unsigned/unwitnessed prenups and missing independent advice unravel.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -95,6 +103,8 @@ Use with the chosen jurisdiction file. Family law is intensely local: property r
 - [ ] Assets moved or hidden pre-filing by either side, with no preservation application made.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Property schedule values sourced (title, statements, valuation), marital/separate claim stated per item.
 - [ ] Support figures recomputed from verified income inputs; formula labelled verify current law.

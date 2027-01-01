@@ -15,7 +15,7 @@
 - Singapore: https://sso.agc.gov.sg
 - Hong Kong: https://www.elegislation.gov.hk
 - Ireland: https://www.irishstatutebook.ie
-- Case law: official court sites; AustLII/CanLII/NZII as free mirrors (verify against official reports for citation).
+- Case law: official court sites; AustLII/CanLII/NZLII as free mirrors (verify against official reports for citation).
 
 ## Procedure stages & deadline concepts
 
@@ -65,3 +65,16 @@
 | Bail breach | Casual condition compliance | Diary every condition |
 | Plea collateral damage | Immigration/license | Check before pleading |
 | Disclosure assumed complete | Trusting the brief | Written demands, audit the list |
+
+## Country Playbook Appendix (family skeleton — verify nationally)
+
+- **Procedure map:** arrest/charge → bail → disclosure/discovery → preliminary/committal stage in some systems → trial (jury or judge-alone by offence/election) → sentencing → appeal (often leave-based).
+- **Deadlines:** election, disclosure, limitation, and appeal windows are national/state rules; verify current day-counts from official sources, never borrow another country's.
+- **Court hierarchy:** magistrates'/lower court → trial court → intermediate appeal court → supreme court; names and routes differ (and, in federations, split federal/state). Confirm locally.
+- **Negotiation culture:** plea/charge negotiation is normal; early-plea sentencing discounts are common — price the discount stage before advising delay.
+- **Evidence points:** exclusionary rules for improperly obtained evidence vary in strength (strong in the US, discretionary balancing elsewhere); hearsay and bad-character regimes are statute-specific — verify nationally.
+
+## Street rights: stops, ID checks, and searches (family skeleton — verify nationally)
+
+- Most common-law systems give a caution on arrest/questioning and some right to silence, but the wording, adverse-inference consequences, ID duties, and search-consent rules differ by country (and state/province). Quote only the chosen country's official caution; never import the US Miranda wording elsewhere.
+- Script only what local law supports: identity/document duties first, then the local silence/counsel line if one exists. Verify from official sources before scripting.

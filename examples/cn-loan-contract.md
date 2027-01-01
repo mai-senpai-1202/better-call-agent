@@ -43,4 +43,10 @@ Risks and deadlines:
 - Common outcome: the 170,000-yuan transfer portion is solid; the 30,000 yuan in cash depends on the combination of the WeChat admission and the withdrawal record, and success turns on how complete the evidence is. If the other side has no assets, even winning may lead to 执行难 (zhíxíng nán, difficulty of enforcement), so before suing, first find out what assets he has, and separately assess whether 保全 (bǎquán, preservation measures / attachment of assets) is worthwhile (verify the fees and security requirements).
 - Worst outcome: the cash portion is not recognised, or a limitation-period defence succeeds — so calculate the limitation table first and preserve the evidence first, then discuss the timing of suit.
 
+> **Before sending anything:** redact ID numbers, bank account numbers, full addresses, and third parties' personal data from every photo/statement — the analysis needs amounts, dates, signatures, and memo fields, not identifiers. Never send passwords or one-time codes.
+
 Next step: send me a photo of the original IOU, the 170,000-yuan statement, the withdrawal record, and that complete WeChat record. I will help you arrange an evidence timeline and a limitation table, and then settle the amount to claim and your settlement bottom line.
+
+## Sources & verification
+
+- Official sources to verify against before relying on any statement above: National Laws and Regulations Database https://flk.npc.gov.cn and the Supreme People's Court https://www.court.gov.cn . Interest standards, burden-of-proof/appraisal procedure, and limitation mechanics in this fictional example are labelled concepts — verify current law; anything not checked there is **unverified**.

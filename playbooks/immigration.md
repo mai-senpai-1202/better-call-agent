@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Immigration is the most jurisdiction-bound area in this set: categories, points tests, appeal rights, and removal procedures differ completely between China, the US, the UK, and the EU. Verify every category, deadline, and remedy before relying on it.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phase 1: Classify the problem before advising anything
 
 1. **Where is the person, and what status do they hold now?** Outside applying for entry, inside on temporary status, inside without status, detained, or facing removal — each posture has different rights, forums, and clocks.
@@ -85,13 +89,17 @@ Use with the chosen jurisdiction file. Immigration is the most jurisdiction-boun
 - **UK:** points-based work routes with licensed sponsors and salary thresholds; appeal rights mainly for protection and human-rights claims, administrative review for points-based refusals; family-route financial requirement and 10-year private-life route concepts — verify current figures.
 - **EU:** Schengen short-stay rules vs member-state long-stay competence; Dublin responsibility-allocation for asylum, EU family-reunification directive with national variations, Blue Card for highly skilled workers. The deciding state determines the procedure. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no sham marriages or employment.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Ignored evidence / wrong threshold: caseworking error is the fastest administrative-review win.
 - Suspensive vs non-suspensive appeal: whether you can stay while fighting changes everything.
 - Voluntary departure: shorter bans and preserved credibility vs enforced removal.
 - Human-rights / children's best interests: the fallback when the rules themselves are not met.
 - Reapplication vs appeal: fixing the documented gap often beats winning the argument.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -114,6 +122,8 @@ Use with the chosen jurisdiction file. Immigration is the most jurisdiction-boun
 - [ ] Detention continued without required reviews, or bail refused without reasons (verify current law).
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Refusal ground quoted exactly; each ground matched to evidence submitted or now supplied.
 - [ ] Funds, salary, residence, and absence calculations recomputed against thresholds labelled verify current law.

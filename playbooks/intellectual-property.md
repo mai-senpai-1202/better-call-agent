@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Registration systems, infringement tests, damages multipliers, and limitation periods differ sharply by jurisdiction and by right. Verify every number, deadline, and filing route before relying on it.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Phase 1: Identify the right, the owner, and the clock
 
 1. Pin down which right is actually in play: registered trademark, unregistered mark / trade dress, copyright, patent (invention / utility / design), or trade secret. Each has a different owner, proof of title, and infringement test — do not plead them as one blob.
@@ -82,13 +86,17 @@ Use with the chosen jurisdiction file. Registration systems, infringement tests,
 - **US:** trademark rights arise from use, registration adds presumptions; copyright statutory damages and fees usually require timely registration; fair use is open-ended and factor-based; patent post-grant review and fee-shifting for exceptional cases — verify.
 - **UK/EU:** registered rights dominate; EU-wide unitary rights vs national rights and Brexit-era UK clones need checking; fair dealing is category-based; groundless-threats liability and loser-pays costs change settlement math. Bottom line everywhere: no fabricated evidence, no destroyed records, no collusive testimony, no false takedowns.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Non-use / abandonment: an unused registration is a cancellation target, not a weapon.
 - Descriptive & nominative fair use: naming or describing is not always infringing.
 - Ownership gaps: contractor and founder-held rights quietly sink otherwise strong claims.
 - Fair use / fair dealing: criticism, parody, and transformative use can defeat a takedown.
 - Validity counterattack: prior art and descriptiveness turn the plaintiff's right into the issue.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -111,6 +119,8 @@ Use with the chosen jurisdiction file. Registration systems, infringement tests,
 - [ ] Warning letter overclaims the right or demands payment untethered to a damages theory.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Registration numbers, status, and ownership checked against the register on the day of sending.
 - [ ] Damages theory (lost profits, infringer's profits, royalty, multiplier basis) recomputed and sourced.

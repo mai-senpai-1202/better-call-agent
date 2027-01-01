@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Registration rules, cooling-off rights, deposit forfeiture, foreclosure procedure, and limitation periods differ by jurisdiction — verify every number, period, and deadline before acting.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Core principle
 
 - In land, paper and registration usually beat promises: the register, the signed contract, and the money trail decide most disputes.
@@ -67,13 +71,17 @@ Use with the chosen jurisdiction file. Registration rules, cooling-off rights, d
 - Cooling-off rights, deposit caps, seller disclosure, and agent licensing are statutory and local; none should be assumed from another system.
 - Foreclosure may be judicial or non-judicial, with very different notice, cure, and deficiency rules (verify); deficiency liability after sale varies.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Registration race: an unregistered contract may lose to a later registered buyer or mortgagee (verify priority).
 - Forfeiture limits: deposit/penalty clauses above lawful caps may be reduced or void (verify).
 - Disclosure gaps: agent statements and seller silence can unwind a completed sale in some systems.
 - Notice-and-cure traps: termination without required notice is itself a breach.
 - Easement by long use: prescriptive claims turn on qualifying periods and interruption (verify).
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -96,6 +104,8 @@ Use with the chosen jurisdiction file. Registration rules, cooling-off rights, d
 - [ ] Boundary claimed from fence lines or long use without survey or qualifying-period check.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Price, deposit, delay damages, and arrears figures recomputed from contract and statements.
 - [ ] Register entries and title objections checked against a current search, not the agent's summary.

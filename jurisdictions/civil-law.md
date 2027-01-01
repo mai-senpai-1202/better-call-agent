@@ -68,3 +68,16 @@
 | Penal order accepted by silence | Looks like a bill | Object or consciously accept |
 | Signing foreign-language statements | Custody pressure | Interpreter + lawyer first |
 | Prescription miscalculated | Guessing periods | Compute from code text, show working |
+
+## Country Playbook Appendix (family skeleton — verify nationally)
+
+- **Procedure map:** police/prosecutor investigation → dossier → trial before professional judges (lay assessors in some systems); civil claims often written-first with court-appointed experts; victim civil-party claims may ride inside the criminal case. Confirm the chosen country's actual route.
+- **Deadlines:** custody caps, objection windows to penal orders, appeal/cassation windows — each starts from a defined service event; verify current day-counts in the national code, never borrow another country's.
+- **Court hierarchy:** first instance → appeal (fact+law in many systems) → cassation/supreme court (law); constitutional court where one exists. Confirm names and routes nationally.
+- **Negotiation culture:** settlement and mediation are structurally encouraged in many civil systems; plea-style bargains exist in some (penal orders, negotiated judgments) — verify what the chosen country allows.
+- **Evidence points:** free evaluation of evidence; exclusion of illegally obtained evidence is narrower and more variable than in the US — check the national test before promising exclusion.
+
+## Street rights: stops, ID checks, and searches (family skeleton — verify nationally)
+
+- ID duties, stop-and-search powers, and custody rights are **national**: many civil-law states require carrying or producing ID on lawful demand; there is generally no US-style Miranda warning, but EU states must inform suspects of rights (silence, lawyer, interpretation) under EU directives/ECHR, with a Letter of Rights on arrest.
+- Do not import a silence/refusal script from another system: say what national law requires, note officer, reason, and exact words, and reserve objections for the written procedure. Verify the chosen country's wording from its official sources before scripting any line.

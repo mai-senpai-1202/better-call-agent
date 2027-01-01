@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Medical liability rules, appraisal systems, compensation heads, and deadlines differ sharply by jurisdiction — verify every number, period, and forum before acting.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Core principle
 
 - The medical record and the expert appraisal decide most cases. Secure the record first; argue later.
@@ -62,13 +66,17 @@ Use with the chosen jurisdiction file. Medical liability rules, appraisal system
 - No-fault compensation schemes, caps on non-economic loss, and mandatory mediation exist in some systems and not others.
 - Record-copying, sealing, and retention rights, and regulator complaint effects, are local — verify before promising outcomes.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Record integrity: late entries, altered notes, missing pages — seal/copy early, compare versions.
 - Informed consent: undisclosed material risks can establish liability even if surgery was competent.
 - Appraisal credentials & scope: expired licence or out-of-specialty appraiser guts the opinion.
 - Causation apportionment: underlying disease vs treatment contribution — percentages are money.
 - Limitation discovery rules: when the patient knew or should have known starts the clock.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -91,6 +99,8 @@ Use with the chosen jurisdiction file. Medical liability rules, appraisal system
 - [ ] Quantum padded: duplicate bills, unrelated treatment, unproven earnings, no mitigation.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Chronology checked page-by-page against the sealed record; inconsistencies flagged, not smoothed over.
 - [ ] Quantum table recomputed, each head receipted and causally linked, caps labelled verify current law.

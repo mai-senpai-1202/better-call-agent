@@ -1,6 +1,6 @@
 # Islamic-law systems (general)
 
-> Load when the user picks a country where Islamic law (Sharia) is a formal source of law and no country-specific file exists — e.g., Saudi Arabia, Iran, Pakistan, Malaysia, the United Arab Emirates, Egypt, Jordan, Morocco, Indonesia (Aceh). **The degree of application varies enormously by country and by subject**: some states apply it across criminal, family, and civil law; others confine it to personal-status (family/inheritance) matters while commercial and criminal law are codified on civil- or common-law lines. This file is the shared skeleton, not a substitute. Verify the chosen country's current codified law from official sources; never assume a classical rule is in force there, and never assume it is not.
+> Load when the user picks a country where Islamic law (Sharia) is a formal source of law and no country-specific file exists — e.g., Saudi Arabia, Iran, Pakistan, Malaysia, the United Arab Emirates, Egypt, Jordan, Morocco; Indonesia only for Aceh qanun / religious-court personal-status matters (nationally mixed — route via `mixed-law.md`). **The degree of application varies enormously by country and by subject**: some states apply it across criminal, family, and civil law; others confine it to personal-status (family/inheritance) matters while commercial and criminal law are codified on civil- or common-law lines. This file is the shared skeleton, not a substitute. Verify the chosen country's current codified law from official sources; never assume a classical rule is in force there, and never assume it is not.
 
 ## Shared skeleton
 
@@ -29,7 +29,7 @@
 - Pakistan: https://pakistancode.gov.pk ; Federal Shariat Court https://www.federalshariatcourt.gov.pk
 - Malaysia: https://www.agc.gov.my (Attorney General's Chambers, federal laws); state enactments via each state's official gazette / JKSM https://www.jksm.gov.my
 - UAE: https://uaelegislation.gov.ae (federal legislation portal)
-- Egypt: Official Gazette via https://www.cc.gov.eg (Supreme Constitutional Court) and ministry portals; Jordan: https://www.lob.jo (Legislation and Opinion Bureau); Morocco: https://www.sgg.gov.ma (Secretariat-General of Government, Bulletin officiel)
+- Egypt: laws via the official gazette (Al-Waqa'i al-Misriya) and ministry portals; Supreme Constitutional Court https://www.cc.gov.eg (court decisions, not the gazette); Jordan: https://www.lob.jo (Legislation and Opinion Bureau); Morocco: https://www.sgg.gov.ma (Secretariat-General of Government, Bulletin officiel)
 - Court decisions and diya/penalty updates: official gazettes and judiciary sites of the chosen country. Label anything not verified from these as **unverified**.
 
 ## Procedure stages & deadline concepts
@@ -83,3 +83,16 @@
 | State/province variation | Malaysia, Aceh, federal states | Confirm the state/province before any analysis |
 | Unrecorded pardon/settlement | Private-right offences, family | Court-recorded sulh wherever the code requires it |
 | Diya/amount figures from memory | Annual official updates | Verify current official figure, label unverified if not |
+
+## Country Playbook Appendix (family skeleton — verify nationally)
+
+- **Procedure map:** forum first — civil, Sharia/religious, or customary court decides procedure, evidence, and appeal route; personal-status matters often sit in religious courts while commercial/criminal matters sit in codified civil/common-law courts. Confirm the forum for this subject and these parties.
+- **Deadlines:** custody, appeal, and limitation rules are codified nationally (and, in Malaysia/Nigeria-type systems, at state level for Sharia matters); verify current day-counts from the code in force on the operative date.
+- **Court hierarchy:** trial court → appeal court → supreme/constitutional court, with religious-court ladders running in parallel in dual systems. Confirm which ladder this case climbs.
+- **Negotiation culture:** sulh (reconciliation) and mediation are structurally favored and sometimes mandatory, especially in family and qisas/diya matters — a genuine settlement offer is both culture and leverage.
+- **Evidence points:** classical testimony/confession/oath rules survive only as codified; documentary and expert evidence are statutory. The doubt principle (shubha) and confession retraction are defense levers only where the code in force retains them — verify.
+
+## Street rights: stops, ID checks, and searches (family skeleton — verify nationally)
+
+- There is no family-wide caution: ID duties, questioning rights, and search powers are set by each state's codified criminal procedure (and, for religious offences, by the enforcing authority's statute). Never import a Miranda-style script.
+- Produce ID as national law requires, note the officer/authority, stated basis, and exact words, and verify the chosen country's custody and counsel rights from official sources before scripting any refusal or silence line. Indonesia: Sharia-based qanun enforcement is Aceh-only; elsewhere national (mixed) law governs street encounters.

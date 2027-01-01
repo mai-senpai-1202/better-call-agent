@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Landlord–tenant law is intensely local: notice periods, deposit deadlines, eviction steps, and repair duties differ by country and often by state/province/city. Verify every number and deadline.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## First principles
 
 1. No self-help, ever: no lock changes, no utility shutoffs, no removing doors/belongings, no threats to force a tenant out. In most systems that creates liability larger than the rent owed — verify locally.
@@ -60,13 +64,17 @@ Use with the chosen jurisdiction file. Landlord–tenant law is intensely local:
 - **US:** state (sometimes city) law controls everything: eviction notice types/periods, deposit caps and return deadlines with possible multiple-damage penalties, habitability and retaliation rules — verify state and city. Some cities add rent control and just-cause eviction limits.
 - **UK:** assured shorthold tenancies historically split into no-fault (Section 21 concept) and fault-based (Section 8 concept) routes, with deposit protection in an authorized scheme and strict notice validity — this area has been under reform, so verify current law before relying on either route.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Notice validity: wrong form/period/service may void eviction notices in strict systems — verify the local form, period, and cure rules.
 - Deposit protection & deadlines: late protection/return triggers penalties in many jurisdictions.
 - Habitability & repair duties: documented defects support rent reduction and defence.
 - Retaliation rules: eviction after complaints may be barred or presumed retaliatory.
 - No self-help: lockouts and utility shutoffs create counter-liability for landlords.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -89,6 +97,8 @@ Use with the chosen jurisdiction file. Landlord–tenant law is intensely local:
 - [ ] Claimant not the owner/landlord of record, agent without authority, or wrong tenant named.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Ledger and deposit arithmetic recomputed; wear separated from damage, invoices matched to items.
 - [ ] Notice form, period, and service method checked against current local rules before filing.

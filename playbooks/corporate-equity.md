@@ -2,6 +2,10 @@
 
 Use with the chosen jurisdiction file. Oppression remedies, derivative-action standing, transfer restrictions, inspection rights, and valuation rules differ by jurisdiction — verify every number, threshold, and deadline before acting.
 
+## Verify first
+
+Deadlines, thresholds, amounts, and procedure in this playbook are concepts, not numbers to recite: verify each one against the current official text for the chosen country and region (sources in the jurisdiction file) before relying on it, and label anything you cannot verify **unverified**. Then run the citation gate below before delivery.
+
 ## Core principle
 
 - The constitution/articles, shareholders' agreement, and share register are the battlefield map — read all three before taking a position.
@@ -67,13 +71,17 @@ Use with the chosen jurisdiction file. Oppression remedies, derivative-action st
 - Share transfer may require notarial form, registration, or company consent in civil-law systems, while common-law systems often turn on articles and the register — verify what makes a transfer effective.
 - Inspection rights, standing thresholds, and buyout valuation conventions (discounts, dates) are local; never import another system's test.
 
-## Loophole quick-check (run with `goodman-playbook.md`)
+## Loophole quick-check (run with `loophole-audit.md`)
 
 - Register vs reality: unregistered transfers and nominee holdings decide who can sue and vote.
 - Pre-emption/ROFR procedure: defective offer notices can void a transfer to an outsider.
 - Dilution plays: share issues for improper purpose are challengeable even if formally authorised.
 - Unpaid capital calls: a cheap share price may hide a callable contribution liability.
 - Tag/drag triggers: drag clauses can force a sale; tag clauses can block a control premium kept by insiders.
+
+## Citation gate (mandatory before delivery)
+
+Before delivering anything from this playbook, run `citation-verification.md`: log every statute, case, deadline, amount, and threshold you cite in the citation ledger, grade each green/yellow/red against the official source, isolate NOT_FOUND and red items so they carry no conclusion, label yellow items **unverified** with where to check, and sign off its pre-delivery checklist. No citation from this playbook leaves the desk unchecked.
 
 ## Checklist
 
@@ -96,6 +104,8 @@ Use with the chosen jurisdiction file. Oppression remedies, derivative-action st
 - [ ] Reflective-loss bar ignored — company harm pleaded as a duplicative personal claim.
 
 ### Pre-delivery QA
+
+- [ ] Citation gate run: ledger complete, green/yellow/red graded, NOT_FOUND/red isolated, yellow labelled unverified (`citation-verification.md`).
 
 - [ ] Holdings, unpaid capital, and register entries verified against the register, not the cap-table summary.
 - [ ] Valuation inputs (earnings normalisation, discount/premium basis) recomputed and sourced.

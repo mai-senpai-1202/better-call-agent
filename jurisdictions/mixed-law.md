@@ -79,3 +79,16 @@
 | Bilingual divergence | Two authoritative texts | Compare versions; check prevailing-text rule |
 | Unenforceable settlement | Customary/religious agreement, no registration | Record/approve in the form the civil system recognizes |
 | Importing neighbor rules | Scotland≠England, Louisiana≠Texas, Québec≠Ontario | Confirm state/province/region first |
+
+## Country Playbook Appendix (family skeleton — verify nationally)
+
+- **Procedure map:** identify which tradition governs this subject in this court first; procedure usually follows one ingredient (often common-law adversarial or civil-law written), substance another. Map forum → procedure → appeal ladder for the actual mix.
+- **Deadlines:** limitation and appeal windows follow the governing tradition/statute for that subject; verify current day-counts from official sources — do not average the ingredients.
+- **Court hierarchy:** often unified at the top (one supreme/constitutional court) even when lower courts or applicable law are plural; religious/customary courts may have their own ladders for personal status.
+- **Negotiation culture:** mediation/settlement expectations follow the forum's tradition; costs consequences of offers differ between common-law and civil-law ingredients — verify locally.
+- **Evidence points:** admissibility follows the procedural ingredient; precedent binds in common-law areas and persuades in civil-law areas. Check which ingredient's evidence rules the trial court actually applies.
+
+## Street rights: stops, ID checks, and searches (family skeleton — verify nationally)
+
+- No mixed-system-wide script exists: caution wording, silence rights, ID duties, and search powers come from the governing national/subnational statute (Scotland → `uk.md`; Louisiana → `us.md`; Québec → `ca.md`).
+- Never import another ingredient's script. Verify the exact local wording and consequences of silence/refusal from official sources before scripting.

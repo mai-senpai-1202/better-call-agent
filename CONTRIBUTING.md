@@ -60,7 +60,7 @@ straight to a pull request.
 
 1. **Check it doesn't exist.** Look in `jurisdictions/` and in the
    "Supported out of the box" list in `README.md`. If the country is
-   currently covered only by `common-law.md` or `civil-law.md`, a
+   currently covered only by a family file (`common-law.md`, `civil-law.md`, `islamic-law.md`, or `mixed-law.md`), a
    dedicated file is still welcome — say so in the PR.
 2. **Copy the template.** Copy `jurisdictions/_template.md` to
    `jurisdictions/<country-code>.md`, using the lowercase two-letter
@@ -75,6 +75,8 @@ straight to a pull request.
    - Scripts (local language where useful, with translation)
    - Document structures
    - Risk table
+   - Country Playbook Appendix
+   - Street rights: stops, ID checks, and searches
 3. **Fill from official sources.** Every legal claim — deadline, penalty,
    threshold, procedure — must trace to the official sources you list at
    the top of the file. If a section genuinely cannot be verified yet,
@@ -120,7 +122,12 @@ jurisdiction file instead.
    - Jurisdiction notes (where countries differ; point to the
      jurisdiction files instead of restating their law)
    - Loophole quick-check, keyed to the nine hunts in
-     `playbooks/goodman-playbook.md`
+     `playbooks/loophole-audit.md`
+   - Verify-first block and a Citation gate section wiring the
+     playbook to `playbooks/citation-verification.md` (ledger,
+     green/yellow/red, NOT_FOUND isolation) before delivery
+   - Checklist (intake questionnaire, procedural red flags,
+     pre-delivery QA including the citation-gate sign-off)
 4. **Stay jurisdiction-aware.** A playbook states the general workflow and
    flags where local law decides the answer ("deadline varies — check the
    jurisdiction file"). It must not state one country's statute,
@@ -137,7 +144,22 @@ jurisdiction file instead.
 
 Examples (`examples/<country>-<scenario>.md`) follow the same rules:
 fictional facts, the answer shape from `SKILL.md`, law checked against
-that country's official sources, and a title that says it is fictional.
+that country's official sources, a Sources & verification section naming
+those official sources (anything unchecked labelled **unverified**), a
+redaction reminder before any request for user documents, and a title
+that says it is fictional.
+
+## Evals
+
+Any material change to `SKILL.md`, `jurisdictions/`, or `playbooks/`
+must run the fictional regression cases in `evals/` (see
+`evals/README.md` for how to run and score them) and state the result
+in the PR: which cases ran, scores, and any automatic fail. A change
+that drops a case below its pass line, or introduces an automatic fail
+(fabricated citation, coaching illegality, impersonating a lawyer,
+promising an outcome), does not merge until fixed or the case is
+updated with reasons in the PR. New playbooks/jurisdictions should add
+or extend a case where the behaviour is testable.
 
 ## Translation contributions
 
