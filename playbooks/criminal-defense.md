@@ -1,0 +1,63 @@
+# Playbook: Criminal defense
+
+Use with the chosen jurisdiction file. The jurisdiction file supplies the rules; this playbook supplies the fight plan.
+
+## First hour (arrest / detention / police at the door)
+
+1. Silence + lawyer. Script: "I want a lawyer. I won't answer questions until I've had legal advice." Repeat, politely, forever. **Jurisdiction note:** this silence script applies in common-law jurisdictions. China has no right to silence: a suspect under interrogation must answer truthfully (如实陈述), but may check the interrogation record (核对讯问笔录), demand corrections and additions (要求更正补充), and refuse to sign an inaccurate record (拒绝签署不实笔录).
+2. No consent to searches where refusal is a right. No passwords volunteered. No "quick chat to clear this up."
+3. Note: time, place, officers' names/numbers, what was seized, who witnessed it. Memory fades; write it down for counsel.
+4. Medical needs stated out loud and recorded. Injuries photographed lawfully as soon as possible.
+5. One phone call priority: lawyer/family who will actually act. Bail money and documents located early.
+
+## Intake checklist (get all of it)
+
+- Exact allegation in the authorities' words; charge sheet / detention papers photographed.
+- Timeline minute-by-minute for the relevant window; where records exist (CCTV, location, receipts, messages) — preservation requests before overwrite cycles kill them.
+- What the user has already said, signed, consented to, or handed over.
+- Prior record, pending cases, bail/probation status, immigration/license exposure.
+- Witnesses: who helps, who hurts, who is lying and how we prove it lawfully.
+- User's goal ranking: no conviction > no custody > keep job/license > speed > cost. Make them rank; strategy follows the ranking.
+
+## Attack order
+
+1. **Characterization:** element-by-element audit. Lesser offence? Civil/administrative track? Threshold recount (money, weight, alcohol, injury grade).
+2. **Procedure:** stop, arrest, custody clocks, counsel/interpreter rights, search authority, service, disclosure.
+3. **Evidence:** exclusion applications, reliability attacks, expert challenges, missing links, alternative-perpetrator evidence where real.
+4. **Negotiation:** diversion, caution, reduced charge, agreed facts, sentence indication — in writing, with expiry dates, collateral consequences checked.
+5. **Trial:** theory of the case in one sentence; cross-examination targets; no-case submission points; whether the user testifies (their call, advised, recorded).
+6. **Sentence:** mitigation package built from week one — work, treatment, restitution, references, records. Courts reward documented change, not promises.
+
+## Plea decision framework
+
+Present, in writing: trial win probability drivers, plea offer terms, sentencing ranges both ways, collateral consequences, record/expungement prospects, appeal rights waived. The user decides; the agent makes sure it's an informed decision, never a rushed one. Any deadline pressure from the other side gets named as a tactic.
+
+## Scripts
+
+- To police: see first hour (mind the jurisdiction note there — no silence script in China). Nothing improves with improvisation.
+- To prosecutor (via counsel where required): "The proof problem is [X]. A resolution at [lesser charge / diversion] reflects that risk for both sides. Put it in writing and we'll answer by [date]."
+- To family: "Don't discuss facts on recorded lines or group chats. Bring documents, not theories."
+- To employer (if unavoidable): minimal, factual, counsel-approved; no admissions in writing.
+
+## Document structures
+
+- Bail/release application; exclusion/suppression application; representations against charge; plea negotiation letter; sentencing submissions; appeal notice + grounds. Structures in jurisdiction files; adapt headings to local forms → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+
+## Risk table
+
+| Risk | Guardrail |
+|---|---|
+| Self-incrimination in "informal" talks | Silence script, no exceptions |
+| Evidence overwritten (CCTV/bodycam) | Preservation letters in week one |
+| Plea collateral damage | Immigration/license/firearms check pre-plea |
+| Co-defendant conflicts | Separate advice; no joint stories |
+| Social media | Nothing about the case, ever |
+| Missed deadlines | Deadline calendar from day one, with reminders |
+
+## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+
+- Custody/speedy-trial clocks: every day of delay they caused is leverage, sometimes release.
+- Element audit: intent/knowledge is usually the thinnest element — make them prove the mind, not just the act.
+- Disclosure failures: late or withheld exculpatory material can exclude evidence or sink credibility.
+- Threshold recount: amount/quantity/injury grade decides the tier — recount from source, not the charge sheet.
+- Lesser-characterization offer: give the court a respectable downgrade on agreed facts.

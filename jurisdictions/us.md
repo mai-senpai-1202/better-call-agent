@@ -1,0 +1,79 @@
+# United States
+
+> Load when the user picks the United States. Always pin down the **state** — most criminal, traffic, and civil law is state law. Federal rules apply only to federal matters.
+
+## System shape
+
+- Dual system: federal + 50 state systems. First question is always "state or federal, and which state?"
+- Adversarial process, jury trial right (criminal and many civil cases), plea bargaining resolves the overwhelming majority of criminal cases — negotiation *is* the system.
+- Constitutional floor: 4th Amendment (search/seizure), 5th (silence, double jeopardy), 6th (counsel, speedy trial, confrontation), 14th (due process against states). State constitutions can protect more.
+- Precedent-driven: statutes plus binding case law from the relevant circuit/state courts.
+
+## Official sources
+
+- Federal statutes (U.S. Code): https://uscode.house.gov
+- Federal regulations: https://www.ecfr.gov
+- Federal courts & rules: https://www.uscourts.gov
+- Supreme Court opinions: https://www.supremecourt.gov
+- State law: each state legislature's official site (search "<state> legislature statutes"); state court rules on the state judiciary site
+- Case law (free): https://scholar.google.com (case law), https://www.courtlistener.com
+- Verify current text before citing any section number or penalty — label unverified if you can't.
+
+## Criminal procedure stages & deadline concepts
+
+| Stage | What happens | Deadline pressure |
+|---|---|---|
+| Stop / arrest | Traffic stop, Terry stop, arrest, Miranda warnings before custodial interrogation | Statements made here decide cases; silence is a right, use it |
+| Booking / first appearance | Charges read, bail set, counsel appointed if indigent | Usually within 24–72 hours depending on jurisdiction (verify) |
+| Preliminary hearing / grand jury | Probable cause test (state practice varies) | Waiving it is a bargaining chip — don't give it free |
+| Arraignment | Formal plea: guilty / not guilty / no contest | Plea deadlines set by the court; late pleas lose discounts |
+| Discovery | Prosecution must disclose evidence (Brady: exculpatory material) | Demand it in writing; late disclosure = motions |
+| Motions | Suppress evidence, dismiss, sever, change venue | Motion deadlines are hard; calendar them on day one |
+| Plea negotiation | Charge/sentence bargaining | Offers expire; get every offer in writing |
+| Trial | Jury or bench; proof beyond reasonable doubt | Speedy-trial clocks (state + 6th Amendment) |
+| Sentencing | Guidelines (federal) / ranges (state), mitigation package | Presentence report objections have short windows |
+| Appeal | Notice of appeal | Very short window (often 14–30 days — verify by jurisdiction) |
+
+## Evidence & exclusion angles
+
+- **4th Amendment exclusion:** unlawful stop (no reasonable suspicion/probable cause), warrantless search without an exception (consent, plain view, search incident, vehicle exception limits, exigency), unlawful prolongation of a traffic stop. Remedy: motion to suppress — fruit of the poisonous tree.
+- **Miranda:** custodial interrogation without warnings → statements suppressed (physical fruits are a separate fight).
+- **Identification:** suggestive lineups/show-ups, cross-racial ID, single-photo displays — reliability hearing.
+- **Breath/blood testing (DUI):** observation period, machine calibration/maintenance logs, operator certification, blood-draw warrant/consent, rising-blood-alcohol defense.
+- **Hearsay & confrontation:** out-of-court statements, Crawford testimonial statements, excited utterance / present sense impression fights.
+- **Expert evidence:** Daubert/Frye gatekeeping, lab accreditation, chain of custody, DNA mixture interpretation.
+- **Brady/Giglio:** undisclosed exculpatory or impeachment material — ask, in writing, early and often.
+
+## Downgrade & defense checklist
+
+1. Element-by-element failure: intent, possession (actual vs constructive), identity, value thresholds (theft tiers), injury level.
+2. Lesser-included offenses as plea targets; diversion programs, deferred adjudication, drug court, veterans court.
+3. Affirmative defenses where they truly fit: self-defense, necessity, entrapment (government inducement + no predisposition), alibi with records.
+4. Sentencing mitigation: no record, employment, treatment enrollment, restitution paid early, community ties — build the package before sentencing, not at it.
+5. Collateral consequences check: immigration, professional licenses, firearms rights, housing, student aid — a "good plea" that deports the client is not good.
+6. Civil side: comparative fault percentages, damages caps (state-specific), statute of limitations per claim type, arbitration clauses in contracts.
+
+## Scripts
+
+- Police encounter: "I don't consent to searches. Am I free to leave? I want a lawyer." Then stop talking. Polite, boring, silent.
+- After arrest: "I'm invoking my right to remain silent and my right to counsel." Nothing else, to anyone, including cellmates and recorded jail phones.
+- To a prosecutor (through counsel where required): "My client will consider a resolution that reflects [weakness in proof / mitigation]. Put the offer in writing with an expiration date and we'll respond by then."
+- Insurance adjuster (civil): "Send your questions in writing. No recorded statement until I've reviewed the policy and the records."
+- Never say: guesses about speed/distance/drinks, apologies that concede fault in writing, consent "to be cooperative," anything on a recorded line you wouldn't read in court.
+
+## Document structures
+
+- Motion to suppress: standing → facts of the stop/search → constitutional violation → evidence to be excluded → hearing request.
+- Plea negotiation letter: exposure analysis → proof problems → mitigation → proposed disposition → collateral-consequence needs.
+- Sentencing memorandum: person before the offense → offense in context → acceptance/restitution → plan (treatment/work) → requested sentence with legal basis.
+- Civil demand letter: liability facts → damages itemized with documents → policy-limits demand where apt → deadline → reservation of rights.
+
+## Risk table
+
+| Risk | Trigger | Guardrail |
+|---|---|---|
+| Talking to police | "Just explain your side" | Silence + counsel, every time |
+| Plea without collateral check | Immigration/license/firearms | Check before signing, in writing |
+| Missed motion/appeal deadline | Calendar not set at intake | Deadline list on day one |
+| Consent search | Politeness under pressure | Script above, rehearsed |
+| Recorded jail calls | Venting to family | Assume every call is evidence |

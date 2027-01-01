@@ -1,0 +1,65 @@
+# Playbook: Traffic — stops, tickets, DUI, accidents
+
+Use with the chosen jurisdiction file. Traffic law is intensely local: limits, points, bans, and procedures differ by country and often by state/province/city. Verify every number.
+
+## At the stop
+
+1. Pull over safely, hands visible, documents ready. Polite and boring wins roadside encounters.
+2. Answer identity/document demands as local law requires. Beyond that: "I don't consent to searches. Am I free to leave?" (where that right exists).
+3. DUI/DWI stops: know your jurisdiction's testing regime *before* you need it — roadside screening vs evidential test, refusal consequences (often worse than failing), right to counsel timing. Never improvise this at midnight.
+4. Note: officer, location, stated reason for the stop, road/weather/lighting, exact words. Dashcam saved, not edited.
+
+## Ticket / fine analysis
+
+- **Measurement attack:** device type, calibration/maintenance records, operator training, measurement distance/angle, signage and limit validity for that stretch, temporary-limit paperwork.
+- **Identity attack:** camera tickets — driver identification rules, registered-owner liability vs driver liability, nomination procedures and deadlines.
+- **Procedure attack:** notice served late, wrong particulars, missing mandatory information, limitation period for prosecution.
+- **Mitigation:** clean record, emergency facts, speedometer defect evidence, course/diversion eligibility (speed-awareness-type schemes where offered).
+- **Points/ban math:** current points, totting-up thresholds, hardship arguments where the system allows them (exceptional hardship, special reasons — jurisdiction-specific, evidence-heavy).
+
+## DUI / drink-drug driving
+
+- Timeline reconstruction: drinking, food, last drink, stop time, test time — rising vs falling alcohol curve.
+- Procedure audit: observation period, mouth alcohol, device calibration logs, operator certification, blood/urine option compliance, medical conditions (reflux, diabetes, medication).
+- Refusal cases: was the requirement lawful, was the warning given correctly, was there a reasonable excuse (medical evidence)?
+- Sentencing: early plea credit, course completion for ban reduction where available, interlock programs, employment impact documented.
+
+## Accidents
+
+1. Safety, emergency services, then evidence: photos of positions/damage/plates/signage, dashcam preserved, witnesses' contacts, police report number.
+2. No fault admissions at the scene beyond factual exchange required by law. "I'm sorry this happened" is human; "it was my fault" is evidence.
+3. Insurance notification within policy deadlines; recorded statements only after preparation.
+4. Injury claims: medical records from day one, symptom diary, expenses file; limitation periods calendared.
+5. Fault apportionment: diagrams, signal timing, dashcam/telematics, reconstruction experts where stakes justify.
+6. Hit-and-run / uninsured other party: police report promptly, compensation funds/schemes where they exist.
+
+## Scripts
+
+- Roadside: "Here's my licence and registration. I don't consent to searches. Am I being detained, or am I free to leave?"
+- Ticket dispute letter: "I dispute liability because [measurement/procedure/identity ground]. Please disclose [calibration record / photographs / device logs] and confirm the limitation date."
+- Insurer: "Send questions in writing. Liability is not admitted. Here's the claim reference and the documents requested."
+- Other driver: exchange required details, photograph everything, debate nothing.
+
+## Document structures
+
+- Appeal/representation against ticket: identification → ground (fact/measurement/procedure) → evidence requested → remedy sought → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+- Hardship submission: ban impact on dependents/employer/medical needs with documents → why alternatives fail → proposed outcome → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+- Accident claim summary: chronology → liability analysis → injuries/treatment → losses itemized → offer sought → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+
+## Risk table
+
+| Risk | Guardrail |
+|---|---|
+| Refusing a test blindly | Know refusal penalties in advance |
+| Paying a ticket = admitting | Check points/record effect before paying |
+| Dashcam overwritten | Save/export within 24 hours |
+| Insurer recorded statement unprepared | Written questions, prepared answers |
+| Nomination deadlines (camera tickets) | Calendar on receipt |
+
+## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+
+- Device calibration & operator certification records: expired paper, dead reading.
+- Observation/operator procedure: skipped steps (observation period, signage, road markings) void tickets.
+- Camera-ticket nomination & service deadlines: defective service kills default liability.
+- Speed margin & measurement tolerance: recount against the threshold that triggers points/ban.
+- Paying = admitting in many systems: check points/record effect before any payment.

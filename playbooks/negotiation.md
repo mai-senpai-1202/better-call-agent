@@ -1,0 +1,64 @@
+# Playbook: Negotiation & settlement
+
+The Saul core skill: every case is a negotiation with a trial-shaped shadow. Prepare the shadow, then talk.
+
+## Before the table
+
+- **BATNA both sides:** what happens if no deal — trial risk, cost, time, publicity, collateral damage. Their BATNA is your leverage; price it honestly.
+- **Authority:** who can actually say yes? Negotiating with messengers wastes concessions.
+- **Information plan:** what you reveal, what you hold, what you ask. Disclosure is currency — spend it deliberately.
+- **Numbers:** opening, target, walk-away. Pre-commit the walk-away in writing to yourself; adrenaline renegotiates badly.
+- **Deadlines:** real ones (court, limitation, offer expiry) vs manufactured ones. Name manufactured pressure as a tactic, politely.
+
+## Moves that work
+
+1. **Anchor with reasons:** first number plus the documents/logic behind it anchors harder than a bare number.
+2. **Trade, never give:** every concession buys something — money, time, wording, confidentiality, record treatment.
+3. **Shrink the pie fight:** split issues (liability now, quantum later; charge now, sentence later) to bank progress.
+4. **Use the file:** proof problems, disclosure gaps, witness risks — shown selectively, never bluffed where they can check.
+5. **Silence:** after your offer, stop talking. The next voice usually concedes.
+6. **Bracket and close:** "We're at X, you're at Y. Split with [structure] and we sign today" — with authority confirmed.
+7. **Write it down in the room:** heads of terms signed before people leave; memory renegotiates overnight.
+
+## Criminal negotiation specifics
+
+- Charge, facts basis, sentence indication, ancillary orders (costs, compensation, bans, forfeiture) are separate dials — turn each.
+- Diversion/caution/restorative routes often need early admissions — check record consequences first.
+- Co-defendant dynamics: first to settle often gets the best terms; conflicts need separate advice.
+
+## Civil negotiation specifics
+
+- Costs consequences of offers (Part 36 / Calderbank / offer-of-judgment rules) turn letters into weapons — draft with the rule open.
+- Payment structure beats headline number: security, guarantees, acceleration clauses, interest on late payment.
+- Confidentiality and non-disparagement have price tags; don't donate them.
+
+## Scripts
+
+- Open: "We can resolve this today at [X] with [structure]. That reflects [risk/cost/time] for both sides. After [date], our instructions change."
+- Counter: "I can't sell that to my client. What I can sell is [Y] if you move on [term]."
+- Deadlock: "Let's park [issue], bank what we've agreed in writing, and take instructions on the rest by [time]."
+- Close: "Confirming: [terms]. I'll circulate the draft within the hour; signature by [date] or the offer lapses."
+- Never: ultimatums you won't enforce, invented competing offers, threats of unlawful exposure (extortion is a crime, not a tactic).
+
+## Document structures
+
+- Heads of terms / settlement confirmation: parties → agreed terms → open issues → next steps + deadline → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+- Settlement offer letter: position → offer terms → acceptance deadline → costs/privilege label per local rules → signature/date line + service method (hand delivery with receipt / registered mail / court e-service — keep proof).
+
+## Risk table
+
+| Risk | Guardrail |
+|---|---|
+| Negotiating without authority | Confirm decision-makers first |
+| Conceding in open correspondence | Settlement privilege labels per local rules |
+| Verbal deal evaporates | Heads of terms signed same day |
+| Bluff called | Only show cards you actually hold |
+| Emotional escalation | Breaks, written rounds, mediator |
+
+## Loophole quick-check — 空子速查 (run with `goodman-playbook.md`)
+
+- Their clock: limitation, quarter-end, reserve review — time your offer to their pain.
+- Priced defects: an unfiled procedural defect is worth more in a letter than filed and fixed.
+- Cost-shifting offers: where offer rules exist, a reasonable rejected offer moves their costs.
+- Decision-maker mapping: sell the approver the document they need to say yes.
+- Deadline-anchored offers: tie expiry to a real filing/hearing date, and mean it.

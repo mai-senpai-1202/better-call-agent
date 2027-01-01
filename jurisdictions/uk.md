@@ -1,0 +1,77 @@
+# United Kingdom
+
+> Load when the user picks the UK. Pin down the nation: **England & Wales**, **Scotland**, and **Northern Ireland** are separate legal systems. This file focuses on England & Wales; flag differences for the others.
+
+## System shape
+
+- Common-law system with heavy statute overlay (PACE 1984 for police powers is the criminal practitioner's bible).
+- Criminal: Magistrates' Court (summary) vs Crown Court (indictable); either-way offences can go either route — venue choice is strategy.
+- Prosecution by the CPS applying the Full Code Test (evidential stage + public interest stage). Representations against charge are a real tool.
+- Sentencing Council guidelines structure most sentences; guilty-plea credit is staged by timing — early plea, bigger discount.
+- Civil: pre-action protocols, costs shifting (loser often pays), small claims / fast track / multi-track allocation.
+
+## Official sources
+
+- Legislation: https://www.legislation.gov.uk
+- Courts & tribunals: https://www.gov.uk/courts
+- CPS guidance: https://www.cps.gov.uk
+- Sentencing Council: https://www.sentencingcouncil.org.uk
+- PACE Codes of Practice: https://www.gov.uk/government/publications/pace-code-a-2015 (and sibling codes)
+- Judgments: https://caselaw.nationalarchives.gov.uk
+- Scotland: https://www.legislation.gov.uk (Scots law), Scottish Courts https://www.scotcourts.gov.uk; Northern Ireland: https://www.legislation.gov.uk/nia
+
+## Criminal procedure stages & deadline concepts
+
+| Stage | What happens | Deadline pressure |
+|---|---|---|
+| Arrest / voluntary attendance | Caution, right to free legal advice at the police station | Use the duty solicitor — free, and silence strategy is set here |
+| Police interview | "No comment" vs prepared statement vs full account | Adverse inferences from silence (s.34 CJPOA) — decide with advice, not vibes |
+| Charge / postal requisition | CPS or police charging decision | Representations before charge can kill weak cases |
+| First hearing (Magistrates') | Plea, venue for either-way offences | Plea timing drives credit — first hearing is the max-credit point |
+| Case management | PTPH in Crown Court, disclosure duties | Defence statement deadlines; late service hurts |
+| Disclosure | CPIA: prosecution must disclose undermining/assisting material | Chase it in writing; failures support abuse/stay arguments |
+| Trial | Magistrates (bench/district judge) or Crown Court jury | Half-time submission of no case to answer |
+| Sentence | Guidelines, pre-sentence report, mitigation | Ancillary orders: costs, compensation, driving bans |
+| Appeal | Magistrates → Crown Court rehearing; Crown → Court of Appeal (leave) | Short windows (often 21–28 days — verify) |
+
+## Evidence & exclusion angles
+
+- **PACE s.78 exclusion:** evidence obtained unfairly (breaches of Codes: detention reviews, legal advice delays, interview recording failures, identification procedures Code D).
+- **Confessions s.76:** oppression or unreliability → mandatory exclusion fight.
+- **Identification:** Code D procedures, Turnbull direction weaknesses — fleeting glance, poor light, no prior description.
+- **Hearsay (CJA 2003):** gateways and the interests-of-justice test; bad character evidence gateways both ways.
+- **Drink/drug driving:** Intoximeter procedure, calibration, mouth-alcohol, blood/urine option history, hip-flask defense facts.
+- **Disclosure failures:** unused material schedules, third-party material (CCTV, body-worn video retention) — ask before it's overwritten.
+
+## Downgrade & defense checklist
+
+1. Charge selection: lesser alternatives (e.g., public order tiers, assault levels, theft vs handling, possession vs supply intent evidence).
+2. Out-of-court disposals: caution, conditional caution, community resolution — eligibility and admissions required; a caution is not "nothing," it has record consequences.
+3. Public-interest representations to the CPS: age, health, delay, triviality, victim views.
+4. Sentencing: guideline category challenges (culpability/harm), plea credit stage, totality, suspended sentence arguments, driving disqualification special reasons / exceptional hardship.
+5. Civil: limitation periods (personal injury generally 3 years — verify), contributory negligence, Part 36 offers as costs weapons.
+
+## Scripts
+
+- Police station: "I want the duty solicitor before any interview." Then follow that advice on comment vs no comment.
+- Stop and search: "What power are you using, and what's the grounds? I'd like a copy of the search record." Stay calm, don't obstruct.
+- To the CPS (representations): "The evidential stage is not met because [specific gap]; in any event prosecution is not in the public interest because [factors]. We invite discontinuance / a lesser charge."
+- Insurer/other side (civil): "Liability is not admitted. Send the evidence you rely on; we'll respond under the pre-action protocol timetable."
+- Never say: admissions in a "chat" before caution/advice, guesses in interview, social-media commentary on a live case (contempt risk).
+
+## Document structures
+
+- Defence statement: nature of defence → matters of fact disputed and why → points of law → alibi details if any.
+- Representations against charge: evidential gaps → public interest → proposed alternative disposal.
+- Mitigation/sentencing note: guideline category → plea credit → personal mitigation with documents → proposed sentence.
+- Letter before claim (civil): facts → legal basis → remedy sought → protocol deadline → ADR position.
+
+## Risk table
+
+| Risk | Trigger | Guardrail |
+|---|---|---|
+| Interview without advice | Wanting to "clear it up" | Duty solicitor first, always free |
+| Losing plea credit | Waiting to see evidence | Diary the first-hearing credit point |
+| Caution accepted blindly | "It's just a caution" | Check record/DBS/immigration effects |
+| Disclosure not chased | CCTV overwritten | Written requests immediately |
+| Costs exposure (civil) | Rejecting Part 36 offers | Model costs before refusing |

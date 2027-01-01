@@ -1,0 +1,73 @@
+# Civil-law systems (general)
+
+> Load when the user picks a civil-law country without its own file — e.g., Germany, France, Japan, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan. Verify that country's codes from official sources; this file is the shared skeleton.
+
+## Shared skeleton
+
+- Codified law: criminal code, code of criminal procedure, civil code. Courts apply codes; precedent persuades more than it binds (with exceptions).
+- Investigation is state-led: prosecutor and/or investigating judge build a dossier; the trial tests the dossier orally.
+- Free evaluation of evidence: judges weigh everything; exclusion of illegally obtained evidence exists but is narrower and more variable than in the US.
+- Victim participation is often built in (civil party claims inside the criminal case).
+- Written procedure matters: filings, deadlines, and formal service decide outcomes quietly.
+
+## Official sources (examples — use the chosen country's)
+
+- Germany: https://www.gesetze-im-internet.de
+- France: https://www.legifrance.gouv.fr
+- Japan: https://elaws.e-gov.go.jp
+- South Korea: https://www.law.go.kr
+- Spain: https://www.boe.es ; Italy: https://www.normattiva.it ; Netherlands: https://wetten.overheid.nl
+- Brazil: https://www.planalto.gov.br ; Taiwan: https://law.moj.gov.tw
+- Court decisions: supreme/constitutional court sites of the chosen country.
+
+## Procedure stages & deadline concepts
+
+| Stage | Typical shape | Watch-outs |
+|---|---|---|
+| Police custody | Strict time caps, lawyer/interpreter rights | Custody-clock breaches; signed statements in a language you barely read |
+| Investigation | Dossier grows; defence may request investigative acts | File access timing varies — push early |
+| Pre-trial detention | Judicial orders, periodic review | Release applications with concrete alternatives |
+| Charging shortcuts | Penal orders / summary procedures with objection windows | **Miss the objection window, keep the conviction** |
+| Trial | Dossier + oral evidence; professional judges, sometimes lay assessors | Evidence motions must be timely and specific |
+| Judgment/appeal | Appeal on fact+law in many systems; cassation on law | Short appeal windows from service — verify |
+| Civil | Written pleadings, court-appointed experts common | Expert procedure is a battleground; challenge questions early |
+
+## Evidence angles
+
+- Confession voluntariness and recording requirements; statements taken without required counsel/interpreter.
+- Illegally obtained evidence: national exclusion/balancing rules — research before promising anything.
+- Expert evidence: court experts vs party experts; attack methodology, data, and questions posed.
+- Documentary proof: authenticity, completeness of chat/email exports, metadata.
+- Limitation periods (prescription) for prosecution and civil claims — often outcome-determinative; compute from official text.
+
+## Downgrade & defense checklist
+
+1. Code characterization: offence tiers, thresholds, administrative-offence tracks vs crimes.
+2. Intent gradations (direct/eventual intent, negligence) — the label drives the range.
+3. Compensation/restitution and victim settlement as statutory mitigation in many codes.
+4. Suspended sentences, day-fines, probation conditions — know the national menu and eligibility.
+5. Procedural nullities: defective service, missing signatures, time-barred acts.
+6. Civil: fault apportionment, prescription, penalty-clause reduction, standard-terms control.
+
+## Scripts
+
+- "I want a lawyer and an interpreter. I will not sign anything I cannot read."
+- "Please record in the file that I dispute [fact] and request [specific investigative act]."
+- Penal order: "We object within the window and request a hearing" — filed provably, on time.
+- Never: informal "clarifying" statements to investigators; waivers of translation; ignoring official mail (service fictions make unread mail legally delivered in many systems).
+
+## Document structures
+
+- Objection to penal/summary order: order identified → timely objection → hearing request → grounds reserved.
+- Detention-release application: risk rebuttal → proportionality → alternatives → supporting documents.
+- Evidence motion: fact to be proved → means of evidence → relevance → timeliness.
+- Civil defence brief: admissions/denials paragraph by paragraph → legal defences → prescription → evidence offers.
+
+## Risk table
+
+| Risk | Trigger | Guardrail |
+|---|---|---|
+| Unread official mail | Service fiction | Open, date-stamp, calendar everything |
+| Penal order accepted by silence | Looks like a bill | Object or consciously accept |
+| Signing foreign-language statements | Custody pressure | Interpreter + lawyer first |
+| Prescription miscalculated | Guessing periods | Compute from code text, show working |
