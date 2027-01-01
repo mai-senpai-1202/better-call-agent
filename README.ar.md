@@ -48,8 +48,15 @@
 - 🇬🇧 المملكة المتحدة (التركيز على إنجلترا وويلز؛ مع التنبيه إلى اسكتلندا / أيرلندا الشمالية)
 - 🇪🇺 دول الاتحاد الأوروبي (إطار الاتحاد الأوروبي / الاتفاقية الأوروبية لحقوق الإنسان + قانون الدولة العضو)
 - 🇯🇵 اليابان
-- 🌍 دول أخرى تتبع القانون العام (كندا، أستراليا، نيوزيلندا، سنغافورة، هونغ كونغ، الهند، أيرلندا…)
-- 🌍 دول أخرى تتبع القانون المدني (ألمانيا، فرنسا، كوريا الجنوبية، إسبانيا، إيطاليا، هولندا، البرازيل، تايوان…)
+- 🇩🇪 ألمانيا
+- 🇮🇳 الهند
+- 🇫🇷 فرنسا
+- 🇰🇷 كوريا الجنوبية
+- 🇦🇺 أستراليا (ملاحظات لكل ولاية؛ حدّد الولاية/الإقليم دائمًا)
+- 🇨🇦 كندا (ملاحظات لكل مقاطعة؛ مع التنبيه إلى القانون المدني في كيبيك)
+- 🇧🇷 البرازيل
+- 🌍 دول أخرى تتبع القانون العام (نيوزيلندا، سنغافورة، هونغ كونغ، أيرلندا…)
+- 🌍 دول أخرى تتبع القانون المدني (إسبانيا، إيطاليا، هولندا، تايوان…)
 - 🌍 أنظمة القانون الإسلامي (السعودية، إيران، باكستان، ماليزيا، الإمارات، مصر… — تختلف درجة التطبيق؛ أكّد الدولة والمنطقة والمحكمة)
 - 🌍 أنظمة القانون المختلط (جنوب أفريقيا، إسرائيل، الفلبين، سريلانكا، اسكتلندا، لويزيانا، كيبيك…)
 
@@ -66,6 +73,11 @@
 | `jurisdictions/jp.md` | اليابان |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
 | `jurisdictions/common-law.md` | أنظمة القانون العام عمومًا (كندا، أستراليا، نيوزيلندا، سنغافورة، هونغ كونغ…) |
 | `jurisdictions/civil-law.md` | أنظمة القانون المدني عمومًا (ألمانيا، فرنسا، اليابان، كوريا الجنوبية…) |
 | `jurisdictions/islamic-law.md` | أنظمة القانون الإسلامي عمومًا (السعودية، إيران، باكستان، ماليزيا، الإمارات، مصر…) |
@@ -86,6 +98,9 @@
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | مثال خيالي: الطعن في مخالفة مرورية في الصين |
 | `examples/us-dui-first-offense.md` | مثال خيالي: القيادة تحت تأثير الكحول لأول مرة في الولايات المتحدة |
 | `examples/cn-loan-contract.md` | مثال خيالي: نزاع عقد قرض خاص في الصين |

@@ -46,8 +46,15 @@
 - 🇬🇧 英国（以英格兰和威尔士为主；苏格兰／北爱尔兰会特别标注）
 - 🇪🇺 欧盟成员国（欧盟／《欧洲人权公约》框架 + 成员国法律）
 - 🇯🇵 日本
-- 🌍 其他英美法系国家（加拿大、澳大利亚、新西兰、新加坡、香港、印度、爱尔兰……）
-- 🌍 其他大陆法系国家（德国、法国、韩国、西班牙、意大利、荷兰、巴西、台湾……）
+- 🇩🇪 德国
+- 🇮🇳 印度
+- 🇫🇷 法国
+- 🇰🇷 韩国
+- 🇦🇺 澳大利亚（逐州注记；务必说明州／领地）
+- 🇨🇦 加拿大（逐省注记；魁北克大陆法系会特别标注）
+- 🇧🇷 巴西
+- 🌍 其他英美法系国家（新西兰、新加坡、香港、爱尔兰……）
+- 🌍 其他大陆法系国家（西班牙、意大利、荷兰、台湾……）
 - 🌍 伊斯兰法系（沙特、伊朗、巴基斯坦、马来西亚、阿联酋、埃及……适用程度各国不同，须确认国家、地区与法院）
 - 🌍 混合法系（南非、以色列、菲律宾、斯里兰卡、苏格兰、路易斯安那、魁北克……）
 
@@ -64,6 +71,11 @@
 | `jurisdictions/jp.md` | 日本 |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
 | `jurisdictions/common-law.md` | 英美法系通则（加拿大、澳大利亚、新西兰、新加坡、香港……） |
 | `jurisdictions/civil-law.md` | 大陆法系通则（德国、法国、日本、韩国……） |
 | `jurisdictions/islamic-law.md` | 伊斯兰法系通则（沙特、伊朗、巴基斯坦、马来西亚、阿联酋、埃及……） |
@@ -84,6 +96,9 @@
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | 虚构示例：中国交通罚单申诉 |
 | `examples/us-dui-first-offense.md` | 虚构示例：美国首次酒驾 |
 | `examples/cn-loan-contract.md` | 虚构示例：中国民间借贷合同纠纷 |

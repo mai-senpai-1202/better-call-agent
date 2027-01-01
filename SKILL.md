@@ -44,6 +44,11 @@ Before any analysis, establish the jurisdiction. **The user chooses their countr
    - 🇯🇵 Japan → load `jurisdictions/jp.md`
    - 🇩🇪 Germany → load `jurisdictions/de.md`
    - 🇮🇳 India → load `jurisdictions/in.md`
+   - 🇫🇷 France → load `jurisdictions/fr.md` (plus `jurisdictions/eu.md` for the EU/ECHR floor)
+   - 🇰🇷 South Korea → load `jurisdictions/kr.md`
+   - 🇦🇺 Australia → load `jurisdictions/au.md` (also ask the state/territory — criminal and tenancy law are state-level)
+   - 🇨🇦 Canada → load `jurisdictions/ca.md` (also ask the province; Québec is civil law, the rest common law)
+   - 🇧🇷 Brazil → load `jurisdictions/br.md` (also ask the state — state courts and some procedure vary)
    - 🌍 Other → load by legal family: `jurisdictions/common-law.md`, `jurisdictions/civil-law.md`, `jurisdictions/islamic-law.md`, or `jurisdictions/mixed-law.md`, and say plainly that country-specific rules must be verified from that country's official sources
 3. Load **only** the chosen jurisdiction file (plus one playbook if the matter fits). Do not blend rules from other countries into the answer. Comparative asides are allowed only if labeled as such.
 4. If the user won't choose and the facts imply a place (currency, agency names, plate formats, language of the ticket), infer it, **state the assumption out loud** — "You didn't pick, so I'm assuming China based on the 交警 (traffic police) notice; tell me if that's wrong" — and proceed. Never silently assume.
@@ -151,6 +156,9 @@ When drafting: statement, appeal/reconsideration, settlement letter, mitigation 
 - `playbooks/intellectual-property.md` — IP: trademark, copyright, patent, trade secrets
 - `playbooks/tax.md` — tax disputes & audits
 - `playbooks/immigration.md` — immigration & visas
+- `playbooks/bankruptcy.md` — bankruptcy & insolvency, both sides: discharge, exemptions, clawback, creditor recovery
+- `playbooks/real-estate.md` — real estate: purchase disputes, title, defects, foreclosure defence
+- `playbooks/corporate-equity.md` — corporate & equity: shareholder disputes, director duties, exits and buyouts
 
 ## Tone
 

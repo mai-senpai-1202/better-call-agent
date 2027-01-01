@@ -47,8 +47,13 @@ The skill starts by letting **you choose your country**. It then loads only that
 - 🇯🇵 Japan
 - 🇩🇪 Germany
 - 🇮🇳 India
-- 🌍 Other common-law countries (Canada, Australia, New Zealand, Singapore, Hong Kong, Ireland…)
-- 🌍 Other civil-law countries (France, South Korea, Spain, Italy, Netherlands, Brazil, Taiwan…)
+- 🇫🇷 France
+- 🇰🇷 South Korea
+- 🇦🇺 Australia (state-by-state notes; always specify the state/territory)
+- 🇨🇦 Canada (province notes; Québec civil law flagged)
+- 🇧🇷 Brazil
+- 🌍 Other common-law countries (New Zealand, Singapore, Hong Kong, Ireland…)
+- 🌍 Other civil-law countries (Spain, Italy, Netherlands, Taiwan…)
 - 🌍 Islamic-law systems (Saudi Arabia, Iran, Pakistan, Malaysia, UAE, Egypt… — degree of application varies; confirm country, region, and forum)
 - 🌍 Mixed-law systems (South Africa, Israel, Philippines, Sri Lanka, Scotland, Louisiana, Québec…)
 
@@ -65,8 +70,13 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `jurisdictions/jp.md` | Japan |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
-| `jurisdictions/common-law.md` | Common-law systems generally (CA, AU, NZ, SG, HK…) |
-| `jurisdictions/civil-law.md` | Civil-law systems generally (DE, FR, JP, KR…) |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
+| `jurisdictions/common-law.md` | Common-law systems generally (NZ, SG, HK, IE…) |
+| `jurisdictions/civil-law.md` | Civil-law systems generally (ES, IT, NL, TW…) |
 | `jurisdictions/islamic-law.md` | Islamic-law systems generally (SA, IR, PK, MY, AE, EG…) |
 | `jurisdictions/mixed-law.md` | Mixed-law systems generally (ZA, IL, PH, LK, Scotland, Louisiana, Québec…) |
 | `playbooks/goodman-playbook.md` | Goodman Playbook — loophole-hunting audit: nine hunts, creative argument, opponent analysis, sensitivity training |
@@ -85,6 +95,9 @@ The skill starts by letting **you choose your country**. It then loads only that
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | Fictional example: China traffic-ticket appeal |
 | `examples/us-dui-first-offense.md` | Fictional example: US first-offense DUI |
 | `examples/cn-loan-contract.md` | Fictional example: China private-loan contract dispute |

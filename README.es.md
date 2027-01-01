@@ -46,8 +46,15 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 - 🇬🇧 Reino Unido (enfoque en Inglaterra y Gales; Escocia / Irlanda del Norte señalados)
 - 🇪🇺 Estados miembros de la UE (marco UE/CEDH + derecho del Estado miembro)
 - 🇯🇵 Japón
-- 🌍 Otros países de common law (Canadá, Australia, Nueva Zelanda, Singapur, Hong Kong, India, Irlanda…)
-- 🌍 Otros países de derecho civil (Alemania, Francia, Corea del Sur, España, Italia, Países Bajos, Brasil, Taiwán…)
+- 🇩🇪 Alemania
+- 🇮🇳 India
+- 🇫🇷 Francia
+- 🇰🇷 Corea del Sur
+- 🇦🇺 Australia (notas estado por estado; especifica siempre el estado/territorio)
+- 🇨🇦 Canadá (notas por provincia; derecho civil de Quebec señalado)
+- 🇧🇷 Brasil
+- 🌍 Otros países de common law (Nueva Zelanda, Singapur, Hong Kong, Irlanda…)
+- 🌍 Otros países de derecho civil (España, Italia, Países Bajos, Taiwán…)
 - 🌍 Sistemas de derecho islámico (Arabia Saudita, Irán, Pakistán, Malasia, Emiratos Árabes Unidos, Egipto… — el grado de aplicación varía; confirma país, región y tribunal)
 - 🌍 Sistemas de derecho mixto (Sudáfrica, Israel, Filipinas, Sri Lanka, Escocia, Luisiana, Quebec…)
 
@@ -64,6 +71,11 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `jurisdictions/jp.md` | Japón |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
 | `jurisdictions/common-law.md` | Sistemas de common law en general (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Sistemas de derecho civil en general (DE, FR, JP, KR…) |
 | `jurisdictions/islamic-law.md` | Sistemas de derecho islámico en general (SA, IR, PK, MY, AE, EG…) |
@@ -84,6 +96,9 @@ La habilidad empieza dejándote **elegir tu país**. Después carga solo el arch
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | Ejemplo ficticio: recurso contra multa de tráfico en China |
 | `examples/us-dui-first-offense.md` | Ejemplo ficticio: primera conducción ebria en EE. UU. |
 | `examples/cn-loan-contract.md` | Ejemplo ficticio: disputa de contrato de préstamo privado en China |

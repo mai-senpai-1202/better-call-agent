@@ -46,8 +46,15 @@
 - 🇬🇧 イギリス（イングランド＆ウェールズ中心。スコットランド／北アイルランドは明示）
 - 🇪🇺 EU加盟国（EU／欧州人権条約の枠組み＋加盟国法）
 - 🇯🇵 日本
-- 🌍 その他の英米法系諸国（カナダ、オーストラリア、ニュージーランド、シンガポール、香港、インド、アイルランド…）
-- 🌍 その他の大陸法系諸国（ドイツ、フランス、韓国、スペイン、イタリア、オランダ、ブラジル、台湾…）
+- 🇩🇪 ドイツ
+- 🇮🇳 インド
+- 🇫🇷 フランス
+- 🇰🇷 韓国
+- 🇦🇺 オーストラリア（州ごとの注記あり。必ず州／準州を指定すること）
+- 🇨🇦 カナダ（州ごとの注記あり。ケベック州の大陸法を明示）
+- 🇧🇷 ブラジル
+- 🌍 その他の英米法系諸国（ニュージーランド、シンガポール、香港、アイルランド…）
+- 🌍 その他の大陸法系諸国（スペイン、イタリア、オランダ、台湾…）
 - 🌍 イスラム法系（サウジアラビア、イラン、パキスタン、マレーシア、UAE、エジプト…適用範囲は国ごとに異なるため、国・地域・裁判所を確認）
 - 🌍 混合法系（南アフリカ、イスラエル、フィリピン、スリランカ、スコットランド、ルイジアナ、ケベック…）
 
@@ -64,6 +71,11 @@
 | `jurisdictions/jp.md` | 日本 |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
 | `jurisdictions/common-law.md` | 英米法系一般（カナダ、オーストラリア、ニュージーランド、シンガポール、香港…） |
 | `jurisdictions/civil-law.md` | 大陸法系一般（ドイツ、フランス、日本、韓国…） |
 | `jurisdictions/islamic-law.md` | イスラム法系一般（サウジアラビア、イラン、パキスタン、マレーシア、UAE、エジプト…） |
@@ -84,6 +96,9 @@
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | 架空の例：中国の交通反則切符への不服申立て |
 | `examples/us-dui-first-offense.md` | 架空の例：米国での初犯飲酒運転 |
 | `examples/cn-loan-contract.md` | 架空の例：中国の個人間貸借契約紛争 |

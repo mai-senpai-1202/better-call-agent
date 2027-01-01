@@ -46,8 +46,15 @@
 - 🇬🇧 Великобритания (акцент на Англии и Уэльсе; Шотландия / Северная Ирландия отмечаются)
 - 🇪🇺 Государства — члены ЕС (рамка ЕС/ЕКПЧ + право государства-члена)
 - 🇯🇵 Япония
-- 🌍 Другие страны общего права (Канада, Австралия, Новая Зеландия, Сингапур, Гонконг, Индия, Ирландия…)
-- 🌍 Другие страны континентального права (Германия, Франция, Южная Корея, Испания, Италия, Нидерланды, Бразилия, Тайвань…)
+- 🇩🇪 Германия
+- 🇮🇳 Индия
+- 🇫🇷 Франция
+- 🇰🇷 Южная Корея
+- 🇦🇺 Австралия (заметки по штатам; всегда указывайте штат/территорию)
+- 🇨🇦 Канада (заметки по провинциям; гражданское право Квебека отмечается)
+- 🇧🇷 Бразилия
+- 🌍 Другие страны общего права (Новая Зеландия, Сингапур, Гонконг, Ирландия…)
+- 🌍 Другие страны континентального права (Испания, Италия, Нидерланды, Тайвань…)
 - 🌍 Системы исламского права (Саудовская Аравия, Иран, Пакистан, Малайзия, ОАЭ, Египет… — степень применения различается; уточняйте страну, регион и суд)
 - 🌍 Смешанные правовые системы (Южная Африка, Израиль, Филиппины, Шри-Ланка, Шотландия, Луизиана, Квебек…)
 
@@ -64,6 +71,11 @@
 | `jurisdictions/jp.md` | Япония |
 | `jurisdictions/de.md` | Germany |
 | `jurisdictions/in.md` | India |
+| `jurisdictions/fr.md` | France |
+| `jurisdictions/kr.md` | South Korea |
+| `jurisdictions/au.md` | Australia (federal + state/territory notes) |
+| `jurisdictions/ca.md` | Canada (federal + province notes; Québec civil law) |
+| `jurisdictions/br.md` | Brazil |
 | `jurisdictions/common-law.md` | Системы общего права в целом (CA, AU, NZ, SG, HK…) |
 | `jurisdictions/civil-law.md` | Системы континентального права в целом (DE, FR, JP, KR…) |
 | `jurisdictions/islamic-law.md` | Системы исламского права в целом (SA, IR, PK, MY, AE, EG…) |
@@ -84,6 +96,9 @@
 | `playbooks/intellectual-property.md` | Intellectual property: trademark, copyright, patent, trade secrets |
 | `playbooks/tax.md` | Tax disputes: audits, penalties, reconsideration, cross-border |
 | `playbooks/immigration.md` | Immigration & visas: refusals, removal, asylum, work & family |
+| `playbooks/bankruptcy.md` | Bankruptcy & insolvency: discharge, exemptions, clawback, creditor recovery |
+| `playbooks/real-estate.md` | Real estate: purchase disputes, title, defects, foreclosure defence |
+| `playbooks/corporate-equity.md` | Corporate & equity: shareholder disputes, director duties, exits |
 | `examples/cn-traffic-appeal.md` | Вымышленный пример: обжалование дорожного штрафа в Китае |
 | `examples/us-dui-first-offense.md` | Вымышленный пример: первое вождение в нетрезвом виде в США |
 | `examples/cn-loan-contract.md` | Вымышленный пример: спор по частному займу в Китае |
