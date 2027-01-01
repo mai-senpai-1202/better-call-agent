@@ -1,6 +1,6 @@
 # Germany — Deutschland
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — Gesetze im Internet (BMJ/Bundesamt für Justiz) https://www.gesetze-im-internet.de
 
 > Jurisdiction tag: `DE` for the federal codes (criminal and civil codes are federal), `DE-<Land>` (e.g. `DE-BY`, `DE-BE`) where court organisation, police law, or local procedure/practice matters; add `EU` for the EU/ECHR floor. Never present German criminal law as Land law.
 
@@ -43,7 +43,7 @@
 | Judgment & appeal (Berufung / Revision) | Berufung re-hears fact and law (from Amtsgericht); Revision attacks law/procedure only | Appeal windows are short and run from pronouncement/service (verify current day-count); grounds must follow within a further window |
 | Bußgeldbescheid (OWi) | Einspruch → court hearing; or pay and close | Einspruch window short from service (verify current day-count); check driving-ban and points consequences before paying |
 | Mahnverfahren (civil) | Mahnbescheid → Widerspruch stops it; silence → Vollstreckungsbescheid → Einspruch | Widerspruch/Einspruch windows are short from service (verify current day-count); a missed Widerspruch still leaves Einspruch, a missed Einspruch leaves enforcement |
-| Labour court (Arbeitsgericht) | Kündigungsschutzklage against dismissal; Güteverhandlung first, then Kammertermin | Dismissal-protection claim window is **3 weeks from receipt of notice** in concept (KSchG §4 — verify current text, receipt date, and exceptions) — the single most missed deadline in German practice |
+| Labour court (Arbeitsgericht) | Kündigungsschutzklage against dismissal; Güteverhandlung first, then Kammertermin | Dismissal-protection claim window is **3 weeks from receipt of notice** in concept (KSchG §4, verified 2027-01-01 against gesetze-im-internet.de/kschg/__4.html — still verify receipt date, §5 late-relief, and exceptions) — the single most missed deadline in German practice |
 | Tenancy (Mietrecht) | Kündigung (termination), Widerspruch on hardship grounds, Räumungsklage (eviction suit), rent-increase consent procedure | Notice and objection periods scale with tenancy duration and ground (verify current day-count); arrears can be cured by payment in defined windows (verify) |
 | Abmahnung received | Check legitimacy, deadline set in the letter, modified declaration, cost exposure | The letter's deadline is set by the sender, not the court — but expiry usually triggers an einstweilige Verfügung (interim injunction) application; treat it as real |
 

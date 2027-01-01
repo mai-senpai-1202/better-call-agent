@@ -1,6 +1,6 @@
 # China (mainland) — 中国（大陆）
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — 国家法律法规数据库 https://flk.npc.gov.cn
 
 > Jurisdiction tag: `CN` = mainland China only. Hong Kong is `HK` (common-law file), Macau is `MO` and Taiwan is `TW` (civil-law file with local sources) — four systems, never blend them. Inside the mainland, confirm the province/city where local rules, courts, or enforcement practice change the answer.
 
@@ -12,7 +12,7 @@
 - Codified-law system: **Constitution （宪法） at the top**, then laws （全国人大/常委会， National People's Congress / its Standing Committee) → administrative regulations （国务院， State Council) → departmental rules → local regulations/rules; judicial interpretations （最高法、最高检， Supreme People's Court, Supreme People's Procuratorate) have practical binding force — always check them when handling a case.
 - Criminal: investigation （公安/监察/检察自侦， public security / supervision / procuratorate's own investigation) → review for prosecution （审查起诉， procuratorate) → trial （法院， court), three stages; 认罪认罚从宽 (leniency for pleading guilty and accepting punishment) is the core variable, and room for sentencing negotiation lies mainly there.
 - Administrative: three tracks — 行政处罚 (administrative penalty), 行政复议 (administrative reconsideration), 行政诉讼 (administrative litigation); many "minor matters" (traffic, public order) go through administrative procedure — first distinguish criminal, public-order （治安）, or purely administrative; characterization （定性） decides everything.
-- Civil: case filing by registration （立案登记）, pre-litigation mediation （诉前调解） is common; evidence rules emphasize documentary evidence and the original carrier of electronic data; the limitation period for actions is generally 3 years （民法典， Civil Code), special limitation periods to be checked separately (verify current day-count against the statute in force).
+- Civil: case filing by registration （立案登记）, pre-litigation mediation （诉前调解） is common; evidence rules emphasize documentary evidence and the original carrier of electronic data; the general limitation period for actions is 3 years (Civil Code art. 188, from when the claimant knew or should have known of the harm and the obligor; 20-year long-stop, special periods separate — verify current text).
 - Local differences are real: discretionary benchmarks for public-order/traffic matters, compensation standards (personal injury per the standards of the place where the court hearing the case sits), and enforcement intensity vary by place — first establish where the incident occurred and where jurisdiction lies.
 
 ## Official Sources (for statutory text, rely only on these)

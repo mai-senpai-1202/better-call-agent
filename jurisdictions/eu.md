@@ -1,6 +1,6 @@
 # European Union / Europe
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — EUR-Lex https://eur-lex.europa.eu
 
 > Jurisdiction tag: `EU` is a framework overlay, never a standalone jurisdiction — always pair it with the member-state tag (e.g. `DE` + `EU`, `FR` + `EU`, `IE` + `EU`, `MT`/`CY` mixed + `EU`). `ECHR` is a separate Council of Europe overlay and also never stands alone.
 
@@ -30,7 +30,7 @@
 | Pre-trial detention | Judicial review at intervals, proportionality | Release applications at every review |
 | Charge / indictment | Court seised; written procedure in some states (penal order / Strafbefehl-type shortcuts) | **Objection windows to penal orders are short and fatal if missed** |
 | Trial | Dossier + oral hearing; victim as civil party in some systems (partie civile) | Evidence motions before/at trial per national rules |
-| Judgment & appeal | Appeal, then cassation/revision on law | Appeal windows often ~1–4 weeks (**unverified magnitude** — verify nationally, incl. service and holiday rules) |
+| Judgment & appeal | Appeal, then cassation/revision on law | Criminal appeal windows are often days-to-weeks (e.g. DE 1 week, FR correctionnel 10 days — verify nationally); civil/administrative windows are often longer — never generalise, verify incl. service and holiday rules |
 | Cross-border | EAW surrender, European Investigation Order, transfer of proceedings | EAW consent and specialty rules; dual criminality checks for some offences |
 
 ## Evidence & rights angles
@@ -107,4 +107,4 @@
 - **Search:** home searches generally require judicial authorization in most member states, with national exceptions; consent rules and recording duties differ. State non-consent calmly for the record and do not physically resist.
 - **Script (adapt to the member state):** "Please identify yourself and the legal basis for this check. I want a lawyer and an interpreter, and I exercise my right to silence until I have legal advice."
 
-**EU ≠ ECHR:** the EU (EUR-Lex, CJEU, directives/regulations) and the Council of Europe/ECHR (ECtHR in Strasbourg, HUDOC) are different systems with different courts and remedies. **ECtHR application window:** generally **4 months** from the final domestic decision in concept (Protocol 15 — verify current text, exhaustion, and start-date rules); missing it is fatal, so diary it from the final judgment, not from when the client reads it.
+**EU ≠ ECHR:** the EU (EUR-Lex, CJEU, directives/regulations) and the Council of Europe/ECHR (ECtHR in Strasbourg, HUDOC) are different systems with different courts and remedies. **ECtHR application window:** generally **4 months** from the final domestic decision in concept (Protocol 15, verified 2027-01-01 against echr.coe.int — still verify exhaustion, start-date, and complete-application rules; weekend/holiday expiry is not extended); missing it is fatal, so diary it from the final judgment, not from when the client reads it.

@@ -1,6 +1,6 @@
 # Brazil — Brasil
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list only; no hard-coded deadlines in file; rest unverified) — Portal da Legislação (Casa Civil/PR) https://portaldalegislacao.presidencia.gov.br/
 
 > Jurisdiction tag: `BR-<state>` (e.g. `BR-SP`, `BR-RJ`) or `BR-FED` for federal matters. Confirm the state: state courts and some procedure vary even where the codes are national.
 
@@ -22,7 +22,7 @@
 
 ## Official sources (check law only here)
 
-- Planalto — legislação (official federal law texts): https://www.planalto.gov.br/ccivil_03/leis/principal.htm
+- Portal da Legislação (Casa Civil/PR — official federal law texts): https://portaldalegislacao.presidencia.gov.br/ (the old Planalto ccivil_03 entry point is dead; do not cite it)
 - STF — Supremo Tribunal Federal: https://www.stf.jus.br ; STJ — Superior Tribunal de Justiça: https://www.stj.jus.br
 - CNJ — Conselho Nacional de Justiça: https://www.cnj.jus.br ; TST (labour): https://www.tst.jus.br
 - Ministério Público: MPF https://www.mpf.mp.br and the state MP of the facts; Defensoria Pública for legal aid

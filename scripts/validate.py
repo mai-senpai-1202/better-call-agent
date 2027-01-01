@@ -184,6 +184,16 @@ def main(argv: list[str]) -> int:
               "SKILL.md does not define jurisdiction tags / AGNOSTIC")
     rep.check("Status & known gaps" in readme,
               "README.md has no Status & known gaps section")
+    # 7c. Dedicated country + EU files carry a dated, scoped Last verified
+    # line (family skeletons/template stay blank: no single country to verify).
+    for path in jurisdictions:
+        if path.name in FAMILY_FILES or path.name == "_template.md":
+            continue
+        rep.check(re.search(r"^> Last verified: \d{4}-\d{2}-\d{2} \(",
+                            texts[path], re.M) is not None,
+                  f"{path.relative_to(root)} has no dated scoped Last verified line")
+    rep.check((root / "evals" / "results-2027-01-01.md").is_file(),
+              "evals/results-2027-01-01.md missing (recorded eval run)")
 
     # 8. Banned leftovers and privacy/secret shapes in published text.
     scan = dict(texts)

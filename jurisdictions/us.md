@@ -1,6 +1,6 @@
 # United States
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — U.S. Code (Office of the Law Revision Counsel, U.S. House) https://uscode.house.gov
 
 > Jurisdiction tag: `US-<state>` (e.g. `US-TX`, `US-CA`, `US-LA`) or `US-FED` for federal matters. Sub-jurisdiction required: most criminal, family, tenancy, and procedure law is state law — never answer as bare `US` for those, and never carry one state's numbers into another state.
 
@@ -28,7 +28,7 @@
 | Stage | What happens | Deadline pressure |
 |---|---|---|
 | Stop / arrest | Traffic stop, Terry stop, arrest, Miranda warnings before custodial interrogation | Statements made here decide cases; silence is a right, use it |
-| Booking / first appearance | Charges read, bail set, counsel appointed if indigent | Often within roughly 24–72 hours depending on jurisdiction (**unverified magnitude** — verify the exact rule for the state/federal court) |
+| Booking / first appearance | Charges read, bail set, counsel appointed if indigent | Constitutional floor: prompt probable-cause review by a neutral judicial officer, generally within 48 hours of a warrantless arrest (verify current law); first-appearance/arraignment timing is state/federal-rule specific — verify the exact rule, do not quote a generic hour range |
 | Preliminary hearing / grand jury | Probable cause test (state practice varies) | Waiving it is a bargaining chip — don't give it free |
 | Arraignment | Formal plea: guilty / not guilty / no contest | Plea deadlines set by the court; late pleas lose discounts |
 | Discovery | Prosecution must disclose evidence (Brady: exculpatory material) | Demand it in writing; late disclosure = motions |
@@ -36,7 +36,7 @@
 | Plea negotiation | Charge/sentence bargaining | Offers expire; get every offer in writing |
 | Trial | Jury or bench; proof beyond reasonable doubt | Speedy-trial clocks (state + 6th Amendment) |
 | Sentencing | Guidelines (federal) / ranges (state), mitigation package | Presentence report objections have short windows |
-| Appeal | Notice of appeal | Very short window (federal criminal/civil and state windows differ, commonly in the ~14–30 day range — **unverified magnitude**, verify by court and judgment type) |
+| Appeal | Notice of appeal | Very short window: federal criminal notice of appeal is generally 14 days for a defendant (30 for the government) and federal civil generally 30 days (60 where the United States is a party) — verify current federal rules; state windows differ and must be checked separately |
 
 ## Evidence & exclusion angles
 

@@ -1,6 +1,6 @@
 # France — République française
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list only; no hard-coded deadlines in file; rest unverified) — Légifrance https://www.legifrance.gouv.fr
 
 > Jurisdiction tag: `FR` for metropolitan France under the national codes, plus `EU` for the EU/ECHR floor; confirm overseas departments/collectivities separately (e.g. `FR-GP`, `FR-NC`) — their applicable law and courts can differ and must be verified locally.
 

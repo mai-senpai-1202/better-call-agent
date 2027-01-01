@@ -1,6 +1,6 @@
 # Australia — Commonwealth and States/Territories
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — Federal Register of Legislation https://www.legislation.gov.au
 
 > Jurisdiction tag: `AU-<state/territory>` (e.g. `AU-NSW`, `AU-VIC`) or `AU-CTH` for Commonwealth/federal matters. Sub-jurisdiction required: criminal, tenancy, and much civil law are state/territory law — never answer as bare `AU` for those.
 
@@ -41,7 +41,7 @@
 | Trial / sentence | Jury or judge-alone where available; sentencing submissions, character evidence, reports | Appeal windows from conviction/sentence are short (verify current day-count); seek a stay of enforcement where needed |
 | Civil claim / small claims | Letter of demand, statement of claim, defence, mediation, hearing | Limitation periods differ by claim type and state (verify current day-count); tribunal filing windows are separate (verify) |
 | Calderbank / offer of compromise | Written offer, costs consequences if refused and not beaten | Offer must stay open a reasonable/statutory period (verify current day-count); costs orders follow the event unless displaced |
-| Fair Work unfair dismissal | FWC application, conciliation, arbitration if unresolved | Filing window is **21 days after dismissal takes effect** in concept for Fair Work unfair-dismissal applications (verify current text, eligibility, and extension rules) — the single most missed deadline |
+| Fair Work unfair dismissal | FWC application, conciliation, arbitration if unresolved | Filing window is **21 days after dismissal takes effect** in concept for Fair Work unfair-dismissal applications (Fair Work Act 2009 s.394(2), verified 2027-01-01 against fwc.gov.au — still verify eligibility and exceptional-circumstances extension) — the single most missed deadline |
 | General protections | FWC conference, then court application if unresolved | Filing windows differ from unfair dismissal (verify current day-count); do not confuse the two tracks |
 | Tenancy tribunal | Termination notice, bond claim, repair/rent orders, possession | Notice periods and bond-claim windows are state-specific (verify current day-count); arrears may be cured in defined windows (verify) |
 | Consumer guarantee | Remedy from supplier/manufacturer, ACCC/state complaint, tribunal claim | No single filing clock, but limitation and guarantee assessment depend on time and use (verify current law) |

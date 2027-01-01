@@ -1,6 +1,6 @@
 # Japan — 日本
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list only; no hard-coded deadlines in file; rest unverified) — e-Gov 法令検索 (Digital Agency) https://laws.e-gov.go.jp/
 
 > Jurisdiction tag: `JP` — the main codes and court system are national; confirm the prefecture/court district where local ordinances, court practice, or venue change the answer, and tag it `JP-<prefecture>` in the working line when it does.
 
@@ -19,7 +19,7 @@
 
 ## Official sources (check law only here)
 
-- e-Gov 法令検索 (e-Gov Laws): https://elaws.e-gov.go.jp
+- e-Gov 法令検索 (e-Gov Laws): https://laws.e-gov.go.jp/
 - 裁判所 Courts of Japan: https://www.courts.go.jp (procedures, saiban-in, labour tribunal, forms)
 - 法務省 Ministry of Justice: https://www.moj.go.jp
 - 検察庁 Public Prosecutors Office: https://www.kensatsu.go.jp ; 警察庁 National Police Agency: https://www.npa.go.jp

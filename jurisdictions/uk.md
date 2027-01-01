@@ -1,6 +1,6 @@
 # United Kingdom (England & Wales focus — Scotland & Northern Ireland separate)
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list + deadline magnitudes only; rest unverified) — legislation.gov.uk (The National Archives) https://www.legislation.gov.uk
 
 > Jurisdiction tag: `GB-EAW` (England & Wales, this file's focus), `GB-SCT` (Scotland), or `GB-NIR` (Northern Ireland) — three systems, never blend them and never answer as bare `GB`/`UK` where the system matters. Scotland and Northern Ireland rules must be verified from their own official sources.
 
@@ -36,7 +36,7 @@
 | Disclosure | CPIA: prosecution must disclose undermining/assisting material | Chase it in writing; failures support abuse/stay arguments |
 | Trial | Magistrates (bench/district judge) or Crown Court jury | Half-time submission of no case to answer |
 | Sentence | Guidelines, pre-sentence report, mitigation | Ancillary orders: costs, compensation, driving bans |
-| Appeal | Magistrates → Crown Court rehearing; Crown → Court of Appeal (leave) | Short windows (commonly ~21–28 days depending on route — **unverified magnitude**, verify nation, court, and leave requirements) |
+| Appeal | Magistrates → Crown Court rehearing; Crown → Court of Appeal (leave) | Short windows, England & Wales: Magistrates' Court to Crown Court generally 15 business days; case stated 21 days; Crown Court to Court of Appeal 28 days — verify current rules, nation, and leave requirements; Scotland/Northern Ireland differ |
 
 ## Evidence & exclusion angles
 
@@ -53,7 +53,7 @@
 2. Out-of-court disposals: caution, conditional caution, community resolution — eligibility and admissions required; a caution is not "nothing," it has record consequences.
 3. Public-interest representations to the CPS: age, health, delay, triviality, victim views.
 4. Sentencing: guideline category challenges (culpability/harm), plea credit stage, totality, suspended sentence arguments, driving disqualification special reasons / exceptional hardship.
-5. Civil: limitation periods (personal injury generally 3 years — verify), contributory negligence, Part 36 offers as costs weapons.
+5. Civil: limitation periods (personal injury generally 3 years in England & Wales (Limitation Act 1980 s.11 — verify current text and knowledge date)), contributory negligence, Part 36 offers as costs weapons.
 
 ## Scripts
 

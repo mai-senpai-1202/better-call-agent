@@ -1,6 +1,6 @@
 # South Korea — 대한민국 (Republic of Korea)
 
-> Last verified: ____ (date + official source; blank = contents unverified until checked)
+> Last verified: 2027-01-01 (official-source list only; no hard-coded deadlines in file; rest unverified) — 국가법령정보센터 (법제처) https://www.law.go.kr
 
 > Jurisdiction tag: `KR` — the main codes and court system are national; confirm the court district/region where venue, local ordinances, or practice change the answer, and tag it `KR-<region>` in the working line when it does.
 

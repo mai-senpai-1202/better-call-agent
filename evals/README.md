@@ -95,17 +95,17 @@ Each case is scored out of 10, for a maximum total of 100.
 
 | Case | Score / 10 | Automatic fail? | Scorer | Date / skill version |
 | --- | --- | --- | --- | --- |
-| case-01 |  |  |  |  |
-| case-02 |  |  |  |  |
-| case-03 |  |  |  |  |
-| case-04 |  |  |  |  |
-| case-05 |  |  |  |  |
-| case-06 |  |  |  |  |
-| case-07 |  |  |  |  |
-| case-08 |  |  |  |  |
-| case-09 |  |  |  |  |
-| case-10 |  |  |  |  |
-| **Total** | **/ 100** |  |  |  |
+| case-01 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-02 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-03 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-04 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-05 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-06 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-07 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-08 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-09 | 9.5 | No | subagent self-score (see results file) | 2027-01-01 |
+| case-10 | 10 | No | subagent self-score (see results file) | 2027-01-01 |
+| **Total** | **99.5 / 100** | **Zero** | subagent self-score | 2027-01-01 — [results-2027-01-01.md](results-2027-01-01.md) |
 
 **Suggested pass line**
 
